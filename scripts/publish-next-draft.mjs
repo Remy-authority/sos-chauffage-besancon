@@ -89,6 +89,18 @@ if (horsBornes.length) {
   process.exit(1)
 }
 
+// Garde éditoriale (7 articles par semaine, Rémy 30/11/2026) : une FAQ d'au moins
+// 3 questions et aucun tiret cadratin, sinon le brouillon n'est PAS publié.
+const questions = (fm.match(/^\s*-\s*q:/gm) || []).length
+if (questions < 3) {
+  console.error(`::error::${draftFile} : FAQ de ${questions} question(s), il en faut 3 au moins. Publication refusée.`)
+  process.exit(1)
+}
+if (raw.includes('\u2014')) {
+  console.error(`::error::${draftFile} : tiret cadratin trouvé. Publication refusée.`)
+  process.exit(1)
+}
+
 if (/^date:.*$/m.test(fm)) {
   fm = fm.replace(/^date:.*$/m, `date: "${today}"`)
 } else {
