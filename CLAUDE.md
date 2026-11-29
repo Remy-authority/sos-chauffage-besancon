@@ -21,6 +21,8 @@
   boulevard. Volume estimé 400-550 recherches/mois, CPC 8-12 €. Forte saisonnalité hivernale :
   l'ASSUMER et la documenter (contenu entretien/été pour lisser).
 
+- **Atelier affiché (Rémy 22/11/2026)** : si le partenaire part, vider `atelier` dans `config/site.config.ts` le jour même. Note Google relue à chaque mise à jour : sous 4,5 ou sous 15 avis, elle se retire.
+
 ---
 
 ## 2. STANDARD DE DESIGN — CE SITE INAUGURE LE TEMPLATE T3 (NON NÉGOCIABLE)

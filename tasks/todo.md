@@ -12,8 +12,10 @@ Note AVANT des pages intérieures : 5/10. Ni accueil, ni articles, ni formulaire
 - [x] Partie D : photos du corps vérifiées, blocs aérés (48 px au téléphone)
 - [x] Partie E : atelier rue de Besançon, Beure (carte, contact, pied de page), après A à D
 - [x] Contrôles (30/11, commit 8496529 : tout CODE 0 sauf point 5 « schéma » sur gaz, clim, tarifs, règle d accueil déjà en défaut en production ; vitesse Besançon 97 → 94) : build, check-nettete, audit-design 11/12, check-texte --interieure, footprint --depuis, 153 expressions au curl, Lighthouse x3, check-blocs-pages, captures 390/485/820/1440, relecture à froid Opus
-- [ ] Aperçu + lien de partage + captures + question du GO
-- [ ] Après GO : curl 200, Rank OS travaux + capture, indexation des seules pages non indexées, fin de site CODE 0, mesure le 14/12
+- [x] Aperçu + captures + question du GO (retours Rémy appliqués : titre Besançon, H1 +19 %, carte 30 km 343 communes, adresse au pied de page, 7j/7 et 30 km au bloc 1, schémas dessinés sur 8 prestations + tarifs ; série CODE 0 sur 92e0c77) ; GO Rémy 30/11 « Oui, mets-le en ligne », main 5ad6c1a
+- [x] Après GO : curl 200 (6 pages, nouvelle version servie), Rank OS travaux + capture (cockpit 9263a342), indexation : les 23 pages refaites déjà indexées, rien à poser (30/11)
+- [ ] Fin de site CODE 0 : 1 défaut Resend (zéro envoi de formulaire en 30 jours, pas une panne), attente décision Rémy
+- [ ] Mesure le 14/12/2026
 
 ## Mise à jour n°1 (kickoff 18/10/2026, `docs/KICKOFF-MAJ-18-10.md`)
 État : GO Rémy (« ok go ») le 18/10 ; les 10 chantiers sont codés sur la branche `maj-1-18-10`, aperçu Vercel livré, série de contrôles CODE 0 sur le commit c87c63e (relecture à froid faite, 6 corrections). EN LIGNE le 18/10 (main 7d12bb6), fin de site CODE 0, note 0 → 9. RESTE : Rémy demande l'indexation de l'accueil.

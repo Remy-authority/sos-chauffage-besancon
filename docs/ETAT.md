@@ -9,7 +9,32 @@
   voir CLAUDE.md §2). Cluster T2 plein (Metz/Dijon/Reims), interdiction d'y ressembler.
 - Échéance : EN LIGNE avant fin septembre 2026 (saison de chauffe).
 
-## Dernier état : formulaire court EN LIGNE (16/11/2026, GO Rémy « Oui met en ligne parfait ! »)
+## Dernier état : bloc 1 partout EN LIGNE (30/11/2026, GO Rémy « Oui, mets-le en ligne »)
+- Kickoff Rémy du 30/11 : les 13 communes, les 9 prestations et /tarifs s'ouvrent comme l'accueil
+  (photo plein cadre, formulaire en haut, texte d'origine mot pour mot, une FAQ, fonds alternés,
+  formulaire à la fin), 48 px entre blocs au téléphone, schémas dessinés et animés, carte des 30 km
+  (343 communes en vert), atelier « rue de Besançon, Beure » sur la carte, /zones, contact et pied
+  de page (jamais au JSON-LD). Note Google de David 4,0 sur 9 avis : NON affichée.
+- Branche `bloc1-partout` (92e0c77) fusionnée sur main 5ad6c1a, déploiement Vercel READY ;
+  curl 200 sur 6 pages, nouvelle version servie (photos /bloc1, atelier), aucun noindex.
+- Contrôles sur 92e0c77 tous CODE 0 : audit-design (6 pages), check-blocs-pages, check-texte
+  « OK : texte court », check-nettete, check-navigation, check-footprint `--depuis origin/main`,
+  153 expressions Search Console (aucune perdue), visuels-articles, check-serie « OK : série complète ».
+- Photos 1,92 $. Aucun test du formulaire (code d'envoi inchangé, #R47).
+- Rank OS : entrée `travaux` « Bloc 1 partout » (5 → 9) + capture, cockpit 9263a342.
+- Indexation : les 23 pages refaites sont DÉJÀ indexées (gsc-indexation-pages 30/11 : 81/104,
+  les 23 non indexées sont toutes des articles ou /conseils) : rien posé dans Rank OS › Indexation.
+- check-fin-de-site 30/11 sur 5ad6c1a : CODE 1, UN défaut « Resend : aucun email tracé ». Cause
+  vérifiée : Resend ne garde que 30 jours (31/10 au 29/11, 775 mails) et le formulaire n'a envoyé
+  AUCUNE demande depuis le 16/11 (compteur : 87 visites, 2 formulaires commencés, 1 à l'étape 3,
+  0 envoi ; la demande du 18/11 est venue par mail). Chaîne prouvée « delivered » au contrôle du
+  16/11 (3c2e4c7), code d'envoi inchangé, même route livrée sur les autres sites le 29/11. Pas de
+  test du formulaire (interdit du kickoff, #R47) : décision de Rémy attendue.
+- Mesure le 14/12/2026 (demandes, clics des pages de commune et de prestation).
+- Chantier suivant lancé le 30/11 : articles à 7 par semaine (Rémy « Eh ben écoute, vas-y »),
+  données Search Console dans `docs/data/articles-7-30-11/gsc.json`.
+
+## Ancien état : formulaire court EN LIGNE (16/11/2026, GO Rémy « Oui met en ligne parfait ! »)
 - Main 3c2e4c7 (avance rapide depuis `formulaire-court`) en production : curl 200, `GET /api/contact` = `{"envoi":true}`, aucun noindex.
 - Formulaire #R84 en 3 étapes : « Quel est votre projet ? » (chaudière gaz, chaudière fioul, pompe à chaleur, radiateurs froids), question du métier au clic, Nom | Prénom, Téléphone | Code postal (commune via `public/cp/`), « Précisions (facultatif) ». Corps envoyé, sujet, piège `company`, repères et compteur INCHANGÉS. Aperçu Vercel n'envoie rien (`VERCEL_ENV === 'preview'`).
 - Logo texte SVG (`components/ui/Logo.tsx`), en-tête clair opaque, animation du bloc 1 annulée dès que le formulaire est touché.
