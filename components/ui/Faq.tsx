@@ -16,10 +16,13 @@ export function Faq({
   eyebrow = 'Questions fréquentes',
   subtitle,
   fond = 'bg-calcaire-neige',
+  rythme = 'plage',
 }: {
   items: FaqItem[]
   /** Fond de la section, pour garder l'alternance quand la section d'avant est déjà en neige. */
   fond?: string
+  /** `plage-page` sur les pages intérieures (48 px au téléphone), `plage` à l'accueil. */
+  rythme?: string
   title?: ReactNode
   eyebrow?: string
   subtitle?: string
@@ -27,7 +30,7 @@ export function Faq({
   if (!items?.length) return null
 
   return (
-    <section id="faq" className={`plage ${fond}`} aria-labelledby="faq-title">
+    <section id="faq" className={`${rythme} ${fond}`} aria-labelledby="faq-title">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdScript(faqJsonLd(items)) }}

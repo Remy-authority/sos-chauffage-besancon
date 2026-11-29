@@ -10,7 +10,7 @@ import { LeadForm } from '@/components/ui/LeadForm'
  */
 export function FormulaireFin({ title, subtitle }: { title: string; subtitle: string }) {
   return (
-    <section id="devis" className="plage bg-calcaire-voile" aria-labelledby="devis-titre">
+    <section id="devis" className="plage-page bg-calcaire-voile" aria-labelledby="devis-titre">
       <div className="enceinte grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
         <div className="mx-auto max-w-xl text-center lg:col-span-5 lg:mx-0 lg:max-w-none lg:text-left">
           <p className="surtitre mb-5 flex items-center justify-center gap-3 text-laiton-patine lg:justify-start">

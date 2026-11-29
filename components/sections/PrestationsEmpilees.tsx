@@ -44,13 +44,16 @@ export function PrestationsEmpilees({
   services,
   titre = 'Nos prestations de chauffage à Besançon',
   avecTarifs = true,
+  rythme = 'plage',
 }: {
   services: Service[]
   titre?: string
   avecTarifs?: boolean
+  /** `plage-page` sur les pages des communes (48 px au téléphone), `plage` à l'accueil. */
+  rythme?: string
 }) {
   return (
-    <section id="prestations" className="plage bg-calcaire-voile" aria-labelledby="prestations-titre">
+    <section id="prestations" className={`${rythme} bg-calcaire-voile`} aria-labelledby="prestations-titre">
       <div className="enceinte">
         <SectionHeader
           id="prestations-titre"

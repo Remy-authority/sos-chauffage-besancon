@@ -183,7 +183,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         }
       />
 
-      <Faq items={service.faq} eyebrow={service.navTitle} />
+      <Faq items={service.faq} eyebrow={service.navTitle} rythme="plage-page" />
 
       <FormulaireFin
         title={`${service.navTitle} à ${siteConfig.city} ?`}

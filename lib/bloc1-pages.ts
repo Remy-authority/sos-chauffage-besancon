@@ -2,7 +2,9 @@
  * Textes du bloc 1 des pages intérieures (kickoff Rémy du 30/11/2026).
  *
  * Le H1 affiché reste celui du contenu (`h1` des JSON, aussi lu par les données structurées),
- * sauf quand il ne tient pas sur deux lignes : il est alors raccourci ICI, sans toucher au JSON.
+ * sauf quand il ne tient pas lisiblement sur deux lignes : il est alors raccourci ICI, sans toucher
+ * au JSON, en gardant la prestation et le lieu. Seul cas mesuré le 30/11/2026 : le ballon
+ * (74 signes, 14 px à 320 px) ; les autres H1 tiennent entre 18 et 23 px et restent entiers.
  * La phrase du bloc 1 vit dans le JSON de chaque page (`phraseBloc1`), là où check-footprint.py
  * la compare aux sites frères : une par page, jamais deux fois la même ; pour une commune, tirée
  * de son fait sourcé (geo.api.gouv.fr) ; pour une prestation, de sa propre page ; pour les tarifs,
@@ -10,12 +12,7 @@
  */
 
 export const TITRES_BLOC1: Record<string, string> = {
-  'zone/besancon': 'Dépannage chauffage à Besançon',
-  'zone/pirey': 'Dépannage chauffage à Pirey',
-  'service/climatisation-reversible': 'Installation climatisation réversible à Besançon',
   'service/depannage-ballon-eau-chaude': 'Dépannage ballon d’eau chaude à Besançon',
-  'service/depannage-chauffage-electrique': 'Dépannage chauffage électrique à Besançon',
-  'service/desembouage-chauffage': 'Désembouage de chauffage à Besançon',
 }
 
 

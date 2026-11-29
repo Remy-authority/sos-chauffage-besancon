@@ -24,6 +24,9 @@ TIRAGES = RACINE / 'tasks' / 'tirages'
 CLE = next(l.split('=', 1)[1].strip().strip('"\'') for l in (RACINE.parent / '.ops.env').read_text().splitlines() if l.startswith('FAL_KEY='))
 
 # nom : (photo source, centre de la bande téléphone en part de la largeur, lu sur la photo)
+# Besançon : la pompe à chaleur est dans la moitié basse ; la bande téléphone part de 36 % de la
+# hauteur pour la remonter au-dessus du formulaire (relecture à froid du 30/11/2026).
+HAUT_TEL = {'besancon': 0.36}
 PHOTOS = {
     'avanne-aveney': ('public/zones/avanne-aveney.jpg', 0.49),
     'chatillon-le-duc': ('public/zones/chatillon-le-duc.jpg', 0.37),
@@ -77,9 +80,10 @@ def main() -> int:
         l, h = im.size
         ordi = im.resize((LARGEUR_ORDI, round(LARGEUR_ORDI * h / l)), Image.LANCZOS)
         ordi.save(SORTIE / f'{nom}-ordi.webp', 'WEBP', quality=QUALITE, method=6)
-        lt = min(l, round(h * RAPPORT_TEL))
+        y = round(HAUT_TEL.get(nom, 0) * h)
+        lt = min(l, round((h - y) * RAPPORT_TEL))
         g = min(max(round(centre * l - lt / 2), 0), l - lt)
-        tel = im.crop((g, 0, g + lt, h)).resize((LARGEUR_TEL, round(LARGEUR_TEL * h / lt)), Image.LANCZOS)
+        tel = im.crop((g, y, g + lt, h)).resize((LARGEUR_TEL, round(LARGEUR_TEL * (h - y) / lt)), Image.LANCZOS)
         tel.save(SORTIE / f'{nom}-tel.webp', 'WEBP', quality=QUALITE, method=6)
         print(f'{nom} : tirage {l}x{h}, tel {tel.size[0]}x{tel.size[1]}, ordi {ordi.size[0]}x{ordi.size[1]}', flush=True)
     print(f'OK : {2 * len(choix)} photos du bloc 1 écrites')

@@ -67,7 +67,7 @@ export default function TarifsPage() {
 
       {/* Grille, un tableau par famille. Au téléphone, chaque ligne devient une
           carte empilée et centrée : aucun défilement horizontal. */}
-      <section className="plage bg-calcaire-neige" aria-label="Grille de prix">
+      <section className="plage-page bg-calcaire-neige" aria-label="Grille de prix">
         <div className="enceinte space-y-16">
           <div className="max-w-colonne">
             <div className="space-y-5 text-chapo text-fonte-nuit">
@@ -146,7 +146,7 @@ export default function TarifsPage() {
       )}
 
       {t.cas.length > 0 && (
-        <section className="plage bg-calcaire-neige" aria-labelledby="cas-concrets">
+        <section className="plage-page bg-calcaire-neige" aria-labelledby="cas-concrets">
           <div className="enceinte">
             <h2 id="cas-concrets" className="text-center text-titre-l text-fonte-abysse lg:text-left">
               Trois situations, chiffrées avec ces fourchettes
@@ -180,9 +180,9 @@ export default function TarifsPage() {
         </section>
       )}
 
-      <Faq fond="bg-calcaire-voile" items={t.faq} eyebrow="Tarifs" title={<>Ce qu’on nous demande sur les prix</>} />
+      <Faq fond="bg-calcaire-voile" rythme="plage-page" items={t.faq} eyebrow="Tarifs" title={<>Ce qu’on nous demande sur les prix</>} />
 
-      <section className="plage bg-calcaire-neige" aria-labelledby="demande-prix">
+      <section className="plage-page bg-calcaire-neige" aria-labelledby="demande-prix">
         <div className="enceinte grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="text-center lg:col-span-5 lg:text-left">
             <h2 id="demande-prix" className="text-titre-l text-fonte-abysse">

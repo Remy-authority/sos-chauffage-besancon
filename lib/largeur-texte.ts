@@ -15,6 +15,9 @@ const APPROCHE_TITRE = -0.025
 
 export type Police = 'titre' | 'texte'
 
+/** Mots qui ne finissent jamais une ligne : ils appellent le mot suivant. */
+const PETITS_MOTS = new Set(['à', 'au', 'aux', 'de', 'du', 'des', 'un', 'une', 'le', 'la', 'les', 'en', 'et', 'ou', 'sur', 'par', 'pour', 'sans', 'son', 'sa', 'ses', 'votre', 'vos', 'notre', 'nos', 'ce', 'cet', 'cette', 'nous', 'vous'])
+
 /** Largeur d'une ligne en em ; un signe absent de la table compte large (0,7 em). */
 export function largeurEnEm(ligne: string, police: Police): number {
   const table = police === 'titre' ? TITRE : TEXTE
@@ -32,6 +35,10 @@ export function enDeuxLignes(texte: string, police: Police): [string, string] {
     if (/^[:;?!»€%]/.test(mots[i]) || mots[i - 1] === '«') continue
     if (/^\d{3}\b/.test(mots[i]) && /^\d{1,3}$/.test(mots[i - 1])) continue
     if (/^k?m²/.test(mots[i])) continue
+    // Jamais une première ligne qui finit sur un petit mot (« une flaque au / sol », « d’un / coup »).
+    if (PETITS_MOTS.has(mots[i - 1].toLowerCase()) || /^(d|l|qu)[’'][a-zà-ÿ]{1,3}$/i.test(mots[i - 1])) continue
+    // Un nombre reste avec son mot (« 2 661 habitants »), la pompe avec « à chaleur ».
+    if (/^\d+$/.test(mots[i - 1]) || (mots[i - 1] === 'pompe' && mots[i] === 'à')) continue
     // Une fourchette reste entière : « 100 à 300 € ».
     const fourchette = (j: number) => mots[j] === 'à' && /\d$/.test(mots[j - 1] ?? '') && /^\d/.test(mots[j + 1] ?? '')
     if (fourchette(i) || fourchette(i - 1)) continue

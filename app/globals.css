@@ -99,6 +99,11 @@
   .plage {
     @apply py-20 lg:py-28;
   }
+  /* Pages intérieures (communes, prestations, tarifs, 30/11/2026) : 48 px par bloc au téléphone,
+     jamais plus de 56 (#R61) ; le rythme de l'accueil (.plage) ne change pas. */
+  .plage-page {
+    @apply py-12 lg:py-20;
+  }
   .plage-courte {
     @apply py-14 lg:py-20;
   }

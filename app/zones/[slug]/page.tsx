@@ -71,6 +71,7 @@ export default function ZonePage({ params }: { params: { slug: string } }) {
 
       <Breadcrumbs
         sousBloc1
+        fond="bg-calcaire-neige"
         items={[
           { name: 'Accueil', path: '/' },
           { name: 'Communes', path: '/zones' },
@@ -78,7 +79,7 @@ export default function ZonePage({ params }: { params: { slug: string } }) {
         ]}
       />
 
-      <PrestationsEmpilees services={prestations} titre={`Nos prestations à ${zone.name}`} avecTarifs={false} />
+      <PrestationsEmpilees services={prestations} titre={`Nos prestations à ${zone.name}`} avecTarifs={false} rythme="plage-page" />
 
       <CorpsEnBandes
         blocs={zone.blocks}
@@ -141,7 +142,7 @@ export default function ZonePage({ params }: { params: { slug: string } }) {
         }
       />
 
-      <Faq items={zone.faq} eyebrow={zone.name} />
+      <Faq items={zone.faq} eyebrow={zone.name} rythme="plage-page" />
 
       <FormulaireFin
         title={`Panne de chauffage à ${zone.name} ?`}
