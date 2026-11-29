@@ -180,9 +180,9 @@ export default function TarifsPage() {
         </section>
       )}
 
-      <Faq items={t.faq} eyebrow="Tarifs" title={<>Ce qu’on nous demande sur les prix</>} />
+      <Faq fond="bg-calcaire-voile" items={t.faq} eyebrow="Tarifs" title={<>Ce qu’on nous demande sur les prix</>} />
 
-      <section className="plage bg-calcaire-voile" aria-labelledby="demande-prix">
+      <section className="plage bg-calcaire-neige" aria-labelledby="demande-prix">
         <div className="enceinte grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="text-center lg:col-span-5 lg:text-left">
             <h2 id="demande-prix" className="text-titre-l text-fonte-abysse">

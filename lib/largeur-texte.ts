@@ -28,6 +28,13 @@ export function enDeuxLignes(texte: string, police: Police): [string, string] {
   let meilleur: [string, string] = [texte, '']
   let pire = Infinity
   for (let i = 1; i < mots.length; i++) {
+    // Jamais une ligne qui commence par « : », « ? »… ni un nombre coupé (« 2 / 994 habitants »).
+    if (/^[:;?!»€%]/.test(mots[i]) || mots[i - 1] === '«') continue
+    if (/^\d{3}\b/.test(mots[i]) && /^\d{1,3}$/.test(mots[i - 1])) continue
+    if (/^k?m²/.test(mots[i])) continue
+    // Une fourchette reste entière : « 100 à 300 € ».
+    const fourchette = (j: number) => mots[j] === 'à' && /\d$/.test(mots[j - 1] ?? '') && /^\d/.test(mots[j + 1] ?? '')
+    if (fourchette(i) || fourchette(i - 1)) continue
     const a = mots.slice(0, i).join(' ')
     const b = mots.slice(i).join(' ')
     const plusLongue = Math.max(largeurEnEm(a, police), largeurEnEm(b, police))
