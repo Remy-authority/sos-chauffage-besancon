@@ -1,7 +1,7 @@
 /**
  * publish-next-draft.mjs — publie le plus ancien article en attente.
  *
- * Appelé par .github/workflows/publish-article.yml (du lundi au vendredi, 5 articles par semaine).
+ * Appelé par .github/workflows/publish-article.yml (tous les jours, 7 articles par semaine, Rémy 30/11/2026).
  * Logique :
  *  1. Liste content/drafts/*.mdx, tri alphabétique (préfixes 001-, 002-… => le plus petit d'abord).
  *  2. Si vide : log un avertissement clair et sort en succès (exit 0), sans rien publier.

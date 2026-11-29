@@ -1,5 +1,14 @@
 # TODO — SOS Chauffage Besançon
 
+## Articles à 7 par semaine (Rémy 30/11/2026, « Eh ben écoute, vas-y » ; partenaire David 12 jours, exception hiver à #R82)
+Point de départ GSC 28 j : articles 49 clics, 2 866 vues, position 18,0 ; site 56 clics, 6 652 vues.
+- [x] Calendrier 91 jours `docs/CALENDRIER-EDITORIAL.md` (96 numéros 101 à 196), sujets tirés de la Search Console (fuites de chauffe-eau, purge PAC, pression, week-end)
+- [x] 33 brouillons remis dans l'ordre de l'hiver, garde FAQ ≥ 3 et tiret cadratin dans `publish-next-draft.mjs` (commit 8919740)
+- [ ] 63 articles neufs (lots A chauffe-eau, B chaudières, C PAC/électrique/clim), 3 rédacteurs en parallèle, chaque article relu en entier par le CEO
+- [ ] Contrôles : footprint complet, fin de site, relecture à froid de 10 articles
+- [ ] Bascule : workflow quotidien `31 5 * * *`, lancement manuel + 2 images vérifiées, Rank OS (parSemaine 7, releveLe, autoblogEndsAt), entrée travaux, tâche Docteur C4 cochée, ETAT.md
+- [ ] Mesure J+28 (28/12/2026) contre le point de départ
+
 ## Bloc 1 partout (kickoff Rémy 30/11/2026), branche `bloc1-partout`, aperçu le 02/12 au plus tard
 Note AVANT des pages intérieures : 5/10. Ni accueil, ni articles, ni formulaire, ni metaTitle/metaDescription, ni texte réécrit.
 - [x] Expressions Search Console relevées : `tasks/gsc-requetes-avant-bloc1.json` (153 sur 19 pages)

@@ -89,7 +89,8 @@
   `content/conseils/`, et le stock de brouillons autoblog couvre **6 mois de publication
   au rythme de 3 articles/semaine** (soit 78 brouillons dans `content/drafts/`).
   Le tout est constitué et contrôlé AVANT la mise en ligne.
-  Depuis la mise à jour n°1 (18/10/2026) : **5 articles par semaine** (lundi à vendredi),
+  Depuis le 30/11/2026 (Rémy) : **7 articles par semaine** (tous les jours, 96 brouillons
+  au 30/11, soit jusqu'au 06/03/2027) ; de la mise à jour n°1 (18/10/2026) au 30/11 : 5 par semaine,
   réserve rechargée par lots de 20, le script de publication REFUSE un brouillon dont le
   title sort de 30-60 ou la description de 120-160 caractères.
 - **Interdits absolus** : bourrage de mots-clés, chiffres inventés non validés par Rémy,

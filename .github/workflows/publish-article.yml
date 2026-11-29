@@ -1,14 +1,14 @@
 name: Publier un article (autoblog)
 
-# Publie automatiquement le plus ancien article de content/drafts/ lundi, mercredi
-# et vendredi. Le push sur main déclenche le redéploiement Vercel.
+# Publie automatiquement le plus ancien article de content/drafts/ chaque jour,
+# 7 jours sur 7. Le push sur main déclenche le redéploiement Vercel.
 #
 # Fuseau : cron GitHub = UTC. On tire à 05:00 UTC toute l'année (~7h à Paris en été,
 # ~6h en hiver). L'heure exacte n'est pas critique, on ne gère donc pas le DST.
 
 on:
   schedule:
-    - cron: '31 5 * * 1-5' # du lundi au vendredi à 05:31 UTC (5 articles par semaine depuis le 18/10/2026) (minute décalée le 29/08/2026 : GitHub saute les crons à l'heure pile)
+    - cron: '31 5 * * *' # tous les jours à 05:31 UTC (7 articles par semaine, Rémy 30/11/2026 ; 5 par semaine depuis le 18/10/2026) (minute décalée le 29/08/2026 : GitHub saute les crons à l'heure pile)
   workflow_dispatch: {} # déclenchement manuel (test immédiat, sans attendre lundi)
 
 # Le GITHUB_TOKEN doit pouvoir committer/pusher sur main.
