@@ -17,6 +17,7 @@
   "blocks": [
     {
       "heading": "Un seul radiateur en panne, ou tous",
+      "dessin": "fil-pilote",
       "body": "La première question à se poser est celle du nombre. Si un seul appareil est concerné et que les autres chauffent normalement, la panne est dans l'appareil : résistance coupée, thermostat hors service, carte électronique défaillante sur un modèle programmable.\n\nSi plusieurs radiateurs s'arrêtent en même temps, la cause est en amont : disjoncteur divisionnaire déclenché, fil pilote coupé ou gestionnaire d'énergie qui impose un délestage.\n\nCette distinction change complètement le diagnostic, et vous pouvez la faire vous-même avant de nous appeler : c'est autant de temps gagné."
     },
     {

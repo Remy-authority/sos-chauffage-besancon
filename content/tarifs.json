@@ -301,6 +301,7 @@
     },
     {
       "heading": "Ce qu'il y a sur la facture, et rien d'autre",
+      "dessin": "facture",
       "body": "Une ligne de déplacement, une ligne de diagnostic, puis la main-d'œuvre et les pièces, chacune avec sa référence. La majoration du soir ou du dimanche apparaît séparément quand elle s'applique.\n\nLe diagnostic reste dû si vous décidez de ne pas réparer. Il a demandé un déplacement et du temps, et il vous laisse une cause nommée, utile pour un devis de remplacement."
     },
     {
