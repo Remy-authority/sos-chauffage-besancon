@@ -57,7 +57,7 @@ export function ServiceBlock({ block, eager = false }: { block: ContentBlock; ea
       )}
 
       {block.image && (
-        <figure className="mt-8">
+        <figure className={`mt-8 ${block.imageTelephoneSeulement ? 'lg:hidden' : ''}`}>
           <div className="relative aspect-[3/2] w-full overflow-hidden rounded-bloc border border-calcaire-pierre shadow-pose">
             <Image
               src={block.image}

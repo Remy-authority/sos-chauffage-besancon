@@ -11,7 +11,7 @@ Note AVANT des pages intérieures : 5/10. Ni accueil, ni articles, ni formulaire
 - [x] Tarifs : bloc 1 + phrase de fourchette sourcée, volets ouverts, une FAQ, liens inchangés
 - [x] Partie D : photos du corps vérifiées, blocs aérés (48 px au téléphone)
 - [x] Partie E : atelier rue de Besançon, Beure (carte, contact, pied de page), après A à D
-- [ ] Contrôles : build, check-nettete, audit-design 11/12, check-texte --interieure, footprint --depuis, 153 expressions au curl, Lighthouse x3, check-blocs-pages, captures 390/485/820/1440, relecture à froid Opus
+- [x] Contrôles (30/11, commit 8496529 : tout CODE 0 sauf point 5 « schéma » sur gaz, clim, tarifs, règle d accueil déjà en défaut en production ; vitesse Besançon 97 → 94) : build, check-nettete, audit-design 11/12, check-texte --interieure, footprint --depuis, 153 expressions au curl, Lighthouse x3, check-blocs-pages, captures 390/485/820/1440, relecture à froid Opus
 - [ ] Aperçu + lien de partage + captures + question du GO
 - [ ] Après GO : curl 200, Rank OS travaux + capture, indexation des seules pages non indexées, fin de site CODE 0, mesure le 14/12
 

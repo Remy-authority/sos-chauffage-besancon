@@ -1,5 +1,9 @@
 # LESSONS ARCHIVE — SOS Chauffage Besançon
 
+## 30/11/2026 : bloc 1 partout, défauts trouvés par la relecture à froid
+Le kickoff de Rémy (30/11) met le bloc 1 de l'accueil sur 13 communes, 9 prestations et Tarifs. Sur l'aperçu 6c15dc8, la relecture à froid (sous-agent Opus neuf) a relevé : 6 H1 remplacés par un titre court alors que le kickoff demande le titre actuel s'il tient sur 2 lignes (ils tenaient, entre 18 et 23 px à 320 px ; seul le ballon tombait à 14 px) ; Pirey, Avanne-Aveney et École-Valentin avec une direction au bloc 1 contraire au texte de la page ; les sections FAQ, prestations, formulaire de fin et Tarifs à 80 px de marge au téléphone (`.plage`, rythme de l'accueil) au lieu de 48 ; le fil d'Ariane et la section prestations sur le même fond voile ; des coupes de ligne après un petit mot ; la pompe à chaleur de Besançon cachée par le formulaire à 390 px.
+Correction (8496529) : H1 entiers sauf le ballon, directions alignées sur la page, classe `.plage-page` (48 px au téléphone, 80 px sur ordinateur) pour les pages intérieures seulement, fil d'Ariane neige sur les communes, `enDeuxLignes` qui refuse une coupe après un petit mot, un nombre ou « pompe », photo téléphone de Besançon recadrée à partir de 36 % de la hauteur (tirage déjà payé, 0 $).
+
 ## 18/10/2026 : mise à jour n°1, Rémy en colère sur l'aperçu
 Rémy a relevé sur l'aperçu, au téléphone : aucun formulaire au premier écran (règlement du bloc 1) ; dans le bloc 3, « pression, allumage, échangeur » coupé par la loupe ; « pièces courantes à bord » touché par le tuyau orange ; puis aucune photo sur les cartes de prestations de l'accueil. Ses mots : « Ça, c'est des trucs que tu dois checker », « est-ce que tu ne serais pas en train de te foutre de ma gueule ».
 Cause : contrôles mécaniques verts, mais étapes du bloc 3 non regardées une à une à chaque largeur, et premier écran du téléphone jugé sans le comparer au règlement.

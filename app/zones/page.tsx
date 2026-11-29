@@ -9,6 +9,7 @@ import { AnimatedSection } from '@/components/ui/AnimatedSection'
 import { Faq } from '@/components/ui/Faq'
 import { CtaBanner } from '@/components/ui/CtaBanner'
 import { CarteCommunes } from '@/components/sections/CarteGrandBesancon'
+import { CARTE } from '@/components/sections/carte-secteur-data'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Dépannage chauffage dans le Grand Besançon, 13 communes',
@@ -23,7 +24,7 @@ export default function ZonesHub() {
   const { city, businessName, departmentName, department, serviceArea } = siteConfig
 
   // Réponse courte factuelle, pensée pour être citable telle quelle (levier GEO).
-  const citable = `${businessName} intervient à ${city} (${departmentName}, ${department}) et dans ${voisines.length} communes du Grand Besançon : ${noms.join(', ')}. Dépannage de chaudière gaz et fioul, pompe à chaleur, ballon d'eau chaude, radiateurs, et entretien annuel obligatoire. Ligne ouverte ${siteConfig.availability}.`
+  const citable = `${businessName} intervient à ${city} (${departmentName}, ${department}) et dans toutes les communes à ${CARTE.km} km ou moins, ${CARTE.servies} en tout, dont ${noms.join(', ')}. Dépannage de chaudière gaz et fioul, pompe à chaleur, ballon d'eau chaude, radiateurs, et entretien annuel obligatoire. Ligne ouverte ${siteConfig.availability}.`
 
   const faqHub = [
     {
@@ -55,7 +56,7 @@ export default function ZonesHub() {
             <span className="mot-laiton">du Grand Besançon</span>
           </>
         }
-        subtitle={`Nous couvrons ${city} et ${voisines.length} communes voisines pour le dépannage de chauffage et l’entretien de chaudière.`}
+        subtitle={`Nous couvrons ${city} et toutes les communes à ${CARTE.km} km ou moins, ${CARTE.servies} en tout, pour le dépannage de chauffage et l’entretien de chaudière.`}
       />
 
       <section className="bg-calcaire-neige py-14 lg:py-20">

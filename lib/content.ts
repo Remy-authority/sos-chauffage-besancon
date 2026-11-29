@@ -29,6 +29,8 @@ export interface ContentBlock {
   image?: string
   imageAlt?: string
   imageCaption?: string
+  /** Photo montrée au téléphone seulement (Rémy, 30/11/2026 : « pas obligé de mettre une photo » sur ordinateur). */
+  imageTelephoneSeulement?: boolean
   /** Schéma dessiné (SVG animé) rendu sous le texte du bloc. */
   dessin?: 'coupe-ballon'
 }

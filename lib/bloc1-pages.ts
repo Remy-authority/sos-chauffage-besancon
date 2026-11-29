@@ -13,6 +13,8 @@
 
 export const TITRES_BLOC1: Record<string, string> = {
   'service/depannage-ballon-eau-chaude': 'Dépannage ballon d’eau chaude à Besançon',
+  // Rémy, 30/11/2026 : « quartier par quartier » rendait le titre trop long.
+  'zone/besancon': 'Dépannage chauffage à Besançon',
 }
 
 

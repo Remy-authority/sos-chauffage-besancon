@@ -1,11 +1,11 @@
 import { getImageProps } from 'next/image'
-import { Phone } from 'lucide-react'
+import { Clock, MapPin, Phone } from 'lucide-react'
 import { siteConfig } from '@/config/site.config'
 import { Button } from '@/components/ui/Button'
 import { LeadForm } from '@/components/ui/LeadForm'
 import { enDeuxLignes, tailleCqi } from '@/lib/largeur-texte'
+import { CARTE } from '@/components/sections/carte-secteur-data'
 import {
-  GRILLE_ORDI,
   QUALITE_BLOC1,
   TAILLES_BLOC1,
   VOILE_MOBILE,
@@ -34,6 +34,14 @@ const RIEN = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAAB
  * couvre le panneau comme à l'accueil. Jamais `100vw` (kickoff 30/11/2026).
  */
 const TAILLE_ORDI = '1440px'
+
+/**
+ * Grille ordinateur des pages intérieures : celle de l'accueil (GRILLE_ORDI) avec une colonne de
+ * texte plus large, pour un titre 15 à 20 % plus grand (Rémy, 30/11/2026). Le titre prend la
+ * taille qui tient sur deux lignes dans cette colonne, plafonnée à 4,1 rem.
+ */
+const GRILLE_PAGES =
+  'lg:mx-auto lg:grid lg:w-full lg:max-w-planche lg:grid-cols-[minmax(0,31rem)_minmax(0,1fr)_22rem] lg:gap-6 lg:px-10 xl:grid-cols-[minmax(0,38rem)_minmax(0,1fr)_24rem]'
 
 function Photo({ photo, alt, mobile }: { photo: string; alt: string; mobile: boolean }) {
   const { props } = getImageProps({
@@ -104,7 +112,7 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
         </div>
 
         <div
-          className={`relative flex min-h-[max(calc(100svh-69px),540px)] flex-col justify-center py-6 [@media(max-height:640px)]:py-3 lg:min-h-0 lg:items-center lg:py-0 ${GRILLE_ORDI}`}
+          className={`relative flex min-h-[max(calc(100svh-69px),540px)] flex-col justify-center py-6 [@media(max-height:640px)]:py-3 lg:min-h-0 lg:items-center lg:py-0 ${GRILLE_PAGES}`}
         >
           <div className="enceinte w-full lg:col-start-1 lg:max-w-none lg:px-0">
             <div className="mx-auto flex w-full max-w-xl flex-col items-center text-center [container-type:inline-size] lg:mx-0 lg:max-w-none lg:items-start lg:text-left">
@@ -116,7 +124,7 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
               <h1
                 id="titre-page"
                 style={{ ['--k' as string]: `${kTitre}cqi` }}
-                className="mt-4 font-titre text-[min(var(--k),2.75rem)] font-semibold leading-[1.08] tracking-[-0.025em] text-calcaire-neige [text-shadow:0_2px_16px_rgb(0_0_0_/_0.45)] [@media(max-height:640px)]:mt-2.5 lg:mt-5 lg:text-[min(var(--k),3.5rem)]"
+                className="mt-4 font-titre text-[min(var(--k),2.75rem)] font-semibold leading-[1.08] tracking-[-0.025em] text-calcaire-neige [text-shadow:0_2px_16px_rgb(0_0_0_/_0.45)] [@media(max-height:640px)]:mt-2.5 lg:mt-5 lg:text-[min(var(--k),4.1rem)]"
               >
                 {lignesTitre.map((ligne, i) => (
                   <span key={i} className="block whitespace-nowrap">
@@ -136,6 +144,16 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
                     {ligne}
                   </span>
                 ))}
+              </p>
+
+              {/* Le secteur et les horaires, sous la phrase (Rémy, 30/11/2026) : le rayon est celui de la carte et du formulaire. */}
+              <p className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[13px] font-medium text-calcaire-neige [text-shadow:0_1px_8px_rgb(0_0_0_/_0.55)] sm:text-sm [@media(max-height:640px)]:mt-2 lg:mt-5 lg:justify-start">
+                <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                  <Clock size={15} strokeWidth={2.2} className="text-laiton-clair" aria-hidden="true" />7 jours sur 7, de 8 h à 18 h
+                </span>
+                <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                  <MapPin size={15} strokeWidth={2.2} className="text-laiton-clair" aria-hidden="true" />Besançon et {CARTE.km} km autour
+                </span>
               </p>
 
               <div className="mt-7 flex w-full max-w-xs flex-col items-stretch sm:w-auto sm:max-w-none sm:flex-row sm:items-center [@media(max-height:640px)]:mt-4">

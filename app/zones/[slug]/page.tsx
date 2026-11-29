@@ -137,7 +137,7 @@ export default function ZonePage({ params }: { params: { slug: string } }) {
                 <ArrowRight size={15} aria-hidden="true" />
               </Link>
             </AnimatedSection>
-            <CarteCommunes />
+            <CarteCommunes commune={zone.slug} />
           </div>
         }
       />
