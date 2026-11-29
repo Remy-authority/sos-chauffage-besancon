@@ -85,7 +85,7 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
   const kTitre = tailleCqi(lignesTitre, 'titre')
   const kTexte = tailleCqi(lignesTexte, 'texte')
   // Le lieu (dernier mot après « à ») passe en laiton, comme « 7j/7 » dans le titre de l'accueil.
-  const motAccent = [...titre.matchAll(/(?:^|\s)à\s+([^\s,]+)/g)].pop()?.[1]
+  const motAccent = Array.from(titre.matchAll(/(?:^|\s)à\s+([^\s,]+)/g)).pop()?.[1]
 
   return (
     <section
