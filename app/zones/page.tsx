@@ -8,6 +8,7 @@ import { PageHeader } from '@/components/layout/PageHeader'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
 import { Faq } from '@/components/ui/Faq'
 import { CtaBanner } from '@/components/ui/CtaBanner'
+import { CarteCommunes } from '@/components/sections/CarteGrandBesancon'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Dépannage chauffage dans le Grand Besançon, 13 communes',
@@ -63,6 +64,11 @@ export default function ZonesHub() {
           <AnimatedSection className="max-w-colonne rounded-socle border-l-2 border-laiton-franc bg-calcaire-voile p-6 lg:p-8">
             <p className="text-lecture text-fonte-nuit">{citable}</p>
           </AnimatedSection>
+
+          {/* La carte des communes, avec l'atelier (kickoff 30/11/2026, partie E2). */}
+          <div className="mx-auto mt-12 max-w-3xl">
+            <CarteCommunes />
+          </div>
 
           <ul className="mt-12 grid gap-px overflow-hidden rounded-socle border border-calcaire-pierre bg-calcaire-pierre sm:grid-cols-2 lg:grid-cols-3">
             {zones.map((zone, i) => (

@@ -1,0 +1,958 @@
+{
+ "/services/depannage-chaudiere-fioul": [
+  [
+   "depannage chaudiere fioul",
+   130,
+   0,
+   69.1
+  ],
+  [
+   "urgence chaudière besancon",
+   88,
+   0,
+   73.3
+  ],
+  [
+   "dépannage chauffe-eau besancon",
+   84,
+   0,
+   86.7
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   76,
+   0,
+   87.9
+  ],
+  [
+   "entretien chaudière besançon",
+   56,
+   0,
+   59.8
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   55,
+   0,
+   65.4
+  ],
+  [
+   "reparation chauffe eau besancon",
+   48,
+   0,
+   86.7
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   43,
+   0,
+   85.0
+  ],
+  [
+   "dépannage chaudière fioul",
+   38,
+   0,
+   79.6
+  ],
+  [
+   "urgence chaudière",
+   18,
+   0,
+   68.6
+  ],
+  [
+   "dépannage chaudière fioul autour de moi",
+   13,
+   0,
+   9.1
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   10,
+   0,
+   87.8
+  ],
+  [
+   "dépannage chaudiere fioul",
+   6,
+   0,
+   79.5
+  ],
+  [
+   "dépannage urgence chaudière fioul",
+   6,
+   0,
+   53
+  ],
+  [
+   "réparation chaudière fioul",
+   5,
+   0,
+   60.4
+  ],
+  [
+   "depannage chaudiere fuel",
+   2,
+   1,
+   21.5
+  ]
+ ],
+ "/services/climatisation-reversible": [
+  [
+   "installateur climatisation besancon",
+   121,
+   0,
+   76.9
+  ],
+  [
+   "installation clim besancon",
+   97,
+   0,
+   79.8
+  ],
+  [
+   "climatisation réversible besançon",
+   66,
+   0,
+   73.1
+  ],
+  [
+   "installation climatisation besançon",
+   54,
+   0,
+   81.0
+  ],
+  [
+   "entretien climatisation besançon",
+   34,
+   0,
+   84.1
+  ],
+  [
+   "installation pompe à chaleur besançon",
+   24,
+   0,
+   77
+  ],
+  [
+   "climatisation besancon",
+   8,
+   0,
+   32.5
+  ]
+ ],
+ "/services/depannage-ballon-eau-chaude": [
+  [
+   "ballon d'eau chaude besancon",
+   132,
+   0,
+   29.2
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   129,
+   0,
+   28.7
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   107,
+   0,
+   74.8
+  ],
+  [
+   "chauffe eau besancon",
+   101,
+   0,
+   39.8
+  ],
+  [
+   "mise en service chauffe-eau besancon",
+   100,
+   0,
+   80.2
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   99,
+   0,
+   74.4
+  ],
+  [
+   "dépannage chauffe-eau besancon",
+   94,
+   0,
+   66.5
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   92,
+   0,
+   65.7
+  ],
+  [
+   "reparation chauffe eau besancon",
+   91,
+   0,
+   63.7
+  ],
+  [
+   "fuite chauffe-eau besancon",
+   90,
+   0,
+   78.9
+  ],
+  [
+   "meilleur chauffe eau besancon",
+   70,
+   0,
+   76.8
+  ],
+  [
+   "achat chauffe-eau besancon",
+   66,
+   0,
+   72.0
+  ],
+  [
+   "urgence chaudière besancon",
+   44,
+   0,
+   88.5
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   42,
+   0,
+   88.0
+  ],
+  [
+   "dépannage chauffe-eau",
+   39,
+   0,
+   39.3
+  ],
+  [
+   "pose de chauffe-eau besancon",
+   38,
+   0,
+   81.4
+  ],
+  [
+   "dépannage ballon d'eau chaude",
+   37,
+   0,
+   43.6
+  ],
+  [
+   "reparation chauffe eau",
+   36,
+   0,
+   24.8
+  ],
+  [
+   "fuite chauffe eau par le bas besancon",
+   20,
+   0,
+   55.2
+  ],
+  [
+   "installation chauffe-eau besancon",
+   13,
+   0,
+   49.6
+  ],
+  [
+   "chauffe-eau basse consommation besancon",
+   12,
+   0,
+   96.3
+  ],
+  [
+   "intervention chauffe-eau",
+   11,
+   0,
+   47.5
+  ],
+  [
+   "vendeur chauffe-eau besancon",
+   9,
+   0,
+   26.7
+  ],
+  [
+   "entretien de ballon d'eau chaude bourgogne-franche-comté",
+   6,
+   0,
+   16.7
+  ],
+  [
+   "sos ballon eau",
+   6,
+   0,
+   18.2
+  ]
+ ],
+ "/services/depannage-chaudiere-gaz": [
+  [
+   "urgence chaudière",
+   149,
+   0,
+   56.4
+  ],
+  [
+   "dépannage chauffe-eau besancon",
+   112,
+   0,
+   61.1
+  ],
+  [
+   "depannage chaudiere gaz",
+   106,
+   0,
+   50.3
+  ],
+  [
+   "urgence chaudière besancon",
+   102,
+   0,
+   57.6
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   98,
+   0,
+   68.8
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   88,
+   0,
+   63.1
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   76,
+   0,
+   70.7
+  ],
+  [
+   "reparation chauffe eau besancon",
+   74,
+   0,
+   76.4
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   63,
+   0,
+   81.3
+  ],
+  [
+   "entretien chaudière besançon",
+   61,
+   0,
+   55.6
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   49,
+   0,
+   65.4
+  ],
+  [
+   "dépannage chaudière gaz",
+   45,
+   0,
+   84.2
+  ],
+  [
+   "réparer chaudière gaz",
+   33,
+   0,
+   62.8
+  ],
+  [
+   "dépannage urgence chaudière gaz",
+   32,
+   0,
+   54.8
+  ],
+  [
+   "dépannage chaudière gaz dimanche",
+   23,
+   0,
+   38.8
+  ],
+  [
+   "dépannage chauffage gaz",
+   23,
+   0,
+   40.2
+  ],
+  [
+   "depannage urgent chaudiere gaz",
+   21,
+   0,
+   57.2
+  ],
+  [
+   "urgence chaudiere gaz",
+   20,
+   0,
+   65.7
+  ],
+  [
+   "depannage chaudiere gaz urgence",
+   18,
+   0,
+   72.1
+  ],
+  [
+   "fuite chauffe-eau besancon",
+   16,
+   0,
+   86.7
+  ],
+  [
+   "dépannage chaudière gaz urgence",
+   14,
+   0,
+   52.8
+  ],
+  [
+   "urgence chaudière gaz",
+   14,
+   0,
+   62
+  ],
+  [
+   "dépannage urgence chaudière",
+   13,
+   0,
+   28.3
+  ],
+  [
+   "urgence depannage chaudiere gaz",
+   13,
+   0,
+   72
+  ],
+  [
+   "dépannage gaz",
+   12,
+   0,
+   95.1
+  ],
+  [
+   "dépannage chaudière gaz week end",
+   11,
+   0,
+   36.7
+  ],
+  [
+   "gaz besancon",
+   10,
+   0,
+   49.7
+  ],
+  [
+   "urgence dépannage chaudière",
+   9,
+   0,
+   60.3
+  ],
+  [
+   "chaudiere gaz reparation",
+   8,
+   0,
+   50.2
+  ],
+  [
+   "dépannage chaudiere gaz",
+   7,
+   0,
+   72.7
+  ],
+  [
+   "urgence chaudiere",
+   7,
+   0,
+   70.6
+  ],
+  [
+   "depannage chaudiere gaz 24/24",
+   6,
+   0,
+   86.2
+  ],
+  [
+   "depannage urgence chaudiere gaz",
+   6,
+   0,
+   60.7
+  ],
+  [
+   "dépannage chaudière urgence",
+   6,
+   0,
+   46.5
+  ],
+  [
+   "réparation chaudière gaz",
+   6,
+   0,
+   73.2
+  ],
+  [
+   "sos depannage chaudiere",
+   6,
+   0,
+   79
+  ],
+  [
+   "chaudiere gaz depannage",
+   5,
+   0,
+   71
+  ],
+  [
+   "depannage chaudieres gaz",
+   5,
+   0,
+   49
+  ],
+  [
+   "depanneur chaudiere gaz",
+   5,
+   0,
+   8.2
+  ],
+  [
+   "dépannage chaudière urgent",
+   5,
+   0,
+   78.2
+  ]
+ ],
+ "/services/depannage-chauffage-electrique": [
+  [
+   "dépannage chauffe-eau besancon",
+   118,
+   0,
+   82.3
+  ],
+  [
+   "reparation chauffe eau besancon",
+   75,
+   0,
+   84.4
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   69,
+   0,
+   69.0
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   61,
+   0,
+   80.5
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   51,
+   0,
+   72.5
+  ],
+  [
+   "urgence chaudière besancon",
+   49,
+   0,
+   87.4
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   37,
+   0,
+   84.4
+  ],
+  [
+   "réparateur radiateur électrique",
+   25,
+   0,
+   54.8
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   12,
+   0,
+   88.7
+  ],
+  [
+   "reparation chauffage electrique",
+   10,
+   0,
+   51.2
+  ],
+  [
+   "entretien chaudière besançon",
+   9,
+   0,
+   84
+  ],
+  [
+   "reparateur radiateur electrique",
+   8,
+   0,
+   21.9
+  ],
+  [
+   "reparation chauffage",
+   5,
+   0,
+   38.8
+  ]
+ ],
+ "/services/depannage-pompe-chaleur": [
+  [
+   "dépannage ballon d'eau chaude besancon",
+   113,
+   0,
+   59.5
+  ],
+  [
+   "urgence chaudière besancon",
+   81,
+   0,
+   76.6
+  ],
+  [
+   "dépannage chauffe-eau besancon",
+   78,
+   0,
+   77.5
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   68,
+   0,
+   77.2
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   65,
+   0,
+   75.5
+  ],
+  [
+   "entretien pompe à chaleur besançon",
+   60,
+   0,
+   58.1
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   50,
+   0,
+   73.1
+  ],
+  [
+   "reparation chauffe eau besancon",
+   44,
+   0,
+   86.9
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   5,
+   0,
+   90.4
+  ]
+ ],
+ "/services/desembouage-chauffage": [
+  [
+   "problème de chauffe-eau besancon",
+   46,
+   0,
+   74.8
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   18,
+   0,
+   69.6
+  ]
+ ],
+ "/services/entretien-annuel-chaudiere": [
+  [
+   "entretien chaudière besançon",
+   53,
+   0,
+   31.4
+  ],
+  [
+   "entretien chaudiere",
+   13,
+   0,
+   7.5
+  ],
+  [
+   "entretien chaudière",
+   11,
+   0,
+   6.1
+  ],
+  [
+   "entretien chaudière fioul autour de moi",
+   6,
+   0,
+   7.2
+  ]
+ ],
+ "/services/remplacement-chaudiere": [
+  [
+   "entretien chaudière besançon",
+   51,
+   0,
+   76.6
+  ],
+  [
+   "urgence chaudière besancon",
+   31,
+   0,
+   89.6
+  ]
+ ],
+ "/tarifs": [
+  [
+   "problème de chauffe-eau besancon",
+   14,
+   0,
+   58.4
+  ]
+ ],
+ "/zones/besancon": [
+  [
+   "problème de chauffe-eau besancon",
+   10,
+   0,
+   88
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   8,
+   0,
+   85
+  ],
+  [
+   "dépannage chauffe-eau besancon",
+   8,
+   0,
+   83.9
+  ],
+  [
+   "urgence chaudière besancon",
+   5,
+   0,
+   82
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   5,
+   0,
+   91.4
+  ]
+ ],
+ "/zones/chatillon-le-duc": [
+  [
+   "urgence chaudière besancon",
+   80,
+   0,
+   75.5
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   76,
+   0,
+   68.5
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   75,
+   0,
+   68.3
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   41,
+   0,
+   64.6
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   30,
+   0,
+   86.7
+  ]
+ ],
+ "/zones/ecole-valentin": [
+  [
+   "problème de chauffe-eau besancon",
+   77,
+   0,
+   77.1
+  ],
+  [
+   "chauffe-eau en panne besancon",
+   76,
+   0,
+   78.6
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   54,
+   0,
+   71.8
+  ],
+  [
+   "urgence chaudière besancon",
+   50,
+   0,
+   76.3
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   25,
+   0,
+   87.7
+  ]
+ ],
+ "/zones/franois": [
+  [
+   "urgence chaudière besancon",
+   81,
+   0,
+   54.3
+  ]
+ ],
+ "/zones/mamirolle": [
+  [
+   "électricien mamirolle",
+   17,
+   0,
+   70.2
+  ]
+ ],
+ "/zones/miserey-salines": [
+  [
+   "chauffe-eau en panne besancon",
+   6,
+   0,
+   92.7
+  ],
+  [
+   "urgence chaudière besancon",
+   6,
+   0,
+   84.3
+  ]
+ ],
+ "/zones/roche-lez-beaupre": [
+  [
+   "urgence chaudière besancon",
+   9,
+   0,
+   4.8
+  ]
+ ],
+ "/zones/saint-vit": [
+  [
+   "chauffe-eau en panne besancon",
+   51,
+   0,
+   83.7
+  ],
+  [
+   "dépannage ballon d'eau chaude besancon",
+   39,
+   0,
+   65.7
+  ],
+  [
+   "problème de chauffe-eau besancon",
+   33,
+   0,
+   72.8
+  ],
+  [
+   "urgence chaudière besancon",
+   33,
+   0,
+   87
+  ],
+  [
+   "dépannage chauffe-eau besancon",
+   28,
+   0,
+   70.6
+  ],
+  [
+   "intervention chauffe-eau besancon",
+   24,
+   0,
+   68
+  ],
+  [
+   "urgence chauffe-eau besancon",
+   15,
+   0,
+   84.9
+  ],
+  [
+   "atmc saint vit",
+   14,
+   0,
+   42.9
+  ],
+  [
+   "entretien chaudière besançon",
+   14,
+   0,
+   78.1
+  ],
+  [
+   "reparation chauffe eau besancon",
+   14,
+   0,
+   78.5
+  ],
+  [
+   "chauffagiste autour de moi",
+   5,
+   0,
+   8.6
+  ],
+  [
+   "urgence chaudière",
+   5,
+   0,
+   93.2
+  ]
+ ],
+ "/zones/thise": [
+  [
+   "urgence chaudière besancon",
+   42,
+   0,
+   83.5
+  ],
+  [
+   "chauffagiste thise",
+   5,
+   0,
+   24.4
+  ]
+ ]
+}

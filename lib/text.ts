@@ -46,3 +46,46 @@ export function paragraphes(texte: string): string[] {
     .map((p) => p.trim())
     .filter(Boolean)
 }
+
+/** Mots d'un texte. */
+const nbMots = (t: string) => t.split(/\s+/).filter(Boolean).length
+
+/**
+ * Paragraphes de 45 mots au plus (kickoff Rémy du 30/11/2026, #R67) : un paragraphe trop long est
+ * coupé en morceaux équilibrés, et seulement à une fin de phrase (un point, puis une majuscule).
+ * Aucun mot n'est ajouté, retiré ni déplacé ; une phrase seule de plus de 45 mots reste entière.
+ */
+export function paragraphesCourts(texte: string, max = 45): string[] {
+  return paragraphes(texte).flatMap((p) => {
+    if (nbMots(p) <= max) return [p]
+    const phrases = p.split(/(?<=[.!?…])\s+(?=[A-ZÀ-ÝÉÈÊ«"(])/)
+    const mots = phrases.map(nbMots)
+    const n = phrases.length
+    // Partition en k morceaux consécutifs qui rend le plus long le plus court (programmation dynamique).
+    for (let k = Math.ceil(nbMots(p) / max); k <= n; k++) {
+      const somme = (i: number, j: number) => mots.slice(i, j).reduce((a, b) => a + b, 0)
+      const meilleur: number[][] = Array.from({ length: k + 1 }, () => Array(n + 1).fill(Infinity))
+      const coupe: number[][] = Array.from({ length: k + 1 }, () => Array(n + 1).fill(0))
+      meilleur[0][0] = 0
+      for (let m = 1; m <= k; m++)
+        for (let j = 1; j <= n; j++)
+          for (let i = m - 1; i < j; i++) {
+            const v = Math.max(meilleur[m - 1][i], somme(i, j))
+            if (v < meilleur[m][j]) {
+              meilleur[m][j] = v
+              coupe[m][j] = i
+            }
+          }
+      if (meilleur[k][n] <= max || k === n) {
+        const morceaux: string[] = []
+        for (let m = k, j = n; m > 0; m--) {
+          const i = coupe[m][j]
+          morceaux.unshift(phrases.slice(i, j).join(' '))
+          j = i
+        }
+        return morceaux
+      }
+    }
+    return [p]
+  })
+}

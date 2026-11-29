@@ -539,6 +539,16 @@
 .carte-communes .carte-nom-centre { font-size: 32px; font-weight: 700; }
 .carte-communes .carte-filet { stroke: theme('colors.fonte.abysse'); stroke-width: 1.5; fill: none; }
 .carte-communes .carte-point { fill: theme('colors.fonte.abysse'); }
+/* L'atelier (kickoff 30/11/2026) : un point laiton qui pulse ; « réduire les animations » : halo figé. */
+.carte-communes .atelier-halo { fill: theme('colors.laiton.franc'); transform-box: fill-box; transform-origin: center; opacity: 0.45; }
+.carte-communes .atelier-point { fill: theme('colors.laiton.franc'); stroke: #fff; stroke-width: 3.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .carte-communes .atelier-halo { animation: atelier-pulse 2.4s ease-out infinite; }
+}
+@keyframes atelier-pulse {
+  0% { transform: scale(0.6); opacity: 0.8; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
 @media (max-width: 1023px) {
   .carte-communes .carte-nom { font-size: 30px; stroke-width: 7px; }
   .carte-communes .carte-nom-centre { font-size: 44px; }

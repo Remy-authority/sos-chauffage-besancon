@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { siteConfig } from '@/config/site.config'
+import { atelier, texteAdresse } from '@/components/ui/Atelier'
 import { getServices, getZones } from '@/lib/content'
 import { Logo } from '@/components/ui/Logo'
 import { LiveDot } from '@/components/ui/LiveDot'
@@ -70,6 +71,7 @@ export function Footer() {
                 <li><Link href="/conseils" className={LIEN}>Conseils chauffage</Link></li>
                 <li><a href={`mailto:${siteConfig.email}`} className={LIEN}>{siteConfig.email}</a></li>
                 <li className={`${LIEN} hover:text-calcaire-brume`}>{siteConfig.city}, {siteConfig.departmentName} ({siteConfig.department})</li>
+                {atelier && <li className={`${LIEN} hover:text-calcaire-brume`}>{atelier.libelle} : {texteAdresse()}</li>}
                 <li className={`${LIEN} hover:text-calcaire-brume`}>Ouvert {siteConfig.availability}</li>
               </ul>
             </VoletPied>

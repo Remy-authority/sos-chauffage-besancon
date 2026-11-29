@@ -5,7 +5,9 @@ import { getTarifs } from '@/lib/content'
 import type { SourceRef } from '@/lib/content'
 import { buildMetadata } from '@/lib/seo'
 import { siteConfig } from '@/config/site.config'
-import { PageHeader } from '@/components/layout/PageHeader'
+import { BlocUnPage } from '@/components/sections/BlocUnPage'
+import { ALTS_BLOC1, VISUELS_TARIFS, descriptionBloc1 } from '@/lib/bloc1-pages'
+import { paragraphesCourts } from '@/lib/text'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
 import { Button } from '@/components/ui/Button'
@@ -53,19 +55,31 @@ export default function TarifsPage() {
 
   return (
     <>
-      <Breadcrumbs items={[{ name: 'Accueil', path: '/' }, { name: 'Tarifs', path: '/tarifs' }]} />
+      <BlocUnPage
+        photo="tarifs"
+        alt={ALTS_BLOC1.tarifs}
+        surtitre={`Tarifs · ${siteConfig.city}`}
+        titre={t.h1}
+        description={descriptionBloc1('tarifs')}
+      />
 
-      <PageHeader eyebrow="Tarifs" title={t.h1} subtitle={t.intro}>
-        <p className="mt-7 flex items-center justify-center gap-3 text-legende text-calcaire-ombre lg:justify-start">
-          <span aria-hidden="true" className="h-px w-6 bg-laiton-franc" />
-          Fourchettes relevées le {t.miseAJour}
-        </p>
-      </PageHeader>
+      <Breadcrumbs sousBloc1 items={[{ name: 'Accueil', path: '/' }, { name: 'Tarifs', path: '/tarifs' }]} />
 
       {/* Grille, un tableau par famille. Au téléphone, chaque ligne devient une
           carte empilée et centrée : aucun défilement horizontal. */}
       <section className="plage bg-calcaire-neige" aria-label="Grille de prix">
         <div className="enceinte space-y-16">
+          <div className="max-w-colonne">
+            <div className="space-y-5 text-chapo text-fonte-nuit">
+              {paragraphesCourts(t.intro).map((p) => (
+                <p key={p.slice(0, 40)}>{p}</p>
+              ))}
+            </div>
+            <p className="mt-6 flex items-center gap-3 text-legende text-calcaire-ombre">
+              <span aria-hidden="true" className="h-px w-6 bg-laiton-franc" />
+              Fourchettes relevées le {t.miseAJour}
+            </p>
+          </div>
           {t.groupes.map((g) => (
             <AnimatedSection key={g.titre} as="section" aria-labelledby={`groupe-${g.lignes[0]?.id}`}>
               <h2
@@ -120,11 +134,11 @@ export default function TarifsPage() {
       </section>
 
       {t.blocks.length > 0 && (
-        <article className="bg-calcaire-voile py-14 lg:py-20">
+        <article className="bg-calcaire-voile py-12 lg:py-20">
           <div className="enceinte max-w-colonne">
-            <div className="corps-edito space-y-10">
-              {t.blocks.map((b) => (
-                <ServiceBlock key={b.heading} block={b} />
+            <div className="corps-edito space-y-12 [&_h2]:mt-0">
+              {t.blocks.map((b, i) => (
+                <ServiceBlock key={b.heading} block={b.image ? b : { ...b, ...VISUELS_TARIFS[i] }} />
               ))}
             </div>
           </div>

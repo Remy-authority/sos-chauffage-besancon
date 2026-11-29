@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
-import { extractNumberedSteps } from '@/lib/text'
+import { extractNumberedSteps, paragraphesCourts } from '@/lib/text'
 import type { ContentBlock } from '@/lib/content'
 import CoupeBallon from '@/components/ui/graphiques/CoupeBallon'
 
@@ -23,7 +23,7 @@ export function ServiceBlock({ block, eager = false }: { block: ContentBlock; ea
 
       {etapes ? (
         <>
-          {etapes.lead && <p>{etapes.lead}</p>}
+          {etapes.lead && paragraphesCourts(etapes.lead).map((p) => <p key={p.slice(0, 40)}>{p}</p>)}
           <ol className="mt-7 space-y-0">
             {etapes.steps.map((etape, i) => (
               <li key={etape.slice(0, 32)} className="relative flex gap-5 pb-7 last:pb-0">
@@ -42,10 +42,7 @@ export function ServiceBlock({ block, eager = false }: { block: ContentBlock; ea
           </ol>
         </>
       ) : (
-        block.body
-          .split(/\n\s*\n/)
-          .filter((p) => p.trim())
-          .map((p) => <p key={p.slice(0, 40)}>{p.trim()}</p>)
+        paragraphesCourts(block.body).map((p) => <p key={p.slice(0, 40)}>{p}</p>)
       )}
 
       {block.dessin === 'coupe-ballon' && (
