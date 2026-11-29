@@ -6,7 +6,7 @@ import type { SourceRef } from '@/lib/content'
 import { buildMetadata } from '@/lib/seo'
 import { siteConfig } from '@/config/site.config'
 import { BlocUnPage } from '@/components/sections/BlocUnPage'
-import { ALTS_BLOC1, VISUELS_TARIFS, descriptionBloc1 } from '@/lib/bloc1-pages'
+import { ALTS_BLOC1, VISUELS_TARIFS } from '@/lib/bloc1-pages'
 import { paragraphesCourts } from '@/lib/text'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
@@ -60,7 +60,7 @@ export default function TarifsPage() {
         alt={ALTS_BLOC1.tarifs}
         surtitre={`Tarifs · ${siteConfig.city}`}
         titre={t.h1}
-        description={descriptionBloc1('tarifs')}
+        description={t.phraseBloc1 ?? ''}
       />
 
       <Breadcrumbs sousBloc1 items={[{ name: 'Accueil', path: '/' }, { name: 'Tarifs', path: '/tarifs' }]} />

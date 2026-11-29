@@ -38,6 +38,8 @@ export interface Service {
   /** Intitulé court (nav / carte). */
   navTitle: string
   h1: string
+  /** Phrase du bloc 1 (deux lignes), propre à la page. */
+  phraseBloc1?: string
   metaTitle: string
   metaDescription: string
   /** Icône logique (mappée côté UI par ST-3). */
@@ -88,6 +90,8 @@ export interface Zone {
   metaTitle: string
   metaDescription: string
   h1: string
+  /** Phrase du bloc 1 (deux lignes), propre à la page. */
+  phraseBloc1?: string
   intro: string
   blocks: ContentBlock[]
   /** Communes limitrophes (maillage / contenu unique). */
@@ -151,6 +155,8 @@ export interface Tarifs {
   metaTitle: string
   metaDescription: string
   h1: string
+  /** Phrase du bloc 1 (deux lignes), propre à la page. */
+  phraseBloc1?: string
   intro: string
   miseAJour: string
   groupes: TarifGroupe[]

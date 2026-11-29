@@ -3,9 +3,10 @@
  *
  * Le H1 affiché reste celui du contenu (`h1` des JSON, aussi lu par les données structurées),
  * sauf quand il ne tient pas sur deux lignes : il est alors raccourci ICI, sans toucher au JSON.
- * Une phrase par page, propre à elle, jamais deux fois la même : pour une commune, tirée de son
- * fait sourcé (geo.api.gouv.fr) ; pour une prestation, de sa propre page ; pour les tarifs, d'une
- * fourchette déjà publiée et sourcée sur /tarifs. Aucun chiffre neuf.
+ * La phrase du bloc 1 vit dans le JSON de chaque page (`phraseBloc1`), là où check-footprint.py
+ * la compare aux sites frères : une par page, jamais deux fois la même ; pour une commune, tirée
+ * de son fait sourcé (geo.api.gouv.fr) ; pour une prestation, de sa propre page ; pour les tarifs,
+ * d'une fourchette déjà publiée et sourcée sur /tarifs. Aucun chiffre neuf.
  */
 
 export const TITRES_BLOC1: Record<string, string> = {
@@ -17,33 +18,6 @@ export const TITRES_BLOC1: Record<string, string> = {
   'service/desembouage-chauffage': 'Désembouage de chauffage à Besançon',
 }
 
-export const DESCRIPTIONS_BLOC1: Record<string, string> = {
-  'zone/avanne-aveney': 'Rive gauche du Doubs, à l’ouest de Besançon : votre chaudière dépannée 7j/7.',
-  'zone/besancon': 'La plus grande commune du Doubs, dépannée quartier par quartier, 7j/7.',
-  'zone/chatillon-le-duc': 'Au nord de Besançon, 2 042 habitants : nous y dépannons gaz, fioul et électrique.',
-  'zone/ecole-valentin': 'Au nord-ouest de Besançon, sur 3,2 km² : chaudière en panne, nous venons 7j/7.',
-  'zone/franois': 'À l’ouest de Besançon, 2 257 habitants : la panne cernée au téléphone d’abord.',
-  'zone/mamirolle': 'Sur le premier plateau, au sud-est : nous montons dépanner votre chaudière.',
-  'zone/marchaux-chaudefontaine': 'Au nord-est de Besançon, sur 16,4 km² : le tarif annoncé avant de venir.',
-  'zone/miserey-salines': 'Au nord-ouest de Besançon, 2 661 habitants : votre chauffage dépanné 7j/7.',
-  'zone/pirey': 'À l’ouest de Besançon, sur 6,8 km² : chaudière gaz ou fioul dépannée 7j/7.',
-  'zone/roche-lez-beaupre': 'Au bord du Doubs, au nord-est : nous dépannons votre chaudière 7j/7.',
-  'zone/saint-vit': 'À mi-chemin de Dole, 5 133 habitants : nous dépannons gaz, fioul et ballon.',
-  'zone/serre-les-sapins': 'À l’ouest de Besançon, sur 5,3 km² : la panne cernée, puis le tarif annoncé.',
-  'zone/thise': 'Au nord-est de Besançon, 2 994 habitants : chaudière ou ballon dépanné 7j/7.',
-
-  'service/climatisation-reversible': 'Chauffage l’hiver, fraîcheur l’été : posée sans gros travaux à Besançon.',
-  'service/depannage-ballon-eau-chaude': 'Plus d’eau chaude ou une flaque au sol : nous dépannons votre ballon 7j/7.',
-  'service/depannage-chaudiere-fioul': 'Là où le gaz ne dessert pas la rue, le fioul chauffe : nous le dépannons 7j/7.',
-  'service/depannage-chaudiere-gaz': 'Chauffage et eau chaude coupés d’un coup : nous dépannons votre chaudière gaz.',
-  'service/depannage-chauffage-electrique': 'Thermostat, résistance ou fil pilote : le radiateur se répare, rarement se change.',
-  'service/depannage-pompe-chaleur': 'Une PAC qui décroche en plein hiver : nous la dépannons, air-eau ou air-air.',
-  'service/desembouage-chauffage': 'Radiateurs froids, circuit qui chauffe mal : c’est lui qu’il faut nettoyer.',
-  'service/entretien-annuel-chaudiere': 'Obligatoire chaque année : l’entretien fait, l’attestation d’entretien remise.',
-  'service/remplacement-chaudiere': 'Quinze à vingt ans de confort en jeu : le bon choix, pas celui de l’urgence.',
-
-  tarifs: 'Dépannage d’une chaudière gaz : 100 à 300 €, et votre prix dit avant de venir.',
-}
 
 /** Texte de la photo quand le bloc 1 n'utilise pas la photo de tête d'avant (son texte décrivait une autre image). */
 export const ALTS_BLOC1: Record<string, string> = {
@@ -52,7 +26,6 @@ export const ALTS_BLOC1: Record<string, string> = {
 }
 
 export const titreBloc1 = (cle: string, h1: string) => TITRES_BLOC1[cle] ?? h1
-export const descriptionBloc1 = (cle: string) => DESCRIPTIONS_BLOC1[cle] ?? ''
 
 /**
  * Photos ajoutées au corps des prestations pour qu'aucune suite de plus de deux volets ne reste

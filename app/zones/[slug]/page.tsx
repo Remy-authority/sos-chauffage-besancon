@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react'
 import { getServices, getZone, getZones } from '@/lib/content'
 import { buildMetadata, jsonLdScript, zoneJsonLd } from '@/lib/seo'
 import { paragraphesCourts } from '@/lib/text'
-import { ALTS_BLOC1, descriptionBloc1, titreBloc1 } from '@/lib/bloc1-pages'
+import { ALTS_BLOC1, titreBloc1 } from '@/lib/bloc1-pages'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Faq } from '@/components/ui/Faq'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
@@ -66,7 +66,7 @@ export default function ZonePage({ params }: { params: { slug: string } }) {
         alt={ALTS_BLOC1[cle] ?? zone.imageAlt ?? `${zone.name} (${zone.postalCode}), commune du Grand Besançon`}
         surtitre={`${zone.name} · ${zone.postalCode}`}
         titre={titreBloc1(cle, zone.h1)}
-        description={descriptionBloc1(cle)}
+        description={zone.phraseBloc1 ?? ''}
       />
 
       <Breadcrumbs

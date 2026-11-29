@@ -8,7 +8,7 @@ import { getRelatedArticles, getService, getServices, getZones } from '@/lib/con
 import { buildMetadata, jsonLdScript, serviceJsonLd } from '@/lib/seo'
 import { siteConfig } from '@/config/site.config'
 import { paragraphesCourts } from '@/lib/text'
-import { descriptionBloc1, titreBloc1, VISUELS_CORPS } from '@/lib/bloc1-pages'
+import { titreBloc1, VISUELS_CORPS } from '@/lib/bloc1-pages'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Faq } from '@/components/ui/Faq'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
@@ -71,7 +71,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         alt={service.imageAlt ?? service.h1}
         surtitre={`${service.navTitle} · ${siteConfig.city}`}
         titre={titreBloc1(cle, service.h1)}
-        description={descriptionBloc1(cle)}
+        description={service.phraseBloc1 ?? ''}
       />
 
       <Breadcrumbs
