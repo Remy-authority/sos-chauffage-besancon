@@ -53,6 +53,19 @@ function Photo({ photo, alt, mobile }: { photo: string; alt: string; mobile: boo
   )
 }
 
+/** Met le mot du lieu en laiton dans une ligne du titre (même police, la largeur ne change pas). */
+function AvecAccent({ ligne, mot }: { ligne: string; mot?: string }) {
+  const i = mot ? ligne.lastIndexOf(mot) : -1
+  if (!mot || i < 0) return <>{ligne}</>
+  return (
+    <>
+      {ligne.slice(0, i)}
+      <span className="mot-laiton">{mot}</span>
+      {ligne.slice(i + mot.length)}
+    </>
+  )
+}
+
 type Props = {
   /** Nom des fichiers dans public/bloc1, sans « -tel.webp » ni « -ordi.webp ». */
   photo: string
@@ -71,6 +84,8 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
   const lignesTexte = enDeuxLignes(description, 'texte')
   const kTitre = tailleCqi(lignesTitre, 'titre')
   const kTexte = tailleCqi(lignesTexte, 'texte')
+  // Le lieu (dernier mot après « à ») passe en laiton, comme « 7j/7 » dans le titre de l'accueil.
+  const motAccent = [...titre.matchAll(/(?:^|\s)à\s+([^\s,]+)/g)].pop()?.[1]
 
   return (
     <section
@@ -106,7 +121,7 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
                 {lignesTitre.map((ligne, i) => (
                   <span key={i} className="block whitespace-nowrap">
                     {i > 0 && <span className="sr-only"> </span>}
-                    {ligne}
+                    <AvecAccent ligne={ligne} mot={motAccent} />
                   </span>
                 ))}
               </h1>
