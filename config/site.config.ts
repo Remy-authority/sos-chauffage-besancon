@@ -15,6 +15,34 @@
  *   - Tout ce qui est marqué DEMO attend une donnée réelle de Rémy.
  */
 
+/**
+ * Atelier de l'entreprise (kickoff Rémy du 30/11/2026, modèle sos-chauffage-reims.fr) : la rue et la
+ * commune, sans numéro, relevées sur adresse.data.gouv.fr (« Rue de Besançon, 25720 Beure », score
+ * 0,96). Affiché sur la carte des communes, la page contact et le pied de page, jamais au bloc 1.
+ * Jamais dans les données structurées, jamais de lien vers une fiche, jamais de nom.
+ * Le partenaire part : `ATELIER = null`, le jour même (#R75). Plus rien ne s'affiche nulle part.
+ */
+type Atelier = {
+  libelle: string
+  rue: string
+  ville: string
+  lat: number
+  lon: number
+  note: number | null
+  avis: number | null
+  releveLe: string
+}
+const ATELIER: Atelier | null = {
+  libelle: 'Notre atelier',
+  rue: 'rue de Besançon',
+  ville: 'Beure',
+  lat: 47.208994,
+  lon: 6.003769,
+  note: null,
+  avis: null,
+  releveLe: '2026-11-30',
+}
+
 export type SiteConfig = typeof siteConfig
 
 export const siteConfig = {
@@ -115,6 +143,9 @@ export const siteConfig = {
     'Chauffage électrique et thermostats',
     'Climatisation réversible air-air',
   ],
+
+  /* ── Atelier (carte, contact, pied de page ; jamais au bloc 1 ni en JSON-LD) ── */
+  atelier: ATELIER,
 
   /* ── Zone d'intervention (schema areaServed + section zones) ── */
   serviceArea: {

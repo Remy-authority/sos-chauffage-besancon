@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
-import { Clock, Mail, MapPin, PhoneCall } from 'lucide-react'
+import { Clock, Mail, MapPin, PhoneCall, Wrench } from 'lucide-react'
 import { siteConfig } from '@/config/site.config'
+import { atelier, texteAdresse } from '@/components/ui/Atelier'
 import { buildMetadata } from '@/lib/seo'
 import { AnimatedSection } from '@/components/ui/AnimatedSection'
 import { Button } from '@/components/ui/Button'
@@ -32,6 +33,8 @@ const COORDONNEES = [
     intitule: 'Zone',
     valeur: `${siteConfig.city} et les communes du Grand Besançon`,
   },
+  // L'atelier (kickoff 30/11/2026) : la rue seule, sans numéro ni nom d'entreprise.
+  ...(atelier ? [{ icone: Wrench, intitule: atelier.libelle, valeur: texteAdresse() ?? '' }] : []),
 ]
 
 export default function ContactPage() {

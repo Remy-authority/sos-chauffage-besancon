@@ -4,6 +4,7 @@
   "icon": "chaudiere-gaz",
   "navTitle": "Dépannage chaudière gaz",
   "h1": "Dépannage urgence chaudière gaz à Besançon",
+  "phraseBloc1": "Chauffage et eau chaude coupés d’un coup : nous dépannons votre chaudière gaz.",
   "metaTitle": "Dépannage chaudière gaz à Besançon, intervention urgence",
   "metaDescription": "Panne de chaudière gaz à Besançon. Diagnostic, devis transparent, intervention rapide. Chauffagiste disponible 7j/7, de 8 h à 18 h.",
   "imageAlt": "Chauffagiste réglant le tableau de commande d’une chaudière murale gaz ouverte, dans une buanderie rénovée",
@@ -23,6 +24,7 @@
     },
     {
       "heading": "Ce que le code erreur nous apprend avant même de venir",
+      "dessin": "chaudiere-gaz",
       "body": "Presque toutes les chaudières murales récentes affichent un code quand elles se verrouillent. Ce code désigne le capteur ou la sécurité qui a déclenché l'arrêt, et il diffère d'une marque à l'autre.\n\nNous vous le demandons au téléphone, avec la marque et l'âge approximatif de l'appareil. Ces trois informations permettent d'arriver avec la bonne pièce plutôt que de faire un premier passage de repérage.\n\nVous pouvez tenter un réarmement, une fois. Si le défaut revient au troisième essai, arrêtez. Sur un défaut d'allumage, l'insistance envoie du gaz dans une chambre de combustion qui ne s'allume pas."
     },
     {

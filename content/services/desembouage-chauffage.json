@@ -4,6 +4,7 @@
   "icon": "desembouage",
   "navTitle": "Désembouage du circuit",
   "h1": "Désembouage et nettoyage du circuit de chauffage à Besançon",
+  "phraseBloc1": "Radiateurs froids, circuit qui chauffe mal : c’est lui qu’il faut nettoyer.",
   "metaTitle": "Désembouage du circuit de chauffage à Besançon, nettoyage",
   "metaDescription": "Radiateurs froids et circuit qui chauffe mal à Besançon. Désembouage, nettoyage de circuit de chauffage et équilibrage par un chauffagiste.",
   "imageAlt": "Pompe de désembouage raccordée à un radiateur, eau redevenue claire dans le filtre, séjour lumineux",
@@ -16,6 +17,7 @@
   "blocks": [
     {
       "heading": "Reconnaître un circuit embouté",
+      "dessin": "circuit-emboue",
       "body": "Plusieurs signes se recoupent. Des radiateurs chauds en haut et froids en bas : la boue se dépose par gravité au fond de l'émetteur et bloque la circulation dans la partie basse.\n\nAttention, le symptôme inverse, froid en haut et chaud en bas, désigne de l'air et se règle par une simple purge. Des radiateurs éloignés de la chaudière qui ne montent jamais en température alors que les plus proches chauffent bien.\n\nUn circulateur qui force, devient bruyant ou tombe en panne prématurément parce qu'il pousse contre une résistance anormale. Une eau qui sort noire ou brunâtre lors d'une purge.\n\nEnfin, une consommation qui augmente sans changement d'usage, la chaudière compensant la mauvaise circulation en tournant plus longtemps."
     },
     {

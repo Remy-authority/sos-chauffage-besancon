@@ -99,6 +99,11 @@
   .plage {
     @apply py-20 lg:py-28;
   }
+  /* Pages intérieures (communes, prestations, tarifs, 30/11/2026) : 48 px par bloc au téléphone,
+     jamais plus de 56 (#R61) ; le rythme de l'accueil (.plage) ne change pas. */
+  .plage-page {
+    @apply py-12 lg:py-20;
+  }
   .plage-courte {
     @apply py-14 lg:py-20;
   }
@@ -505,45 +510,73 @@
 }
 
 /* ---------------------------------------------------------------------------
-   Carte dessinée du Grand Besançon (accueil, bloc 6 ; #R60). Les communes
-   apparaissent en cascade (--i = rang de distance au centre), Besançon plus
-   sombre, survol plus franc, nom en halo clair pour rester lisible sur le vert.
+   Carte du secteur de 30 km (#R60, refaite le 30/11/2026, modèle carreleur-aurillac.fr).
+   Le vert part de Besançon et s'étend en cercle quand la carte entre à l'écran
+   (data-anim posé par <Apparitions>), l'anneau des 30 km arrive ensuite. « Agrandir la
+   carte » (téléphone, tablette) la grossit 2,5 fois dans son cadre carré.
    --------------------------------------------------------------------------- */
-.carte-communes .carte-commune,
-.carte-communes .carte-centre {
-  stroke: theme('colors.calcaire.neige');
-  stroke-width: 2.5;
-  stroke-linejoin: round;
-  transition: fill 0.6s ease-out calc(var(--i, 0) * 70ms + 150ms);
+.carte-secteur .carte-vert {
+  clip-path: circle(75% at var(--cx) var(--cy));
+  transition: clip-path 1.8s cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
 }
-.carte-communes .carte-commune { fill: theme('colors.jura.tendre'); }
-.carte-communes .carte-centre { fill: theme('colors.jura.dense'); }
-.carte-communes[data-anim='pret'] .carte-commune,
-.carte-communes[data-anim='pret'] .carte-centre { fill: theme('colors.calcaire.pierre'); }
-.carte-communes .carte-lien { cursor: pointer; outline: none; }
-.carte-communes .carte-lien:hover .carte-commune,
-.carte-communes .carte-lien:focus-visible .carte-commune { fill: theme('colors.jura.franc'); transition-delay: 0s; }
-.carte-communes .carte-lien:hover .carte-centre,
-.carte-communes .carte-lien:focus-visible .carte-centre { fill: theme('colors.jura.sombre'); transition-delay: 0s; }
-.carte-communes .carte-etiquettes { pointer-events: none; }
-.carte-communes .carte-nom {
+.carte-secteur[data-anim='pret'] .carte-vert { clip-path: circle(0% at var(--cx) var(--cy)); transition: none; }
+.carte-secteur .carte-rayon { stroke: theme('colors.jura.dense'); fill: none; opacity: 0.85; transition: opacity 0.6s ease-out 1.6s; }
+.carte-secteur .carte-rayon-km { fill: theme('colors.jura.dense'); stroke: theme('colors.calcaire.neige'); stroke-width: 7px; paint-order: stroke; }
+.carte-secteur[data-anim='pret'] .carte-rayon { opacity: 0; transition: none; }
+.carte-secteur .carte-lien { cursor: pointer; outline: none; }
+.carte-secteur .carte-page { fill: transparent; stroke: theme('colors.jura.dense'); stroke-width: 1.6; transition: fill 0.2s; }
+.carte-secteur .carte-ici { fill: theme('colors.laiton.franc'); fill-opacity: 0.55; stroke: theme('colors.laiton.patine'); stroke-width: 2.4; }
+.carte-secteur .carte-lien:hover .carte-page,
+.carte-secteur .carte-lien:focus-visible .carte-page { fill: theme('colors.jura.franc'); fill-opacity: 0.45; }
+.carte-secteur .carte-noms text {
   font-family: var(--police-texte), system-ui, sans-serif;
-  font-size: 22px;
-  font-weight: 600;
-  fill: theme('colors.fonte.abysse');
   paint-order: stroke;
   stroke: theme('colors.calcaire.neige');
-  stroke-width: 6px;
   stroke-linejoin: round;
 }
-.carte-communes .carte-nom-centre { font-size: 32px; font-weight: 700; }
-.carte-communes .carte-filet { stroke: theme('colors.fonte.abysse'); stroke-width: 1.5; fill: none; }
-.carte-communes .carte-point { fill: theme('colors.fonte.abysse'); }
-@media (max-width: 1023px) {
-  .carte-communes .carte-nom { font-size: 30px; stroke-width: 7px; }
-  .carte-communes .carte-nom-centre { font-size: 44px; }
-  .carte-communes .carte-filet { stroke-width: 2.5; }
+.carte-secteur .carte-nom-page { fill: theme('colors.fonte.abysse'); }
+.carte-secteur .carte-nom-autre { fill: theme('colors.calcaire.basalte'); }
+.carte-secteur .carte-nom-ici { fill: theme('colors.laiton.patine'); }
+.carte-secteur .carte-centre-point { fill: theme('colors.fonte.abysse'); stroke: theme('colors.calcaire.neige'); }
+/* L'atelier (kickoff 30/11/2026) : un point laiton qui pulse ; « réduire les animations » : halo figé. */
+.carte-secteur .atelier-halo { fill: theme('colors.laiton.franc'); transform-box: fill-box; transform-origin: center; opacity: 0.45; }
+.carte-secteur .atelier-point { fill: theme('colors.laiton.franc'); stroke: #fff; stroke-width: 3.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .carte-secteur .atelier-halo { animation: atelier-pulse 2.4s ease-out infinite; }
 }
+@keyframes atelier-pulse {
+  0% { transform: scale(0.6); opacity: 0.8; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.carte-secteur [data-grande] .carte-cadre { aspect-ratio: 1; overflow: auto; overscroll-behavior: contain; }
+.carte-secteur [data-grande] .carte-plan { width: 250%; }
+@media (prefers-reduced-motion: reduce) {
+  .carte-secteur .carte-vert, .carte-secteur .carte-rayon { transition: none; }
+  .carte-secteur[data-anim='pret'] .carte-vert { clip-path: circle(75% at var(--cx) var(--cy)); }
+  .carte-secteur[data-anim='pret'] .carte-rayon { opacity: 0.85; }
+}
+
+/* Schémas dessinés des prestations (30/11/2026) : hélice et circulateur qui tournent, flamme qui
+   vacille, voyant qui clignote, chaleur qui monte, air ou courant qui file. Rien ne bouge si
+   « réduire les animations » est demandé : le dessin reste lisible, figé. */
+@media (prefers-reduced-motion: no-preference) {
+  .dessin-tourne { animation: dessin-tourne 2.4s linear infinite; }
+  .dessin-flamme { animation: dessin-flamme 0.9s ease-in-out infinite alternate; }
+  .dessin-clignote { animation: picto-clignote 1.1s steps(2, jump-none) infinite alternate; }
+  .dessin-chaleur { animation: dessin-chaleur 2.4s ease-in-out infinite; }
+  .dessin-souffle { animation: dessin-souffle 1.2s linear infinite; }
+}
+@keyframes dessin-tourne { to { transform: rotate(360deg); } }
+@keyframes dessin-flamme {
+  from { transform: scale(1, 1); }
+  to { transform: scale(0.94, 1.08); }
+}
+@keyframes dessin-chaleur {
+  0% { opacity: 0; transform: translateY(8px); }
+  40% { opacity: 0.9; }
+  100% { opacity: 0; transform: translateY(-14px); }
+}
+@keyframes dessin-souffle { to { stroke-dashoffset: -56; } }
 
 /* Lignes équilibrées : pas de mot orphelin en bout de titre ni de paragraphe. */
 h1, h2, h3, .text-titre-s, .text-titre-m, .text-titre-l, .text-titre-xl { text-wrap: balance; }

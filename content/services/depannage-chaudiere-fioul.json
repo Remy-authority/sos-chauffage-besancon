@@ -4,6 +4,7 @@
   "icon": "chaudiere-fioul",
   "navTitle": "Dépannage chaudière fioul",
   "h1": "Dépannage chaudière fioul urgent à Besançon",
+  "phraseBloc1": "Là où le gaz ne dessert pas la rue, le fioul chauffe : nous le dépannons à domicile.",
   "metaTitle": "Réparation chaudière fioul Besançon, dépannage urgent",
   "metaDescription": "Chaudière fioul en panne à Besançon. Chauffagiste fioul en urgence 7j/7, diagnostic, réparation et entretien annuel obligatoire.",
   "imageAlt": "Chauffagiste contrôlant le brûleur d’une chaudière fioul au sol, façade ouverte, dans une chaufferie propre",
@@ -16,6 +17,7 @@
   "blocks": [
     {
       "heading": "Pourquoi une chaudière fioul s'arrête",
+      "dessin": "coupe-fioul",
       "body": "La cause la plus banale reste la cuve arrivée trop bas. La crépine aspire les dépôts du fond, la ligne se charge, le filtre se bouche et le brûleur se met en sécurité.\n\nC'est la panne classique de fin d'hiver, quand la cuve n'a pas été remplie assez tôt. Vient ensuite le gicleur usé ou encrassé, qui dégrade la pulvérisation et provoque des mises en sécurité répétées.\n\nLa cellule photorésistante encrassée ne voit plus la flamme et coupe l'alimentation par sécurité. La pompe du brûleur peut aussi perdre sa pression.\n\nSur les installations anciennes, une prise d'air sur la ligne d'aspiration produit des arrêts intermittents, difficiles à cerner sans mesure."
     },
     {

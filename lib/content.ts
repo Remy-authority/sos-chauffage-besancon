@@ -21,6 +21,19 @@ export interface FaqItem {
 }
 
 /** Un bloc de contenu structuré (H2 + corps), rempli par le Rédacteur (ST-5). */
+/** Schémas dessinés des prestations (components/ui/graphiques), un par volet au plus. */
+export type Dessin =
+  | 'coupe-ballon'
+  | 'chaudiere-gaz'
+  | 'chaudiere-entretien'
+  | 'chaudiere-remplacement'
+  | 'coupe-fioul'
+  | 'fil-pilote'
+  | 'pac-appoint'
+  | 'pac-ou-clim'
+  | 'circuit-emboue'
+  | 'facture'
+
 export interface ContentBlock {
   heading: string
   /** Corps du bloc. Placeholder tant que ST-5 n'a pas rédigé. */
@@ -29,8 +42,10 @@ export interface ContentBlock {
   image?: string
   imageAlt?: string
   imageCaption?: string
+  /** Photo montrée au téléphone seulement (Rémy, 30/11/2026 : « pas obligé de mettre une photo » sur ordinateur). */
+  imageTelephoneSeulement?: boolean
   /** Schéma dessiné (SVG animé) rendu sous le texte du bloc. */
-  dessin?: 'coupe-ballon'
+  dessin?: Dessin
 }
 
 export interface Service {
@@ -38,6 +53,8 @@ export interface Service {
   /** Intitulé court (nav / carte). */
   navTitle: string
   h1: string
+  /** Phrase du bloc 1 (deux lignes), propre à la page. */
+  phraseBloc1?: string
   metaTitle: string
   metaDescription: string
   /** Icône logique (mappée côté UI par ST-3). */
@@ -88,6 +105,8 @@ export interface Zone {
   metaTitle: string
   metaDescription: string
   h1: string
+  /** Phrase du bloc 1 (deux lignes), propre à la page. */
+  phraseBloc1?: string
   intro: string
   blocks: ContentBlock[]
   /** Communes limitrophes (maillage / contenu unique). */
@@ -151,6 +170,8 @@ export interface Tarifs {
   metaTitle: string
   metaDescription: string
   h1: string
+  /** Phrase du bloc 1 (deux lignes), propre à la page. */
+  phraseBloc1?: string
   intro: string
   miseAJour: string
   groupes: TarifGroupe[]

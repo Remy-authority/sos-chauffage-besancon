@@ -4,6 +4,7 @@
   "icon": "clim",
   "navTitle": "Climatisation réversible",
   "h1": "Installation climatisation réversible PAC air-air à Besançon",
+  "phraseBloc1": "Chauffage l’hiver, fraîcheur l’été : posée sans gros travaux à Besançon.",
   "metaTitle": "Climatisation PAC air-air Besançon, installation réversible",
   "metaDescription": "Installation climatisation réversible PAC air-air à Besançon. Chauffage en hiver, rafraîchissement en été. Entretien, dépannage, devis transparent.",
   "imageAlt": "Nettoyage au chiffon des filtres d'une unité intérieure de climatisation réversible murale, volet relevé, dans une pièce lumineuse",
@@ -23,6 +24,7 @@
     },
     {
       "heading": "Climatisation réversible ou pompe à chaleur air-eau, ne confondons pas",
+      "dessin": "pac-ou-clim",
       "body": "Les deux technologies portent le nom de pompe à chaleur, mais elles ne rendent pas le même service. La pompe à chaleur air-eau alimente le chauffage central, radiateurs ou plancher chauffant, et remplace la chaudière.\n\nLa climatisation réversible est une pompe à chaleur air-air. Elle souffle directement l'air traité dans les pièces par une ou plusieurs unités intérieures, sans toucher au circuit d'eau.\n\nElle ne remplace pas le chauffage central, elle le complète en apportant ce qu'il ne sait pas faire, rafraîchir l'été. Pour une panne sur une installation air-eau raccordée aux radiateurs, consultez la page dépannage pompe à chaleur."
     },
     {

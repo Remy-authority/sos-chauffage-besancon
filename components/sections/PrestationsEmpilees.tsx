@@ -36,15 +36,30 @@ const PHRASES: Record<string, string> = {
   'climatisation-reversible': 'Installation, entretien et dépannage de la climatisation réversible, été comme hiver.',
 }
 
-export function PrestationsEmpilees({ services }: { services: Service[] }) {
+/**
+ * Réutilisé en tête des pages des communes (30/11/2026) : `titre` y reprend « Nos prestations à
+ * <commune> » et `avecTarifs` coupe le paragraphe des tarifs, propre à l'accueil.
+ */
+export function PrestationsEmpilees({
+  services,
+  titre = 'Nos prestations de chauffage à Besançon',
+  avecTarifs = true,
+  rythme = 'plage',
+}: {
+  services: Service[]
+  titre?: string
+  avecTarifs?: boolean
+  /** `plage-page` sur les pages des communes (48 px au téléphone), `plage` à l'accueil. */
+  rythme?: string
+}) {
   return (
-    <section id="prestations" className="plage bg-calcaire-voile" aria-labelledby="prestations-titre">
+    <section id="prestations" className={`${rythme} bg-calcaire-voile`} aria-labelledby="prestations-titre">
       <div className="enceinte">
         <SectionHeader
           id="prestations-titre"
           align="center"
           eyebrow="Ce que nous faisons"
-          title="Nos prestations de chauffage à Besançon"
+          title={titre}
         />
         <ol className="mx-auto mt-12 grid max-w-colonne gap-5 sm:gap-4 lg:mt-16">
           {services.map((s, k) => (
@@ -85,6 +100,7 @@ export function PrestationsEmpilees({ services }: { services: Service[] }) {
             </li>
           ))}
         </ol>
+        {avecTarifs && (
         <p className="mx-auto mt-10 max-w-colonne text-center text-lecture text-calcaire-basalte">
           Chaque prestation a un prix annoncé avant de venir. Les fourchettes sont publiées sur{' '}
           <Link href="/tarifs" className="font-semibold text-fonte-abysse underline decoration-laiton-franc decoration-2 underline-offset-4">
@@ -92,6 +108,7 @@ export function PrestationsEmpilees({ services }: { services: Service[] }) {
           </Link>
           .
         </p>
+        )}
       </div>
     </section>
   )

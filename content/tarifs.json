@@ -2,6 +2,7 @@
   "metaTitle": "Tarifs chauffagiste à Besançon, prix dépannage et entretien",
   "metaDescription": "Combien coûte un dépannage de chaudière, un entretien annuel ou une réparation de chauffe-eau à Besançon. Fourchettes sourcées, prix annoncé avant de venir.",
   "h1": "Nos tarifs à Besançon, poste par poste",
+  "phraseBloc1": "Dépannage d’une chaudière gaz : 100 à 300 €, et votre prix dit avant de venir.",
   "intro": "Tout ce qui est chiffré ici vient d'une source publique, nommée et datée sous chaque ligne. Le montant exact dépend de l'appareil, de la panne, de la pièce et de l'heure. Il vous est annoncé au téléphone avant notre venue.",
   "miseAJour": "18 octobre 2026",
   "groupes": [
@@ -300,6 +301,7 @@
     },
     {
       "heading": "Ce qu'il y a sur la facture, et rien d'autre",
+      "dessin": "facture",
       "body": "Une ligne de déplacement, une ligne de diagnostic, puis la main-d'œuvre et les pièces, chacune avec sa référence. La majoration du soir ou du dimanche apparaît séparément quand elle s'applique.\n\nLe diagnostic reste dû si vous décidez de ne pas réparer. Il a demandé un déplacement et du temps, et il vous laisse une cause nommée, utile pour un devis de remplacement."
     },
     {

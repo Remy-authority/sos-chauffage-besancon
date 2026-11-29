@@ -1,5 +1,20 @@
 # TODO — SOS Chauffage Besançon
 
+## Bloc 1 partout (kickoff Rémy 30/11/2026), branche `bloc1-partout`, aperçu le 02/12 au plus tard
+Note AVANT des pages intérieures : 5/10. Ni accueil, ni articles, ni formulaire, ni metaTitle/metaDescription, ni texte réécrit.
+- [x] Expressions Search Console relevées : `tasks/gsc-requetes-avant-bloc1.json` (153 sur 19 pages)
+- [x] Photos du bloc 1 : 23 pages x 2 formats (Topaz, 1,92 $ sur 2 $ accordés), Besançon = PAC de /realisations
+- [x] Largeur des lettres mesurée (`lib/largeur-texte.ts`) pour 2 lignes de 320 à 1279 px
+- [x] `components/sections/BlocUnPage.tsx` (photo plein cadre, H1 et phrase en 2 lignes, bouton tel, LeadForm)
+- [x] Zones : bloc 1, cartes des prestations, texte ouvert, voisines + carte, une FAQ, formulaire de fin
+- [x] Prestations : bloc 1, volets en H2, paragraphes > 45 mots coupés, visuel tous les 2 blocs de texte, fonds alternés, une FAQ, formulaire de fin
+- [x] Tarifs : bloc 1 + phrase de fourchette sourcée, volets ouverts, une FAQ, liens inchangés
+- [x] Partie D : photos du corps vérifiées, blocs aérés (48 px au téléphone)
+- [x] Partie E : atelier rue de Besançon, Beure (carte, contact, pied de page), après A à D
+- [x] Contrôles (30/11, commit 8496529 : tout CODE 0 sauf point 5 « schéma » sur gaz, clim, tarifs, règle d accueil déjà en défaut en production ; vitesse Besançon 97 → 94) : build, check-nettete, audit-design 11/12, check-texte --interieure, footprint --depuis, 153 expressions au curl, Lighthouse x3, check-blocs-pages, captures 390/485/820/1440, relecture à froid Opus
+- [ ] Aperçu + lien de partage + captures + question du GO
+- [ ] Après GO : curl 200, Rank OS travaux + capture, indexation des seules pages non indexées, fin de site CODE 0, mesure le 14/12
+
 ## Mise à jour n°1 (kickoff 18/10/2026, `docs/KICKOFF-MAJ-18-10.md`)
 État : GO Rémy (« ok go ») le 18/10 ; les 10 chantiers sont codés sur la branche `maj-1-18-10`, aperçu Vercel livré, série de contrôles CODE 0 sur le commit c87c63e (relecture à froid faite, 6 corrections). EN LIGNE le 18/10 (main 7d12bb6), fin de site CODE 0, note 0 → 9. RESTE : Rémy demande l'indexation de l'accueil.
 Ancien todo (juillet-août 2026) : `tasks/todo-archive.md` (grep ciblé).

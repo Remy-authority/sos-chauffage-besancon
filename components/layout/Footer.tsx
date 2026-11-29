@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import { siteConfig } from '@/config/site.config'
+import { atelier, RepereAtelier, texteAdresse } from '@/components/ui/Atelier'
 import { getServices, getZones } from '@/lib/content'
 import { Logo } from '@/components/ui/Logo'
 import { LiveDot } from '@/components/ui/LiveDot'
 import { VoletPied } from '@/components/layout/VoletPied'
+import { CARTE } from '@/components/sections/carte-secteur-data'
 
 /**
  * Pied de page T3 (réécrit à la mise à jour n°1, 18/10/2026) : volets fermés au
@@ -29,8 +31,15 @@ export function Footer() {
               <Logo tone="light" />
             </Link>
             <p className="mx-auto mt-5 max-w-xs text-legende leading-6 text-calcaire-brume lg:mx-0">
-              Dépannage de chaudière, de chauffage et d’eau chaude à {siteConfig.city} et dans le Grand Besançon. Le tarif est annoncé avant de venir.
+              Dépannage de chaudière, de chauffage et d’eau chaude à {siteConfig.city} et à {CARTE.km} km autour. Le tarif est annoncé avant de venir.
             </p>
+            {/* L'adresse de l'atelier, visible sans ouvrir de volet (Rémy, 30/11/2026). */}
+            {atelier && (
+              <p className="mt-5 flex items-center justify-center gap-2 text-legende font-medium text-calcaire-neige lg:justify-start">
+                <RepereAtelier className="h-[18px] w-[14px] shrink-0 text-laiton-clair" />
+                {atelier.libelle} : {texteAdresse()}
+              </p>
+            )}
             <div className="mt-6 flex justify-center lg:justify-start">
               <LiveDot tone="light">Ligne urgence ouverte {siteConfig.availability}</LiveDot>
             </div>
@@ -70,7 +79,7 @@ export function Footer() {
                 <li><Link href="/conseils" className={LIEN}>Conseils chauffage</Link></li>
                 <li><a href={`mailto:${siteConfig.email}`} className={LIEN}>{siteConfig.email}</a></li>
                 <li className={`${LIEN} hover:text-calcaire-brume`}>{siteConfig.city}, {siteConfig.departmentName} ({siteConfig.department})</li>
-                <li className={`${LIEN} hover:text-calcaire-brume`}>Ouvert {siteConfig.availability}</li>
+                                <li className={`${LIEN} hover:text-calcaire-brume`}>Ouvert {siteConfig.availability}</li>
               </ul>
             </VoletPied>
           </div>

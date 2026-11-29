@@ -4,6 +4,7 @@
   "icon": "pac",
   "navTitle": "Dépannage pompe à chaleur",
   "h1": "Dépannage urgence pompe à chaleur à Besançon",
+  "phraseBloc1": "Une PAC qui décroche en plein hiver : nous la dépannons, air-eau ou air-air.",
   "metaTitle": "PAC en défaut à Besançon, réparation de pompe à chaleur",
   "metaDescription": "Pompe à chaleur en panne à Besançon. Dépannage d'urgence PAC air-eau et air-air, diagnostic, dégivrage, appoint et remise en service, 7j/7.",
   "imageAlt": "Technicien accroupi devant une pompe à chaleur ouverte, manomètres de contrôle raccordés au circuit, un matin de gel entre deux maisons",
@@ -27,6 +28,7 @@
     },
     {
       "heading": "Le dimensionnement de l'appoint, le point sensible ici",
+      "dessin": "pac-appoint",
       "body": "En Franche-Comté, une pompe à chaleur affronte des périodes de froid soutenu. Sa performance décroît alors, et l'installation bascule sur son appoint, résistance électrique intégrée ou chaudière conservée en relève.\n\nQuand cet appoint est trop petit, ou déclenché trop tard par la régulation, le logement ne monte plus en température et l'occupant conclut à une panne.\n\nQuand il est trop gros ou mal réglé, il tourne en permanence et la facture d'électricité s'envole sans que rien ne le signale. Nous vérifions ce point sur toute installation qui chauffe mal sans afficher de défaut."
     },
     {
