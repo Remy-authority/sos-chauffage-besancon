@@ -27,6 +27,12 @@ export function FormulaireFin({ title, subtitle }: { title: string; subtitle: st
               {siteConfig.phoneDisplay}
             </Button>
           </div>
+          {/* Les trois repères du bandeau d'appel d'avant, gardés mot pour mot (Search Console). */}
+          <ul className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-2 text-legende text-calcaire-ombre lg:justify-start">
+            <li>{siteConfig.availability}</li>
+            <li>Tarif annoncé avant l’intervention</li>
+            <li>Demande en ligne sans engagement</li>
+          </ul>
         </div>
         <div className="mx-auto w-full max-w-xl lg:col-span-7 lg:max-w-none">
           <LeadForm idPrefix="fin-" />
