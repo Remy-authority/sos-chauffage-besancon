@@ -21,6 +21,7 @@
   couverture, plan rapproché dans le corps. 2 images du 30/11 refaites et regardées (7798a59). Les ~75
   articles plus anciens GARDENT leur poêle : refonte refusée par Rémy le 30/11 (~4 $, « c'est trop »).
 - Rank OS : cockpit 341333273 (parSemaine 7, autoblogEndsAt 2027-03-05, travaux, tâche C4 cochée).
+- check-fin-de-site reste CODE 1 sur le SEUL défaut Resend (0 mail de formulaire en 30 jours, faute de demande, pas de panne). Mail technique à contact@ REFUSÉ par Rémy le 30/11 : ne pas le reproposer ; le défaut tombera seul à la prochaine demande envoyée par le formulaire.
 
 ## État précédent : bloc 1 partout EN LIGNE (30/11/2026, GO Rémy « Oui, mets-le en ligne »)
 - Kickoff Rémy du 30/11 : les 13 communes, les 9 prestations et /tarifs s'ouvrent comme l'accueil

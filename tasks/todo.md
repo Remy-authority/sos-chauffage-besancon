@@ -10,6 +10,7 @@ Point de départ GSC 28 j : articles 49 clics, 2 866 vues, position 18,0 ; site 
 - [x] Images d'articles : toutes montraient un poêle à bois ; consigne réécrite (anglais, appareil déduit du titre), 2 images du 30/11 refaites et regardées (7798a59, ~0,10 $)
 - [x] Rank OS : parSemaine 7, releveLe 30/11, autoblogEndsAt 05/03/2027, entrée travaux, tâche C4 cochée (cockpit 341333273, vérifié sur origin/main)
 - [x] Images des ~75 articles déjà publiés (poêle à bois) : NON, Rémy 30/11 « 4 dolls c'est trop », on les garde
+- [x] Défaut Resend de check-fin-de-site : mail technique refusé par Rémy (30/11), on attend la prochaine vraie demande
 - [ ] Regarder les images des 3 prochaines publications (01/12 PAC, 02/12 chaudière week-end, 03/12 PAC)
 - [ ] Mesure J+28 (28/12/2026) contre le point de départ
 
