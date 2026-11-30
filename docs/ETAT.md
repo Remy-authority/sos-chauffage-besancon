@@ -19,7 +19,7 @@
   aucun appareil nommé). `scripts/generate-article-images.mjs` réécrit le 30/11 : anglais, appareil déduit du
   slug et du titre (table `APPAREILS`, clés précises d'abord, chaudière gaz en dernier), plan large en
   couverture, plan rapproché dans le corps. 2 images du 30/11 refaites et regardées (7798a59). Les ~75
-  articles plus anciens gardent leur poêle : refonte seulement sur GO de Rémy (~4 $).
+  articles plus anciens GARDENT leur poêle : refonte refusée par Rémy le 30/11 (~4 $, « c'est trop »).
 - Rank OS : cockpit 341333273 (parSemaine 7, autoblogEndsAt 2027-03-05, travaux, tâche C4 cochée).
 
 ## État précédent : bloc 1 partout EN LIGNE (30/11/2026, GO Rémy « Oui, mets-le en ligne »)
