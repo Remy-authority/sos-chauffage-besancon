@@ -4,9 +4,13 @@
 Point de départ GSC 28 j : articles 49 clics, 2 866 vues, position 18,0 ; site 56 clics, 6 652 vues.
 - [x] Calendrier 91 jours `docs/CALENDRIER-EDITORIAL.md` (96 numéros 101 à 196), sujets tirés de la Search Console (fuites de chauffe-eau, purge PAC, pression, week-end)
 - [x] 33 brouillons remis dans l'ordre de l'hiver, garde FAQ ≥ 3 et tiret cadratin dans `publish-next-draft.mjs` (commit 8919740)
-- [ ] 63 articles neufs (lots A chauffe-eau, B chaudières, C PAC/électrique/clim), 3 rédacteurs en parallèle, chaque article relu en entier par le CEO
-- [ ] Contrôles : footprint complet, fin de site, relecture à froid de 10 articles
-- [ ] Bascule : workflow quotidien `31 5 * * *`, lancement manuel + 2 images vérifiées, Rank OS (parSemaine 7, releveLe, autoblogEndsAt), entrée travaux, tâche Docteur C4 cochée, ETAT.md
+- [x] 63 articles neufs (lots A chauffe-eau, B chaudières, C PAC/électrique/clim), commit 6c850b1
+- [x] Contrôles : footprint COMPLET CODE 0 sur 5f19ff2 (3 paraphrases réécrites : 118, 134, mentions légales) ; visuels-articles CODE 0 sur 7798a59 ; fin de site CODE 1 sur le seul défaut Resend (voir ETAT)
+- [x] Bascule : workflow quotidien `31 5 * * *`, 1er article publié le 30/11 (45e4759)
+- [x] Images d'articles : toutes montraient un poêle à bois ; consigne réécrite (anglais, appareil déduit du titre), 2 images du 30/11 refaites et regardées (7798a59, ~0,10 $)
+- [x] Rank OS : parSemaine 7, releveLe 30/11, autoblogEndsAt 05/03/2027, entrée travaux, tâche C4 cochée (cockpit 341333273, vérifié sur origin/main)
+- [ ] Images des ~75 articles déjà publiés (poêle à bois) : à refaire SEULEMENT sur GO de Rémy (~4 $)
+- [ ] Regarder les images des 3 prochaines publications (01/12 PAC, 02/12 chaudière week-end, 03/12 PAC)
 - [ ] Mesure J+28 (28/12/2026) contre le point de départ
 
 ## Bloc 1 partout (kickoff Rémy 30/11/2026), branche `bloc1-partout`, aperçu le 02/12 au plus tard

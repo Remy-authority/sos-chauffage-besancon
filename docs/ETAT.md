@@ -9,7 +9,20 @@
   voir CLAUDE.md §2). Cluster T2 plein (Metz/Dijon/Reims), interdiction d'y ressembler.
 - Échéance : EN LIGNE avant fin septembre 2026 (saison de chauffe).
 
-## Dernier état : bloc 1 partout EN LIGNE (30/11/2026, GO Rémy « Oui, mets-le en ligne »)
+## Dernier état : articles à 7 par semaine EN LIGNE (30/11/2026, Rémy « Eh ben écoute, vas-y »)
+- Un article publié chaque jour (`31 5 * * *`), 95 brouillons en réserve, jusqu'au 05/03/2027. Exception
+  d'hiver à #R82 (David partenaire depuis 12 jours). Départ GSC 28 j : articles 49 clics, 2 866 vues,
+  18e place ; site 56 clics, 6 652 vues. Mesure le 28/12.
+- 63 brouillons neufs (6c850b1) ; footprint COMPLET CODE 0 sur 5f19ff2 après réécriture des phrases trop
+  proches des frères (articles, zones, mentions légales).
+- IMAGES : tous les articles publiés montraient un poêle à bois (consigne en français, « fonte et laiton »,
+  aucun appareil nommé). `scripts/generate-article-images.mjs` réécrit le 30/11 : anglais, appareil déduit du
+  slug et du titre (table `APPAREILS`, clés précises d'abord, chaudière gaz en dernier), plan large en
+  couverture, plan rapproché dans le corps. 2 images du 30/11 refaites et regardées (7798a59). Les ~75
+  articles plus anciens gardent leur poêle : refonte seulement sur GO de Rémy (~4 $).
+- Rank OS : cockpit 341333273 (parSemaine 7, autoblogEndsAt 2027-03-05, travaux, tâche C4 cochée).
+
+## État précédent : bloc 1 partout EN LIGNE (30/11/2026, GO Rémy « Oui, mets-le en ligne »)
 - Kickoff Rémy du 30/11 : les 13 communes, les 9 prestations et /tarifs s'ouvrent comme l'accueil
   (photo plein cadre, formulaire en haut, texte d'origine mot pour mot, une FAQ, fonds alternés,
   formulaire à la fin), 48 px entre blocs au téléphone, schémas dessinés et animés, carte des 30 km
