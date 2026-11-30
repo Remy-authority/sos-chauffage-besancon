@@ -336,7 +336,7 @@ export const siteConfig = {
   /* ── FAQ accueil ── */
   homeFaq: [
     {
-      q: 'Intervenez-vous en urgence le week-end et les jours fériés à Besançon ?',
+      q: 'Un samedi soir ou un jour férié, la chaudière lâche à Besançon : on peut vous appeler en urgence ?',
       a: "Oui. Une chaudière à l'arrêt en plein hiver dans un logement occupé ne peut pas attendre le lundi, surtout avec les températures de Franche-Comté. Notre ligne est ouverte 7j/7 de 8 h à 18 h, week-ends et jours fériés compris, pour Besançon et les communes du Grand Besançon. Le créneau vous est annoncé au téléphone en fonction du planning réel du moment.",
     },
     {
@@ -345,7 +345,7 @@ export const siteConfig = {
     },
     {
       q: 'Combien coûte un dépannage de chauffage à Besançon ?',
-      a: "Le prix dépend de la prestation, pas de l'heure de l'appel : un remplacement de sonde, un désembouage de circuit et une intervention sur une pompe à chaleur ne se facturent pas de la même façon. Nous annonçons le tarif au téléphone à partir de ce que vous décrivez, puis nous le confirmons sur place avant de commencer. Si ce que nous trouvons change la prestation nécessaire, vous le savez avant l'intervention, pas au moment de la facture.",
+      a: "Le prix dépend de la prestation, pas de l'heure de l'appel : un remplacement de sonde, un désembouage de circuit et une intervention sur une pompe à chaleur ne se facturent pas de la même façon. Votre description au téléphone nous permet de donner un prix, que nous validons avec vous sur place avant toute intervention. Si ce que nous trouvons change la prestation nécessaire, vous le savez avant l'intervention, pas au moment de la facture.",
     },
     {
       q: 'Ma chaudière affiche un code erreur, que dois-je faire avant votre arrivée ?',

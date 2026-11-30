@@ -18,7 +18,7 @@ export default function PolitiqueConfidentialite() {
   return (
     <LegalPage
       title="Politique de confidentialité"
-      subtitle="Ce que deviennent les informations que vous nous transmettez."
+      subtitle="Ce que nous faisons de vos coordonnées et de la description de votre panne."
     >
       <section>
         <h2>Responsable du traitement</h2>

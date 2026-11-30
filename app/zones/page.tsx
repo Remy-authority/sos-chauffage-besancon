@@ -32,15 +32,15 @@ export default function ZonesHub() {
       a: `Nous intervenons à ${city}, dans tous les quartiers, et dans les communes du Grand Besançon qui disposent d'une page dédiée sur ce site : ${noms.join(', ')}. Notre zone réelle est un peu plus large que cette liste : en cas de doute sur votre secteur, appelez-nous, la réponse est immédiate.`,
     },
     {
-      q: 'Vous n’êtes pas dans les communes listées, venez-vous quand même ?',
+      q: 'Votre village du Doubs n’apparaît pas ici ?',
       a: `Probablement oui. La liste ci-dessus regroupe les communes qui ont une page dédiée, pas les limites de notre déplacement. Nous couvrons ${city} et son agglomération. Le plus simple reste de nous appeler en indiquant votre commune : nous vous disons tout de suite si nous venons.`,
     },
     {
       q: `Le délai est-il plus long en dehors de ${city} ?`,
-      a: "Le délai dépend surtout du planning en cours, pas de la distance : les communes de l'agglomération sont à quelques minutes de route. Nous préférons annoncer un créneau réaliste au téléphone plutôt qu'une promesse générique, en particulier pendant les pics de pannes de l'hiver.",
+      a: "C'est la charge de travail du moment qui fixe le délai, bien plus que les kilomètres : d'une commune à l'autre de l'agglomération, la route est courte. Nous préférons annoncer un créneau réaliste au téléphone plutôt qu'une promesse générique, en particulier pendant les pics de pannes de l'hiver.",
     },
     {
-      q: 'Le déplacement dans une commune voisine est-il facturé en plus ?',
+      q: 'Venir dans une commune voisine coûte-t-il plus cher ?',
       a: `Le tarif annoncé au téléphone couvre l'intervention dans notre zone autour de ${city}. S'il devait exister un supplément lié à un secteur particulièrement éloigné, vous le sauriez avant de nous engager, pas au moment de la facture.`,
     },
   ]

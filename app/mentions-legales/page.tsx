@@ -56,9 +56,7 @@ export default function MentionsLegales() {
       <section>
         <h2>Prestataire des interventions</h2>
         <p>
-          L&apos;éditeur du site n&apos;est pas l&apos;entreprise qui réalise les interventions de
-          chauffage. Les coordonnées, l&apos;assurance et les qualifications de l&apos;artisan
-          prestataire sont publiées ici dès la mise en service commerciale du site.
+          Éditer ce site et dépanner les chaudières du Grand Besançon sont deux activités tenues par deux structures distinctes. Quand le site ouvrira commercialement, vous lirez ici qui vient chez vous : raison sociale, assureur et qualifications du chauffagiste.
         </p>
       </section>
 
@@ -84,9 +82,7 @@ export default function MentionsLegales() {
       <section>
         <h2>Propriété intellectuelle</h2>
         <p>
-          Les textes, images et éléments graphiques publiés ici appartiennent à l&apos;éditeur du
-          site. Toute reproduction, même partielle, est
-          interdite sans autorisation préalable écrite.
+          L&apos;éditeur détient les droits sur tout ce que vous lisez et voyez ici, des articles sur les chaudières jusqu&apos;aux schémas. Copier ne serait-ce qu&apos;un paragraphe exige son accord écrit préalable.
         </p>
       </section>
 

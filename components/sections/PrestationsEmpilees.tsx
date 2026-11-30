@@ -28,7 +28,7 @@ const PHRASES: Record<string, string> = {
   'depannage-chaudiere-gaz': 'Code erreur, allumage, pression ou fuite, la chaudière gaz repart le plus souvent le jour même.',
   'depannage-chaudiere-fioul': 'Brûleur, gicleur, pompe ou cellule, nous remettons la chaudière fioul en marche et la réglons.',
   'entretien-annuel-chaudiere': 'La visite annuelle obligatoire, avec attestation remise, pour une chaudière sûre et économe.',
-  'depannage-chauffage-electrique': 'Radiateur froid, disjoncteur qui saute ou thermostat muet, nous trouvons la cause.',
+  'depannage-chauffage-electrique': 'Radiateur glacé, tableau qui disjoncte, thermostat éteint : nous remontons jusqu’à l’origine.',
   'depannage-pompe-chaleur': 'Unité extérieure arrêtée, givre ou code défaut, nous dépannons les pompes à chaleur air-eau.',
   'depannage-ballon-eau-chaude': 'Plus d’eau chaude, eau tiède, fuite ou bruit, nous dépannons ou remplaçons le ballon.',
   'desembouage-chauffage': 'Radiateurs tièdes en bas ou bruits de circulation, le circuit est nettoyé et rééquilibré.',

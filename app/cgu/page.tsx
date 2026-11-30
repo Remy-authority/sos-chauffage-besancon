@@ -19,8 +19,8 @@ export default function CGU() {
       <section>
         <h2>1. Acceptation</h2>
         <p>
-          En consultant ce site, vous acceptez les présentes conditions générales
-          d&apos;utilisation. Si vous les refusez, il vous appartient de ne pas utiliser le site.
+          Naviguer sur ce site revient à accepter ces conditions d&apos;utilisation. Une personne
+          qui ne les accepte pas est invitée à quitter le site.
         </p>
       </section>
       <section>
@@ -35,33 +35,31 @@ export default function CGU() {
       <section>
         <h2>3. Demandes envoyées via le site</h2>
         <p>
-          L&apos;envoi d&apos;une demande via le formulaire ne vaut ni commande ni engagement
-          contractuel. Elle déclenche une prise de contact, à l&apos;issue de laquelle une
-          prestation peut être proposée, acceptée ou refusée par l&apos;une ou l&apos;autre partie.
+          Décrire votre panne dans le formulaire reste une prise de contact, jamais un bon de commande. Nous vous
+          rappelons pour comprendre la panne de chauffage, puis chacun reste libre de proposer,
+          d&apos;accepter ou de décliner une intervention.
         </p>
       </section>
       <section>
         <h2>4. Contenus des conseils</h2>
         <p>
-          Les articles de la rubrique conseils sont des informations générales. Ils ne remplacent
-          pas un diagnostic sur place. Aucune responsabilité ne saurait être engagée en cas de
-          dommage résultant de la mise en oeuvre d&apos;un geste décrit sans vérification préalable
-          de la situation réelle.
+          Nos conseils sur la chaudière, le ballon ou la pompe à chaleur donnent des repères
+          généraux. Ils ne valent pas un diagnostic sur place, et l&apos;éditeur n&apos;est pas
+          responsable d&apos;un dommage causé par un geste appliqué sans vérifier votre installation.
         </p>
       </section>
       <section>
         <h2>5. Responsabilité</h2>
         <p>
-          L&apos;éditeur met tout en oeuvre pour assurer l&apos;exactitude des informations
-          publiées, sans garantie d&apos;exhaustivité. Sa responsabilité ne saurait être engagée pour un dommage
+          L&apos;éditeur veille à publier des informations justes, sans pouvoir promettre
+          qu&apos;elles soient complètes. Sa responsabilité ne saurait être engagée pour un dommage
           indirect lié à l&apos;usage du site ou d&apos;une interruption de service.
         </p>
       </section>
       <section>
         <h2>6. Droit applicable</h2>
         <p>
-          Ces conditions relèvent du droit français. Tout litige relève de la
-          compétence des tribunaux français.
+          La loi française régit ces règles d&apos;usage. Un litige sans issue amiable irait devant un tribunal français.
         </p>
       </section>
     </LegalPage>

@@ -14,7 +14,7 @@ export default function PolitiqueCookies() {
   return (
     <LegalPage
       title="Politique de cookies"
-      subtitle="Ce site ne dépose aucun cookie publicitaire ni traceur tiers."
+      subtitle="Vous lisez nos conseils chauffage sans être suivi par une régie publicitaire."
     >
       <section>
         <h2>Qu&apos;est-ce qu&apos;un cookie</h2>
@@ -27,7 +27,7 @@ export default function PolitiqueCookies() {
       <section>
         <h2>Cookies utilisés sur ce site</h2>
         <p>
-          Ce site ne pose que les cookies indispensables à son fonctionnement.
+          Rien n&apos;est déposé dans votre navigateur au-delà de ce qu&apos;exige l&apos;affichage des pages.
           <strong> Aucun cookie publicitaire, aucun traceur tiers, aucune mesure d&apos;audience</strong>{' '}
           n&apos;est utilisé en l&apos;état.
         </p>
@@ -35,8 +35,7 @@ export default function PolitiqueCookies() {
       <section>
         <h2>Gérer les cookies</h2>
         <p>
-          Vous pouvez configurer votre navigateur pour refuser les cookies ou être averti de leur
-          dépôt. La navigation sur le site reste possible.
+          Chrome, Firefox, Safari et Edge savent tous refuser un cookie, ou vous alerter avant son dépôt, depuis leurs paramètres. La navigation sur le site reste possible.
         </p>
       </section>
       <section>

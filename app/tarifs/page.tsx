@@ -127,7 +127,7 @@ export default function TarifsPage() {
             </AnimatedSection>
           ))}
           <p className="mx-auto max-w-lecture text-center text-legende leading-relaxed text-calcaire-basalte">
-            Chaque fourchette renvoie à sa source et à sa date de relevé. Elles ne remplacent pas un devis.
+            Pour chaque fourchette, vous voyez d&apos;où elle vient et quel jour nous l&apos;avons notée. Elles ne remplacent pas un devis.
             Le prix de votre intervention est dit au téléphone, avant le déplacement.
           </p>
         </div>

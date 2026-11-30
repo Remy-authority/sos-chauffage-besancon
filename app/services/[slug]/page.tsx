@@ -187,7 +187,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
 
       <FormulaireFin
         title={`${service.navTitle} à ${siteConfig.city} ?`}
-        subtitle="Appelez pour une estimation immédiate, ou décrivez la situation en ligne et nous vous rappelons."
+        subtitle="Un appel suffit pour connaître le prix, ou décrivez la panne en ligne et nous revenons vers vous."
       />
     </>
   )
