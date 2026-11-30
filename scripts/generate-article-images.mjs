@@ -79,17 +79,107 @@ if (!raw.startsWith('---') || finFrontmatter === -1) {
 let frontmatterBrut = raw.slice(0, finFrontmatter + 4)
 let body = raw.slice(finFrontmatter + 4)
 
-/** Prompt commun : ancrage local + consignes de rendu. */
-function habillerPrompt(scene) {
+/**
+ * Appareil à montrer, déduit du slug et du titre de l'article (30/11/2026).
+ * Avant ce jour, le prompt (en français, avec « fonte et laiton », « pièce chauffée ») ne
+ * nommait aucun appareil : FLUX dessinait un poêle à bois sur chaque article, même sur un
+ * ballon d'eau chaude. Règles de docs/RECETTE-PROMPT-IMAGES.md : anglais, géométrie d'abord,
+ * appareil nommé positivement, aucune négation, aucun objet voisin nommé, clés précises
+ * d'abord et la générique en dernier.
+ */
+const CHAUDIERE_GAZ = {
+  vue: 'a white wall-hung gas condensing boiler in a tidy utility room, with neat copper and white pipes below it and a small round pressure gauge on its front',
+  detail: 'the lower part of a white wall-hung gas condensing boiler, with its round pressure gauge and the neat copper pipes and valves below it',
+}
+
+const APPAREILS = [
+  // Chaudière qui fait aussi l'eau chaude : la chaudière, pas le ballon.
+  [/chaudiere-gaz-radiateurs|vanne-trois-voies|chaudiere-chauffe-eau/, CHAUDIERE_GAZ],
+  [/climatisation|clim-|split/, {
+    vue: 'a white wall-mounted split air conditioner indoor unit, a long slim rounded box fixed high on a light living room wall above a sofa',
+    detail: 'a white wall-mounted split air conditioner indoor unit seen from below at a three-quarter angle, its horizontal louvre slightly open',
+  }],
+  [/thermodynamique/, {
+    vue: 'a tall white heat pump water heater, a vertical cylinder with a compact fan unit on its top, standing on the tiled floor of a tidy laundry room',
+    detail: 'the lower part of a tall white heat pump water heater cylinder, with copper water pipes and a brass safety valve connected to it',
+  }],
+  [/pompe-a-chaleur|pac-|\bpac\b|loi-d-eau|hybride/, {
+    vue: 'an air-to-water heat pump outdoor unit, a wide white metal cabinet with one large round black fan grille, standing on a concrete base against a light limestone house wall in a garden',
+    detail: 'an air-to-water heat pump outdoor unit seen at a three-quarter angle, its round fan grille and the insulated black pipes running into the wall',
+  }],
+  [/chauffe-bain/, {
+    vue: 'a small white wall-mounted gas instantaneous water heater fixed on a kitchen wall above a stainless steel sink',
+    detail: 'a small white wall-mounted gas instantaneous water heater with its copper gas and water pipes below',
+  }],
+  [/cuve-a-fioul|fioul-cuve|livraison/, {
+    vue: 'a domestic heating oil tank, a large rounded dark green polyethylene tank standing in a clean whitewashed basement',
+    detail: 'the top of a dark green domestic heating oil tank with its fill pipe and level gauge, in a clean basement',
+  }],
+  [/fioul|bruleur|gicleur/, {
+    vue: 'a floor-standing oil-fired boiler, a white rectangular steel cabinet with a cylindrical pressure-jet burner fixed on its front, in a clean whitewashed basement boiler room with copper pipes',
+    detail: 'the cylindrical pressure-jet burner fixed on the front of a white floor-standing oil-fired boiler, with its fuel hoses and copper pipes',
+  }],
+  [/collectif|immeuble/, {
+    vue: 'a clean apartment building boiler room with two large floor-standing gas boilers and thick insulated pipes painted in green and red',
+    detail: 'thick insulated heating pipes, pumps and valves in a clean apartment building boiler room',
+  }],
+  [/ballon|chauffe-eau|eau-chaude|groupe-de-securite|anode|resistance|legionelle|reducteur|eau-brulante|oeuf/, {
+    vue: 'a tall white vertical cylindrical electric hot water tank of 200 litres, twice as tall as it is wide, with a perfectly plain smooth white front, mounted on the wall of a tidy utility closet, with copper pipes and a brass safety valve group below it',
+    detail: 'the lower part of a white cylindrical electric hot water tank, with its copper pipes and brass safety valve group connected below',
+  }],
+  [/seche-serviettes/, {
+    vue: 'a white towel radiator ladder fixed on a bright bathroom wall next to a washbasin',
+    detail: 'a white towel radiator ladder on a bathroom wall, seen at a three-quarter angle with a folded towel on one bar',
+  }],
+  [/plancher-chauffant/, {
+    vue: 'a bright living room with a light oak floor and large windows, warm and welcoming',
+    detail: 'an underfloor heating manifold with a row of blue and red plastic loops and brass valves inside a white utility cupboard',
+  }],
+  [/radiateur-electrique|radiateurs-electriques|inertie|convecteur|fil-pilote|disjoncteur|puissance-radiateur/, {
+    vue: 'a modern white flat electric panel radiator fixed under a window in a bright bedroom',
+    detail: 'a modern white flat electric panel radiator on a wall, seen at a three-quarter angle',
+  }],
+  [/fonte/, {
+    vue: 'a classic cast iron column radiator painted white under a tall window in an old apartment with wooden floors',
+    detail: 'a classic cast iron column radiator painted white, seen at a three-quarter angle with its valve',
+  }],
+  [/monoxyde|detecteur/, {
+    vue: 'a small round white smoke and carbon monoxide alarm fixed on a light wall in a tidy utility room near a white wall-hung boiler',
+    detail: 'a small round white carbon monoxide alarm fixed on a light wall',
+  }],
+  [/thermostat-ambiance|thermostat-sans-fil|thermostat-mal-place|regler-thermostat/, {
+    vue: 'a small white wall-mounted room thermostat with a blank display on a light living room wall',
+    detail: 'a small white wall-mounted room thermostat with a blank display and one round dial',
+  }],
+  [/radiateur|thermostatique|purger|equilibrer|glouglou/, {
+    vue: 'a white steel panel radiator under a window in a bright living room, with a thermostatic radiator valve on its side',
+    detail: 'the side of a white steel panel radiator with its white thermostatic valve head and chrome pipe',
+  }],
+  [/ventouse|fumee|conduit|ramonage/, {
+    vue: 'the round white concentric flue terminal of a condensing boiler on a light limestone house facade',
+    detail: 'a white wall-hung gas condensing boiler with its round white flue pipe going up to the ceiling, in a tidy utility room',
+  }],
+  // Générique EN DERNIER : chaudière gaz murale.
+  [/./, CHAUDIERE_GAZ],
+]
+
+function appareilDe(texte) {
+  const t = texte.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')
+  return APPAREILS.find(([re]) => re.test(t))[1]
+}
+
+/** Prompt en anglais : géométrie, anti-texte, sujet, lumière du lieu. */
+function habillerPrompt(sujet, plan) {
   return [
-    `Photographie documentaire professionnelle, réaliste, haute qualité.`,
-    `Sujet : ${scene}`,
-    `Lieu : ${style.contexte}. Décor, matériaux et architecture cohérents avec cette région française.`,
-    `Métier illustré : ${style.metier}.`,
-    `Ambiance : ${style.ambiance}`,
-    `Lumière naturelle, cadrage soigné, profondeur de champ photographique.`,
-    `Ne pas incruster de texte, de filigrane ni de mention en surimpression.`,
-    `Éviter de montrer des personnes en pied ou des visages reconnaissables ; si une main apparaît, une seule main visible, anatomie correcte.`,
+    plan === 'large'
+      ? 'Eye-level shot from about three metres away, the whole subject visible and centred in a landscape frame.'
+      : 'Close three-quarter view from about one metre away, the subject filling most of the landscape frame.',
+    'Technical interior photograph for a heating engineering magazine, photorealistic, high quality.',
+    'All visible surfaces, displays, labels and panels are entirely smooth, blank and free of any inscription.',
+    `Subject: ${sujet}.`,
+    'Everything is clean, new-looking, in working order, in an empty and uninhabited space.',
+    'Light and palette: soft natural daylight, warm neutral tones with light limestone beige and deep fir green accents.',
+    'Careful framing, photographic depth of field.',
   ].join(' ')
 }
 
@@ -243,6 +333,8 @@ function insererVisuel(texte, ligneSection, markdown) {
 
 async function main() {
   console.log(`Visuels de l'article « ${fm.title ?? slug} »`)
+  const appareil = appareilDe(`${slug} ${fm.title ?? ''}`)
+  console.log(`  appareil montré : ${appareil.vue.slice(0, 70)}…`)
 
   // 1. Couverture, décrite par coverAlt quand l'autoblog l'a rédigé.
   //
@@ -272,8 +364,7 @@ async function main() {
     console.log(`  couverture déjà présente, conservée et contrôlée : ${coverRel}`)
   } else {
     // Sans coverAlt, le titre de l'article fait une description de scène acceptable.
-    const sceneCover = fm.coverAlt || fm.title || slug
-    const octets = await genererAvecReprises(habillerPrompt(sceneCover), 'couverture')
+    const octets = await genererAvecReprises(habillerPrompt(appareil.vue, 'large'), 'couverture')
     await ecrireJpeg(octets, coverDest)
   }
 
@@ -300,12 +391,7 @@ async function main() {
     // 2e section de préférence : la 1re est souvent introductive.
     const cible = h2[Math.min(1, h2.length - 1)]
 
-    // Contexte concret pour la scène : le début de la section visée.
-    const suite = body.split('\n').slice(cible.index + 1).join(' ').replace(/\s+/g, ' ').trim()
-    const extrait = suite.slice(0, 320)
-
-    const scene = `${cible.titre}. Éléments concrets à représenter, tirés du texte : ${extrait}`
-    const octets = await genererAvecReprises(habillerPrompt(scene), 'visuel de corps')
+    const octets = await genererAvecReprises(habillerPrompt(appareil.detail, 'proche'), 'visuel de corps')
 
     // Le visuel suit la convention du site, déduite du chemin de la couverture :
     // dossier par article (/conseils/<slug>/cover.jpg) ou fichiers à plat.
