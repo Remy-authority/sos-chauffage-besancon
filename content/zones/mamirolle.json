@@ -13,7 +13,7 @@
   "blocks": [
     {
       "heading": "L'altitude change les besoins réels",
-      "body": "Sur le premier plateau, la saison de chauffe commence plus tôt, se termine plus tard et comporte davantage de journées froides que dans l'agglomération en fond de vallée.\n\nUne installation calculée un peu juste tient l'essentiel de l'année, puis décroche au moment précis où le besoin est maximal : la chaudière tourne en continu, les émetteurs sont chauds, et pourtant la consigne n'est jamais atteinte.\n\nCe n'est pas une panne, c'est un problème de dimensionnement ou de courbe de chauffe. Il se travaille par le réglage de la loi d'eau, l'équilibrage entre les pièces et, si nécessaire, le renfort des émetteurs dans les volumes les plus exposés. Un dépannage classique ne le corrigerait pas."
+      "body": "Sur le premier plateau, la saison de chauffe commence plus tôt, se termine plus tard et comporte davantage de journées froides que dans l'agglomération en fond de vallée.\n\nUne installation calculée un peu juste tient l'essentiel de l'année, puis décroche au moment précis où le besoin est maximal : la chaudière tourne en continu, les émetteurs sont chauds, et pourtant la consigne n'est jamais atteinte.\n\nCe n'est pas une panne, c'est un problème de dimensionnement ou de courbe de chauffe. La réponse passe par trois leviers : régler la loi d'eau, équilibrer les pièces entre elles, puis ajouter de la surface de radiateur là où le vent du plateau frappe le plus. Un dépannage classique ne le corrigerait pas."
     },
     {
       "heading": "Gaz, bois et eau chaude sur un même secteur",
@@ -47,7 +47,7 @@
     },
     {
       "q": "Mon chauffage n'atteint jamais la température voulue, que faire ?",
-      "a": "Si la chaudière tourne en continu et que les radiateurs sont chauds sans que le logement monte, il ne s'agit probablement pas d'une panne mais d'un problème de dimensionnement, de courbe de chauffe ou d'équilibrage, particulièrement fréquent en altitude.\n\nNous relevons ces paramètres et vous disons ce qui peut se corriger par réglage et ce qui demanderait un renfort d'émetteurs."
+      "a": "Une chaudière qui ne s'arrête jamais, des radiateurs brûlants et une maison qui reste fraîche : ce n'est souvent pas une panne mais d'un problème de dimensionnement, de courbe de chauffe ou d'équilibrage, particulièrement fréquent en altitude.\n\nNous relevons ces paramètres et vous disons ce qui peut se corriger par réglage et ce qui demanderait un renfort d'émetteurs."
     }
   ],
   "fait": "Mamirolle, au sud-est de Besançon, sur le premier plateau, compte 1 988 habitants sur 14,5 km².",
