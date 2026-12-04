@@ -9,7 +9,25 @@
   voir CLAUDE.md §2). Cluster T2 plein (Metz/Dijon/Reims), interdiction d'y ressembler.
 - Échéance : EN LIGNE avant fin septembre 2026 (saison de chauffe).
 
-## Dernier état : articles à 7 par semaine EN LIGNE (30/11/2026, Rémy « Eh ben écoute, vas-y »)
+## Dernier état : partenaire BJR, site recentré sur le gaz (04/12/2026, branche `maj-bjr-gaz-04-12`, ATTEND LE GO)
+- Partenaire : BJR Plomberie Chauffage (Chadi Hosni), 15 € la demande, essai du 04/12 au 17/12, paiement le 18/12.
+  Il fait le gaz (chaudière, radiateurs), installation et rénovation, ballon, désembouage, sanitaire ; PAS de PAC,
+  d'électrique, de fioul ni de clim ; seul, 7 j/7 de 8 h à 19 h. David arrêté le 03/12.
+- Fait : Rank OS (fiche en collaboration, Lagoutte garé sans message), répondeur du 09 (dépannage / installation,
+  propriétaire-locataire-agence) simulé OK en production, vrai appel = Rémy. Site : 4 pages retirées avec 301
+  (fioul → gaz, électrique et PAC → ballon, clim → remplacement), 0 clic et positions 60 à 90 en Search Console
+  (`tasks/gsc-requetes-avant-bloc1.json`) ; formulaire 4 tuiles, champs et corps intouchés ; 30 articles corrigés,
+  23 brouillons mis de côté (69 restants ≈ 10 semaines) ; 12 communes réécrites, 3 photos refaites ; horaires
+  8 h-19 h partout (plus de « soir » ni de « nuit »).
+- Contrôles sur 05c7a92 (aperçu https://sos-chauffage-besancon-ebg77z43t-remy-2817s-projects.vercel.app, noindex) :
+  footprint --depuis origin/main CODE 0 (sur f7a4c825, seul changement ensuite : légende de la carte),
+  audit-design CODE 0, navigation OK, blocs-pages OK (18 pages), texte OK (686 mots, 24 mots au plus).
+  check-fin-de-site regarde la PRODUCTION : il se lance après la fusion, au GO (défaut Resend connu possible).
+- Avis Google de BJR (question de Rémy 04/12) : 4,0 sur 20 avis, sous son seuil (4,4 et 6 avis) : rien affiché.
+- Au GO : fusion dans main, série relancée sur le commit fusionné, check-fin-de-site, Rank OS autoblogEndsAt
+  2027-02-11 (releveLe 2026-12-04), vérifié sur origin/main.
+
+## Ancien état : articles à 7 par semaine EN LIGNE (30/11/2026, Rémy « Eh ben écoute, vas-y »)
 - Un article publié chaque jour (`31 5 * * *`), 95 brouillons en réserve, jusqu'au 05/03/2027. Exception
   d'hiver à #R82 (David partenaire depuis 12 jours). Départ GSC 28 j : articles 49 clics, 2 866 vues,
   18e place ; site 56 clics, 6 652 vues. Mesure le 28/12.

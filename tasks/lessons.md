@@ -42,6 +42,11 @@
 - [18/10/2026] | Le repli « réduire les animations » cachait la carte du premier écran, et un toucher y aurait lancé la séquence animée | Tout élément ajouté au bloc 1 se teste dans les trois modes (repos, défilement, repli sans animation).
 - [18/10/2026] | Vitesse : `content-visibility: auto` sur le bas de l'accueil divisait le travail du téléphone par deux sans gagner un point, et laissait les sections blanches dans les captures pleine page (Rank OS, contrôles) | Jamais de `content-visibility` sur un site ; au Lighthouse simulé, la note suit le poids total chargé avant l'affichage (polices, scripts), une photo plus légère (AVIF) se garde pour le vrai téléphone sans attendre de point.
 
+- [04/12/2026] | Une constante vidée (`ATELIER = null`) prenait le type `never` et cassait le build | Écrire `null as Atelier | null` pour garder le type quand on vide une donnée.
+- [04/12/2026] | npm échouait en EACCES sur le cache de l'utilisateur | Installer avec `--cache <scratchpad>/npmcache`.
+- [04/12/2026] | Changement de partenaire : « la ligne ne ferme pas » et une venue à 20 h restaient dans les tarifs et la FAQ | À chaque nouveau partenaire, relire ses horaires contre tarifs, FAQ, services, schémas et données structurées (grep « soir », « nuit », « 24 », « 20 h »).
+- [04/12/2026] | Contrôles lancés depuis le dossier du site avec `tasks/...` : modules introuvables | Lancer `./tasks/controle.sh ./<site> <nom> node tasks/<script>` depuis le PORTEFEUILLE.
+
 ## Leçons héritées du portefeuille (sites 1-5)
 - [héritée] | Leads perdus sur les premiers sites faute d'infra | Twilio 09 (VoiceUrl vérifié) + Resend testé (lead reçu) AVANT toute mise en ligne.
 - [héritée] | Sites indexés trop tôt | SEO_NOINDEX=1 dès le tout premier déploiement, levé uniquement sur validation Rémy.
