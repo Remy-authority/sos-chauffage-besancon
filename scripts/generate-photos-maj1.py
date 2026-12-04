@@ -60,18 +60,20 @@ ZONES = {
     "avanne-aveney": ("A new white wall-hung gas condensing boiler installed in a tidy utility room of a stone village house, exposed "
                       "pale limestone wall, copper pipes aligned, a small window with river light.",
                       "Chaudière gaz murale blanche neuve posée dans la buanderie d’une maison en pierre, tuyaux cuivre alignés"),
-    "chatillon-le-duc": ("The outdoor unit of an air-to-water heat pump installed on a concrete plinth against the light rendered wall "
-                         "of a recent house, trimmed hedge, wooded hillside behind, late afternoon light.",
-                         "Unité extérieure de pompe à chaleur installée sur son socle contre le mur d’une maison récente, coteau boisé derrière"),
+    "chatillon-le-duc": ("A new white wall-hung gas condensing boiler with a small red expansion vessel beside it, installed above a "
+                         "white utility sink in the bright laundry room of a recent house with light render, copper pipes aligned, "
+                         "a window onto a wooded hillside, late afternoon light.",
+                         "Chaudière gaz murale neuve posée au-dessus de l’évier de la buanderie d’une maison récente, coteau boisé par la fenêtre"),
     "ecole-valentin": ("A new vertical electric water heater installed in the corner of a renovated bathroom, white tiles, chrome fittings, "
                        "a towel radiator beside it, rainy daylight through a frosted window.",
                        "Chauffe-eau électrique neuf installé dans l’angle d’une salle de bains rénovée, sèche-serviettes à côté"),
     "franois": ("A new steel column radiator with a thermostatic valve installed under the deep window of a renovated Comtois farmhouse "
                 "living room, thick stone walls, oak floor, warm winter light.",
                 "Radiateur à colonnes neuf installé sous la fenêtre d’une ferme comtoise rénovée, murs épais en pierre, parquet"),
-    "mamirolle": ("A new floor-standing oil condensing boiler in a clean, well-lit boiler room of a plateau farmhouse, flue and pipes "
-                  "neatly fitted, snowy field seen through a small window.",
-                  "Chaudière fioul au sol neuve dans une chaufferie propre et éclairée, champ enneigé par la petite fenêtre"),
+    "mamirolle": ("A new white vertical hot water cylinder with its safety group and copper pipes neatly fitted, installed in the "
+                  "clean, well-lit laundry room of a renovated plateau farmhouse, centred in the frame on a plain wall, bare tidy room "
+                  "with smooth walls and a clear floor, oak door, snowy field seen through a small window.",
+                  "Ballon d’eau chaude neuf posé dans la buanderie d’une ferme du plateau rénovée, champ enneigé par la petite fenêtre"),
     "marchaux-chaudefontaine": ("A gas condensing boiler with a neat underfloor-heating manifold of copper and brass installed in a "
                                 "vaulted stone cellar, straight pipework, LED light.",
                                 "Chaudière gaz et collecteur de plancher chauffant en cuivre et laiton installés dans une cave voûtée en pierre"),
@@ -87,10 +89,10 @@ ZONES = {
     "saint-vit": ("A new thermodynamic hot water tank installed in a laundry room of a village house, white cylinder, neat ducting "
                   "and pipes, stone wall, window onto fields.",
                   "Chauffe-eau neuf posé au mur dans la buanderie d’une maison de village, tuyaux cuivre alignés"),
-    "serre-les-sapins": ("A slim white wall-hung indoor hydraulic module of an air-to-water heat pump, shaped like a wall "
-                         "boiler, installed on the wall of a clean bright garage above a green insulated buffer cylinder, "
-                         "insulated pipes running straight between them, snow-dusted fir trees seen through the garage window.",
-                         "Module intérieur de pompe à chaleur posé au mur au-dessus du ballon tampon, dans un garage propre, sapins enneigés par la fenêtre"),
+    "serre-les-sapins": ("A slim white wall-hung gas condensing boiler installed on the wall of a clean bright garage, a compact "
+                         "black magnetic sludge filter fitted on the copper return pipe just below it, pipes running straight down, "
+                         "snow-dusted fir trees seen through the garage window.",
+                         "Chaudière gaz murale et filtre de désembouage posés dans un garage propre, sapins enneigés par la fenêtre"),
     "thise": ("A new heated towel rail and a compact gas water heater installed in a renovated bathroom with light stone tiles, "
               "misty riverside light through the window.",
               "Sèche-serviettes et chauffe-eau gaz compact neufs dans une salle de bains rénovée, lumière de bord de rivière"),

@@ -24,7 +24,7 @@
     },
     {
       "heading": "La vallée, l'humidité et le chauffage",
-      "body": "La position en fond de vallée du Doubs crée un environnement plus humide que sur les plateaux voisins, ce qui a deux conséquences concrètes sur le chauffage. D'abord sur les pompes à chaleur : l'humidité favorise le givrage de l'unité extérieure, donc des cycles de dégivrage plus fréquents en hiver, un comportement normal mais souvent pris pour une panne. Ensuite sur le confort ressenti : dans un logement humide, une même température paraît plus froide, et la tentation est de monter la consigne plutôt que de traiter la cause. Nous vous le signalons quand nous le constatons, même si le traitement de l'humidité elle-même ne relève pas de notre métier."
+      "body": "La position en fond de vallée du Doubs crée un environnement plus humide que sur les plateaux voisins, ce qui a deux conséquences concrètes sur le chauffage. D'abord sur les logements avec sous-sol ou rez-de-jardin, où la chaudière et le ballon sont souvent installés : l'humidité y attaque les raccords et les vannes, et un suintement discret finit par faire baisser la pression du circuit. Ensuite sur le confort ressenti : dans un logement humide, une même température paraît plus froide, et la tentation est de monter la consigne plutôt que de traiter la cause. Nous vous le signalons quand nous le constatons, même si le traitement de l'humidité elle-même ne relève pas de notre métier."
     }
   ],
   "neighbours": [
@@ -35,7 +35,7 @@
   "faq": [
     {
       "q": "Ma chaudière perd de la pression toutes les semaines, est-ce grave ?",
-      "a": "Un circuit fermé ne consomme pas d'eau : si vous devez faire l'appoint chaque semaine, il y a une cause. Soit une fuite, sur un raccord, un radiateur ou le corps de chauffe, soit un vase d'expansion qui a perdu sa pression de gonflage. Regardez sous la soupape de sécurité : une évacuation humide en permanence désigne le vase. Dans les deux cas, remettre de l'eau ne fait que repousser l'arrêt."
+      "a": "Un circuit fermé ne consomme pas d'eau : si vous devez rajouter de l'eau chaque semaine, il y a une cause. Soit une fuite, sur un raccord, un radiateur ou le corps de chauffe, soit un vase d'expansion qui a perdu sa pression de gonflage. Regardez sous la soupape de sécurité : une évacuation humide en permanence désigne le vase. Dans les deux cas, remettre de l'eau ne fait que repousser l'arrêt."
     },
     {
       "q": "Mes radiateurs chauffent mal alors que la chaudière fonctionne, pourquoi ?",

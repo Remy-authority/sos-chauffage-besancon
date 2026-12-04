@@ -7,7 +7,7 @@ dans public/bloc1/ :
 - `<nom>-tel.webp` : bande en hauteur au rapport de la bande de l'accueil (1,12), pleine hauteur,
   centrée sur l'appareil, ramenée à 2 700 px de large (téléphone, tablette) ;
 - `<nom>-ordi.webp` : photo entière ramenée à 2 880 px de large (ordinateur).
-Besançon (carte dessinée en tête) prend la pompe à chaleur de /realisations, Tarifs le
+Besançon (carte dessinée en tête) prend le radiateur de /realisations (la pompe à chaleur jusqu'au 04/12/2026), Tarifs le
 désembouage de /realisations : aucune n'est en bloc 1 ailleurs.
 Les tirages agrandis restent dans tasks/tirages/ (hors git) : relancer ne repaie rien.
 Recette reprise de forage-puits-roussillon.fr/tasks/photos-bloc1-partout.py.
@@ -26,21 +26,23 @@ CLE = next(l.split('=', 1)[1].strip().strip('"\'') for l in (RACINE.parent / '.o
 # nom : (photo source, centre de la bande téléphone en part de la largeur, lu sur la photo)
 # Besançon : la pompe à chaleur est dans la moitié basse ; la bande téléphone part de 36 % de la
 # hauteur pour la remonter au-dessus du formulaire (relecture à froid du 30/11/2026).
-HAUT_TEL = {'besancon': 0.36}
+HAUT_TEL: dict[str, float] = {}
 PHOTOS = {
     'avanne-aveney': ('public/zones/avanne-aveney.jpg', 0.49),
     'chatillon-le-duc': ('public/zones/chatillon-le-duc.jpg', 0.37),
     'ecole-valentin': ('public/zones/ecole-valentin.jpg', 0.61),
     'franois': ('public/zones/franois.jpg', 0.47),
-    'mamirolle': ('public/zones/mamirolle.jpg', 0.32),
+    'mamirolle': ('public/zones/mamirolle.jpg', 0.51),
     'marchaux-chaudefontaine': ('public/zones/marchaux-chaudefontaine.jpg', 0.40),
     'miserey-salines': ('public/zones/miserey-salines.jpg', 0.48),
     'pirey': ('public/zones/pirey.jpg', 0.50),
     'roche-lez-beaupre': ('public/zones/roche-lez-beaupre.jpg', 0.55),
     'saint-vit': ('public/zones/saint-vit.jpg', 0.50),
-    'serre-les-sapins': ('public/zones/serre-les-sapins.jpg', 0.62),
+    'serre-les-sapins': ('public/zones/serre-les-sapins.jpg', 0.53),
     'thise': ('public/zones/thise.jpg', 0.56),
-    'besancon': ('public/realisations/03-pac.jpg', 0.58),
+    # 04/12/2026 (BJR) : Châtillon, Mamirolle et Serre refaites (pompe à chaleur et fioul retirés), tirages refaits.
+    # 04/12/2026 (BJR, gaz seulement) : la pompe à chaleur cède la place au radiateur de /realisations.
+    'besancon': ('public/realisations/04-radiateur.jpg', 0.55),
     'climatisation-reversible': ('public/services/climatisation-reversible.jpg', 0.38),
     'depannage-ballon-eau-chaude': ('public/services/depannage-ballon-eau-chaude.jpg', 0.41),
     'depannage-chaudiere-fioul': ('public/services/depannage-chaudiere-fioul.jpg', 0.55),

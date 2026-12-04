@@ -9,5 +9,17 @@ const nextConfig = {
     formats: ['image/avif', 'image/webp'],
     deviceSizes: [640, 750, 828, 1080, 1200, 1600, 1920, 2048, 3840],
   },
+  // 04/12/2026 : nouveau partenaire BJR Plomberie Chauffage, gaz seulement. Les quatre pages qu'il
+  // ne fait pas (contenu gardé dans content/services-retires/) renvoient vers la page la plus
+  // proche de ce que cherchaient leurs visiteurs (Search Console 90 jours : surtout le chauffe-eau
+  // et la chaudière).
+  async redirects() {
+    return [
+      { source: '/services/depannage-chaudiere-fioul', destination: '/services/depannage-chaudiere-gaz', permanent: true },
+      { source: '/services/depannage-chauffage-electrique', destination: '/services/depannage-ballon-eau-chaude', permanent: true },
+      { source: '/services/depannage-pompe-chaleur', destination: '/services/depannage-ballon-eau-chaude', permanent: true },
+      { source: '/services/climatisation-reversible', destination: '/services/remplacement-chaudiere', permanent: true },
+    ]
+  },
 }
 module.exports = nextConfig

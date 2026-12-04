@@ -6,14 +6,14 @@
   "imageAlt": "Chauffe-eau neuf posé au mur dans la buanderie d’une maison de village, tuyaux cuivre alignés",
   "context": "Deuxième commune du Grand Besançon, à l'ouest sur l'axe de Dole, avec un habitat qui mélange bâti ancien, lotissements récents et petit collectif.",
   "metaTitle": "Saint-Vit, réparation de chauffage et chaudière en urgence",
-  "metaDescription": "Saint-Vit (25410), à mi-chemin de Dole : réparation de chaudière gaz ou fioul, remise en route du chauffage, entretien annuel. Ligne ouverte 7j/7.",
+  "metaDescription": "Saint-Vit (25410), à mi-chemin de Dole : réparation de chaudière gaz ou de ballon, remise en route du chauffage, entretien annuel. Ligne ouverte 7j/7.",
   "h1": "Dépannage chauffage et chaudière à Saint-Vit",
-  "phraseBloc1": "À mi-chemin de Dole, 5 133 habitants : nous dépannons gaz, fioul et ballon.",
+  "phraseBloc1": "À mi-chemin de Dole, 5 133 habitants : nous dépannons gaz, radiateurs et ballon.",
   "intro": "Nous intervenons à Saint-Vit (25410) pour le dépannage de chauffage, la remise en service de chaudière et l'entretien annuel obligatoire.\n\nDeuxième commune du Grand Besançon par sa population, Saint-Vit s'étend à l'ouest de l'agglomération le long de l'axe qui file vers Dole, avec un parc de logements très varié : maisons anciennes du bourg, lotissements pavillonnaires plus récents et quelques ensembles collectifs.",
   "blocks": [
     {
       "heading": "Trois types d'habitat, trois types d'installations",
-      "body": "Le bourg ancien de Saint-Vit concentre des maisons de village dont les installations ont souvent été reprises par étapes : une chaudière remplacée à une date, des radiateurs conservés d'une génération antérieure, parfois un circuit partiellement refait.\n\nCe type de montage produit une usure inégale, où l'appareil récent affiche un défaut causé en réalité par un circuit ancien resté embouté.\n\nLes lotissements pavillonnaires, plus récents, sont plutôt équipés de chaudières murales à condensation ou de pompes à chaleur, avec des pannes qui relèvent davantage de l'électronique et des sondes que de la mécanique.\n\nLes ensembles collectifs, enfin, posent la question du partage entre l'installation privative et la partie commune, qui ne relèvent pas du même interlocuteur."
+      "body": "Le bourg ancien de Saint-Vit concentre des maisons de village dont les installations ont souvent été reprises par étapes : une chaudière remplacée à une date, des radiateurs conservés d'une génération antérieure, parfois un circuit partiellement refait.\n\nCe type de montage produit une usure inégale, où l'appareil récent affiche un défaut causé en réalité par un circuit ancien resté embouté.\n\nLes lotissements pavillonnaires, plus récents, sont plutôt équipés de chaudières murales gaz à condensation, avec des pannes qui relèvent davantage de l'électronique et des sondes que de la mécanique.\n\nLes ensembles collectifs, enfin, posent la question du partage entre l'installation privative et la partie commune, qui ne relèvent pas du même interlocuteur."
     },
     {
       "heading": "Ce qui déclenche les appels ici",
@@ -23,8 +23,8 @@
       "imageCaption": "Sur la carte dessinée du Grand Besançon, Saint-Vit apparaît en jaune, à l'ouest de la ville."
     },
     {
-      "heading": "Gaz, fioul et électrique à Saint-Vit",
-      "body": "Le réseau de gaz naturel dessert une partie de la commune, mais pas la totalité des rues, ce qui explique la présence persistante du fioul sur certains secteurs et de l'électrique dans les constructions les plus récentes.\n\nNous intervenons sur les trois énergies, ainsi que sur les pompes à chaleur.\n\nSi vous ne savez pas avec certitude de quoi votre logement est équipé, notamment après un achat récent, indiquez-nous simplement ce que vous voyez, un brûleur et une cuve pour le fioul, un raccordement au compteur pour le gaz, une unité extérieure pour une pompe à chaleur, cela suffit à orienter le diagnostic au téléphone."
+      "heading": "Gaz, eau chaude et sanitaire à Saint-Vit",
+      "body": "Le réseau de gaz naturel dessert une partie de la commune, mais pas la totalité des rues : sur les secteurs raccordés, la chaudière gaz assure le plus souvent le chauffage et l'eau chaude, seule ou avec un ballon à côté.\n\nNous intervenons sur ces chaudières, sur le circuit de radiateurs, sur les ballons d'eau chaude, chauffe-eau électriques compris, et sur la robinetterie de la salle de bains ; en revanche, nous ne travaillons ni sur le fioul ni sur les pompes à chaleur.\n\nSi vous ne savez pas avec certitude de quoi votre logement est équipé, notamment après un achat récent, indiquez-nous simplement ce que vous voyez, la plaque de la chaudière, un compteur de gaz près de l'entrée, un ballon dans la buanderie, cela suffit à orienter le diagnostic au téléphone."
     }
   ],
   "neighbours": [
@@ -38,8 +38,8 @@
       "a": "Oui : samedi, dimanche ou jour férié, vous pouvez nous joindre pour une panne de chauffage à Saint-Vit comme dans les villages autour.\n\nNous fixons l'heure de passage pendant l'appel, d'après les interventions déjà prévues, et nous tenons à une heure tenable, surtout quand les pannes s'accumulent en décembre et en janvier."
     },
     {
-      "q": "Ma maison à Saint-Vit est au fioul, intervenez-vous aussi ?",
-      "a": "Oui. Le fioul reste présent sur les secteurs de la commune que le réseau de gaz ne dessert pas, et nous intervenons sur ces installations : brûleur, gicleur, filtre, ligne d'aspiration depuis la cuve et réglage de combustion.\n\nPensez à vérifier le niveau de votre cuve avant d'appeler, une cuve trop basse laisse aspirer les dépôts et provoque des arrêts répétés."
+      "q": "Intervenez-vous aussi sur la salle de bains à Saint-Vit ?",
+      "a": "Oui, pour la partie sanitaire : robinet qui goutte, mitigeur à changer, raccordement d'un lavabo ou d'une douche lors d'une rénovation.\n\nSi la fuite touche l'eau chaude, nous regardons en même temps le groupe de sécurité du ballon : un écoulement permanent en dessous signale souvent une pression d'eau trop forte, qu'un réducteur de pression corrige."
     },
     {
       "q": "Je viens d'acheter à Saint-Vit, que faut-il vérifier sur le chauffage ?",
@@ -47,7 +47,7 @@
     },
     {
       "q": "Faites-vous l'entretien annuel obligatoire à Saint-Vit ?",
-      "a": "Oui, sur chaudière gaz comme sur chaudière fioul, avec remise de l'attestation d'entretien à l'issue de la visite.\n\nLa meilleure période va d'août à octobre : le chauffage ne tourne pas encore en continu, les défauts repérés peuvent être corrigés avant l'hiver et les délais de rendez-vous sont courts."
+      "a": "Oui, sur chaudière gaz, murale ou au sol, avec remise de l'attestation d'entretien à l'issue de la visite.\n\nLa meilleure période va d'août à octobre : le chauffage ne tourne pas encore en continu, les défauts repérés peuvent être corrigés avant l'hiver et les délais de rendez-vous sont courts."
     }
   ],
   "fait": "Saint-Vit, à l'ouest de Besançon, à mi-chemin de Dole, compte 5 133 habitants sur 16,5 km².",

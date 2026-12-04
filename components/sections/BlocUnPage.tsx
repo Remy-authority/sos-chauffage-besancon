@@ -149,7 +149,7 @@ export function BlocUnPage({ photo, alt, surtitre, titre, description, idFormula
               {/* Le secteur et les horaires, sous la phrase (Rémy, 30/11/2026) : le rayon est celui de la carte et du formulaire. */}
               <p className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[13px] font-medium text-calcaire-neige [text-shadow:0_1px_8px_rgb(0_0_0_/_0.55)] sm:text-sm [@media(max-height:640px)]:mt-2 lg:mt-5 lg:justify-start">
                 <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-                  <Clock size={15} strokeWidth={2.2} className="text-laiton-clair" aria-hidden="true" />7 jours sur 7, de 8 h à 18 h
+                  <Clock size={15} strokeWidth={2.2} className="text-laiton-clair" aria-hidden="true" />7 jours sur 7, de 8 h à 19 h
                 </span>
                 <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
                   <MapPin size={15} strokeWidth={2.2} className="text-laiton-clair" aria-hidden="true" />Besançon et {CARTE.km} km autour

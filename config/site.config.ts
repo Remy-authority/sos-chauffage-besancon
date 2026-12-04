@@ -32,16 +32,10 @@ type Atelier = {
   avis: number | null
   releveLe: string
 }
-const ATELIER: Atelier | null = {
-  libelle: 'Notre atelier',
-  rue: 'rue de Besançon',
-  ville: 'Beure',
-  lat: 47.208994,
-  lon: 6.003769,
-  note: null,
-  avis: null,
-  releveLe: '2026-11-30',
-}
+// 04/12/2026 : le partenaire de Beure est parti (BJR Plomberie Chauffage le remplace, adresse non
+// vérifiée) : atelier retiré le jour même (#R75). La forme `null as …` garde le type complet
+// (sinon TypeScript réduit `atelier` à `null` et les pages qui l'affichent ne compilent plus).
+const ATELIER = null as Atelier | null
 
 export type SiteConfig = typeof siteConfig
 
@@ -124,7 +118,7 @@ export const siteConfig = {
   },
 
   /* ── Réassurance / preuve ── */
-  availability: '7j/7, de 8 h à 18 h',
+  availability: '7j/7, de 8 h à 19 h',
   responseTime: 'Intervention rapide sur Besançon et le Grand Besançon',
   usps: [
     'Devis avant intervention',
@@ -135,13 +129,12 @@ export const siteConfig = {
 
   /** Appareils réellement pris en charge (sert au schema `knowsAbout` et à l'UI). */
   appareils: [
+    // 04/12/2026 (BJR) : gaz seulement ; ni fioul, ni pompe à chaleur, ni électrique, ni climatisation.
     'Chaudière gaz à condensation',
-    'Chaudière fioul',
-    'Pompe à chaleur air-eau et air-air',
     'Ballon d’eau chaude et chauffe-eau',
     'Radiateurs et circuit de chauffage central',
-    'Chauffage électrique et thermostats',
-    'Climatisation réversible air-air',
+    'Désembouage et séparation de fluides',
+    'Sanitaire : robinetterie, salle de bains',
   ],
 
   /* ── Atelier (carte, contact, pied de page ; jamais au bloc 1 ni en JSON-LD) ── */
@@ -233,10 +226,10 @@ export const siteConfig = {
       plainte: 'J’entends des bruits anormaux',
       indice: 'Claquements, sifflements, bourdonnement continu',
       cause:
-        'Des claquements secs dans un ballon signalent presque toujours du tartre sur la résistance. Un sifflement dans les tuyaux vient d’un débit trop élevé ou d’une vanne mal ouverte. Un bourdonnement continu pointe le circulateur. Sur une pompe à chaleur, le bruit du dégivrage est normal, un cliquetis métallique ne l’est pas.',
+        'Des claquements secs dans un ballon signalent presque toujours du tartre sur la résistance. Un sifflement dans les tuyaux vient d’un débit trop élevé ou d’une vanne mal ouverte. Un bourdonnement continu pointe le circulateur. Un grondement au démarrage du brûleur demande un contrôle de la chaudière.',
       geste:
         'Repérez d’où vient le bruit, chaudière, ballon ou radiateur, et à quel moment il apparaît.',
-      service: 'depannage-pompe-chaleur',
+      service: 'depannage-chaudiere-gaz',
     },
     {
       id: 'pression',
@@ -253,9 +246,9 @@ export const siteConfig = {
       id: 'odeur',
       appareil: 'sécurité',
       plainte: 'Je sens une odeur inhabituelle',
-      indice: 'Odeur de gaz, de brûlé, de fioul',
+      indice: 'Odeur de gaz, de brûlé, de fumée',
       cause:
-        'Une odeur de gaz impose de couper l’arrivée, de ne toucher à aucun interrupteur, d’aérer et de sortir avant d’appeler. Une odeur de fioul signale une fuite sur la ligne ou le brûleur. Le monoxyde de carbone, lui, est inodore : c’est le détecteur qui alerte, jamais le nez.',
+        'Une odeur de gaz impose de couper l’arrivée, de ne toucher à aucun interrupteur, d’aérer et de sortir avant d’appeler. Une odeur de fumée ou de brûlé près de la chaudière signale un mauvais tirage ou un brûleur encrassé. Le monoxyde de carbone, lui, est inodore : c’est le détecteur qui alerte, jamais le nez.',
       geste:
         'Odeur de gaz : coupez au compteur, aérez, sortez, appelez GRDF au 0 800 47 33 33 puis nous.',
       service: 'entretien-annuel-chaudiere',
@@ -274,16 +267,6 @@ export const siteConfig = {
       image: '/realisations/01-chaudiere-gaz.jpg',
       legende: 'Remplacement d’une chaudière murale gaz à condensation',
       alt: 'Chaudière murale gaz neuve raccordée en cuivre, avec tubage d’évacuation inox, dans un logement ancien',
-    },
-    {
-      image: '/realisations/02-chaufferie-fioul.jpg',
-      legende: 'Entretien d’une chaufferie fioul',
-      alt: 'Chaudière fioul au sol et cuve de stockage dans une cave aux murs de pierre, tuyauterie cuivre et circulateur',
-    },
-    {
-      image: '/realisations/03-pac.jpg',
-      legende: 'Mise en service d’une pompe à chaleur air-eau',
-      alt: 'Unité extérieure de pompe à chaleur posée sur un socle béton contre le mur en pierre d’une maison de village',
     },
     {
       image: '/realisations/04-radiateur.jpg',
@@ -324,7 +307,7 @@ export const siteConfig = {
       titre: 'L’entretien',
       sousTitre: 'Avant que le froid revienne',
       texte:
-        'L’entretien annuel d’une chaudière est une obligation légale en France, et c’est aussi ce qui évite l’arrêt en pleine vague de froid. La bonne fenêtre va d’août à octobre, quand le chauffage ne tourne pas encore. Et la belle saison a son chantier à elle : la climatisation réversible, posée au printemps, qui rafraîchit l’été et chauffe le reste de l’année.',
+        'L’entretien annuel d’une chaudière est une obligation légale en France, et c’est aussi ce qui évite l’arrêt en pleine vague de froid. La bonne fenêtre va d’août à octobre, quand le chauffage ne tourne pas encore. Et la belle saison a son chantier à elle : remplacer une vieille chaudière ou rénover les radiateurs, hors de la saison de chauffe.',
       points: [
         'Obligation légale annuelle',
         'Attestation remise après passage',
@@ -337,15 +320,15 @@ export const siteConfig = {
   homeFaq: [
     {
       q: 'Un samedi soir ou un jour férié, la chaudière lâche à Besançon : on peut vous appeler en urgence ?',
-      a: "Oui. Une chaudière à l'arrêt en plein hiver dans un logement occupé ne peut pas attendre le lundi, surtout avec les températures de Franche-Comté. Notre ligne est ouverte 7j/7 de 8 h à 18 h, week-ends et jours fériés compris, pour Besançon et les communes du Grand Besançon. Le créneau vous est annoncé au téléphone en fonction du planning réel du moment.",
+      a: "Oui. Une chaudière à l'arrêt en plein hiver dans un logement occupé ne peut pas attendre le lundi, surtout avec les températures de Franche-Comté. Notre ligne est ouverte 7j/7 de 8 h à 19 h, week-ends et jours fériés compris, pour Besançon et les communes du Grand Besançon. Le créneau vous est annoncé au téléphone en fonction du planning réel du moment.",
     },
     {
       q: "L'entretien annuel de la chaudière est-il vraiment obligatoire ?",
-      a: "Oui. La réglementation française impose un entretien annuel des chaudières dont la puissance est comprise entre 4 et 400 kilowatts, ce qui couvre la quasi-totalité des chaudières individuelles, qu'elles soient au gaz, au fioul ou au bois. L'entretien est à la charge de l'occupant, propriétaire ou locataire, et donne lieu à une attestation à conserver. Au-delà de l'obligation, c'est ce qui préserve la garantie constructeur et limite le risque de panne au pire moment.",
+      a: "Oui. La réglementation française impose un entretien annuel des chaudières dont la puissance est comprise entre 4 et 400 kilowatts, ce qui couvre la quasi-totalité des chaudières individuelles, qu'elles soient au gaz, au fioul ou au bois (nous intervenons sur le gaz). L'entretien est à la charge de l'occupant, propriétaire ou locataire, et donne lieu à une attestation à conserver. Au-delà de l'obligation, c'est ce qui préserve la garantie constructeur et limite le risque de panne au pire moment.",
     },
     {
       q: 'Combien coûte un dépannage de chauffage à Besançon ?',
-      a: "Le prix dépend de la prestation, pas de l'heure de l'appel : un remplacement de sonde, un désembouage de circuit et une intervention sur une pompe à chaleur ne se facturent pas de la même façon. Votre description au téléphone nous permet de donner un prix, que nous validons avec vous sur place avant toute intervention. Si ce que nous trouvons change la prestation nécessaire, vous le savez avant l'intervention, pas au moment de la facture.",
+      a: "Le prix dépend de la prestation, pas de l'heure de l'appel : un remplacement de sonde, un désembouage de circuit et la pose d’une chaudière neuve ne se facturent pas de la même façon. Votre description au téléphone nous permet de donner un prix, que nous validons avec vous sur place avant toute intervention. Si ce que nous trouvons change la prestation nécessaire, vous le savez avant l'intervention, pas au moment de la facture.",
     },
     {
       q: 'Ma chaudière affiche un code erreur, que dois-je faire avant votre arrivée ?',

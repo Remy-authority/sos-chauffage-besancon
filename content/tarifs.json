@@ -48,7 +48,7 @@
       ]
     },
     {
-      "titre": "Chaudière et pompe à chaleur en panne",
+      "titre": "Chaudière gaz en panne",
       "lignes": [
         {
           "id": "depannage-gaz",
@@ -60,30 +60,6 @@
             "nom": "Chaudieregaz.com",
             "url": "https://www.chaudieregaz.com/blog/prix-depannage-chaudiere-gaz/",
             "date": "article du 28 décembre 2025"
-          }
-        },
-        {
-          "id": "depannage-fioul",
-          "poste": "Dépannage d'une chaudière fioul en journée",
-          "prix": "90 à 150 €",
-          "unite": "intervention simple",
-          "note": "Gicleur, cellule ou pompe fioul se paient en plus, de 120 à 400 € selon la pièce.",
-          "source": {
-            "nom": "Énergie Futée",
-            "url": "https://energiefutee.fr/chauffage/prix-depannage-chaudiere/",
-            "date": "article du 27 décembre 2025"
-          }
-        },
-        {
-          "id": "depannage-pac",
-          "poste": "Visite de dépannage d'une pompe à chaleur",
-          "prix": "100 à 300 €",
-          "unite": "déplacement et une heure",
-          "note": "Sans pièce lourde. Une sonde ou un thermostat se changent pour 150 à 450 €.",
-          "source": {
-            "nom": "La Prime Énergie",
-            "url": "https://www.laprimeenergie.fr/les-travaux/la-pompe-a-chaleur/depannage",
-            "date": "relevé le 18 octobre 2026"
           }
         },
         {
@@ -179,30 +155,6 @@
             "url": "https://www.hellowatt.fr/chaudiere/entretien-chaudiere/prix-entretien-chaudiere",
             "date": "mise à jour du 21 mai 2026"
           }
-        },
-        {
-          "id": "entretien-fioul",
-          "poste": "Entretien d'une chaudière fioul",
-          "prix": "110 à 150 €",
-          "unite": "par visite",
-          "note": "Brûleur démonté, gicleur changé, réglage de combustion mesuré.",
-          "source": {
-            "nom": "Hello Watt",
-            "url": "https://www.hellowatt.fr/chaudiere/entretien-chaudiere/prix-entretien-chaudiere",
-            "date": "mise à jour du 21 mai 2026"
-          }
-        },
-        {
-          "id": "entretien-pac",
-          "poste": "Entretien d'une pompe à chaleur air-eau ou air-air",
-          "prix": "150 à 250 €",
-          "unite": "par visite",
-          "note": "Obligatoire tous les deux ans au-delà de 4 kW. Filtres, pression de fluide, échangeur extérieur.",
-          "source": {
-            "nom": "Effy",
-            "url": "https://www.effy.fr/travaux-energetique/chauffage/pompe-a-chaleur/assurance/depannage",
-            "date": "relevé le 18 octobre 2026"
-          }
         }
       ]
     },
@@ -248,35 +200,6 @@
       ]
     },
     {
-      "titre": "Climatisation réversible",
-      "lignes": [
-        {
-          "id": "clim-diagnostic",
-          "poste": "Déplacement et diagnostic d'une climatisation",
-          "prix": "100 à 200 €",
-          "unite": "hors réparation",
-          "note": "Une recharge de fluide R32 se chiffre ensuite entre 150 et 300 €.",
-          "source": {
-            "nom": "ViteMaClim",
-            "url": "https://vitemaclim.fr/guide/cout-depannage-climatisation",
-            "date": "guide actualisé en mai 2026"
-          }
-        },
-        {
-          "id": "clim-entretien",
-          "poste": "Entretien d'un monosplit",
-          "prix": "150 à 200 €",
-          "unite": "par visite",
-          "note": "Chaque unité intérieure en plus ajoute 30 à 60 €.",
-          "source": {
-            "nom": "MesDépanneurs.fr",
-            "url": "https://www.mesdepanneurs.fr/blog/prix-entretien-climatisation",
-            "date": "mise à jour du 8 avril 2026"
-          }
-        }
-      ]
-    },
-    {
       "titre": "Tenir au chaud en attendant la pièce",
       "lignes": [
         {
@@ -310,7 +233,7 @@
     },
     {
       "heading": "Quelle TVA sur votre intervention",
-      "body": "Dans un logement achevé depuis plus de deux ans, l'entretien et le dépannage d'un chauffage relèvent de la TVA à 10 %. La pose d'une pompe à chaleur air-eau ou d'une chaudière performante peut bénéficier du taux de 5,5 %.\n\nUn logement plus récent, ou une pièce vendue sans pose, reste à 20 %. Le taux retenu figure sur le devis et sur la facture."
+      "body": "Dans un logement achevé depuis plus de deux ans, l'entretien et le dépannage d'un chauffage relèvent de la TVA à 10 %. La pose d'une chaudière neuve suit ses propres règles de taux, rappelées sur le devis.\n\nUn logement plus récent, ou une pièce vendue sans pose, reste à 20 %. Le taux retenu figure sur le devis et sur la facture."
     }
   ],
   "cas": [

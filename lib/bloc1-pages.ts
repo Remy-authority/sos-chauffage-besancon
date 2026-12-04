@@ -20,7 +20,7 @@ export const TITRES_BLOC1: Record<string, string> = {
 
 /** Texte de la photo quand le bloc 1 n'utilise pas la photo de tête d'avant (son texte décrivait une autre image). */
 export const ALTS_BLOC1: Record<string, string> = {
-  'zone/besancon': 'Pompe à chaleur posée contre une maison en pierre, un clocher à dôme comtois au loin',
+  'zone/besancon': 'Radiateur en acier sous son robinet thermostatique, raccordé en cuivre au circuit du chauffage central',
   tarifs: 'Désembouage d’un radiateur en fonte, la pompe raccordée sur une bâche de protection',
 }
 
@@ -36,12 +36,6 @@ export const VISUELS_CORPS: Record<string, Record<number, { image: string; image
     2: {
       image: '/realisations/01-chaudiere-gaz.jpg',
       imageAlt: 'Chaudière gaz murale et ses raccords en cuivre, dans une cuisine',
-    },
-  },
-  'climatisation-reversible': {
-    2: {
-      image: '/conseils/climatisation-reversible-intersaison-comtoise/unite-interieure.jpg',
-      imageAlt: 'Climatisation réversible posée en haut du mur d’un séjour',
     },
   },
   'depannage-ballon-eau-chaude': {

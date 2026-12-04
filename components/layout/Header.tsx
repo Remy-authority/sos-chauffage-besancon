@@ -14,7 +14,7 @@ export type NavService = { slug: string; navTitle: string }
 export type NavZone = { slug: string; name: string }
 
 /** Les trois prestations et les trois communes mises en avant dans les menus. */
-const PRESTATIONS_MENU = ['depannage-chaudiere-gaz', 'depannage-ballon-eau-chaude', 'depannage-pompe-chaleur']
+const PRESTATIONS_MENU = ['depannage-chaudiere-gaz', 'depannage-ballon-eau-chaude', 'remplacement-chaudiere']
 const COMMUNES_MENU = ['besancon', 'saint-vit', 'thise']
 
 type Menu = { cle: string; libelle: string; liens: { href: string; label: string }[]; tout: { href: string; label: string } }

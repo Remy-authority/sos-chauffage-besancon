@@ -93,7 +93,7 @@ export function localBusinessJsonLd() {
     '@type': 'HVACBusiness',
     '@id': ID_ENTREPRISE,
     name: siteConfig.businessName,
-    description: `${siteConfig.trade} à ${siteConfig.city} et dans le Grand Besançon : dépannage de chaudière gaz et fioul, pompe à chaleur, ballon d'eau chaude, radiateurs, entretien annuel obligatoire et climatisation réversible air-air.`,
+    description: `${siteConfig.trade} à ${siteConfig.city} et dans le Grand Besançon : dépannage de chaudière gaz, ballon d'eau chaude, radiateurs, désembouage, entretien annuel obligatoire, installation et rénovation du chauffage au gaz.`,
     url: BASE,
     telephone: siteConfig.phone,
     email: siteConfig.email,
@@ -106,7 +106,8 @@ export function localBusinessJsonLd() {
         ...(z.postalCode ? { postalCode: z.postalCode } : {}),
       })),
     ],
-    // Nom de propriété correct pour les horaires (et non « hoursOfOperation »).
+    // Nom de propriété correct pour les horaires (et non « hoursOfOperation »). 8 h-19 h, 7 j/7
+    // (BJR, 04/12/2026), comme `availability` dans config/site.config.ts.
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
@@ -119,8 +120,8 @@ export function localBusinessJsonLd() {
           'Saturday',
           'Sunday',
         ],
-        opens: '00:00',
-        closes: '23:59',
+        opens: '08:00',
+        closes: '19:00',
       },
     ],
     knowsAbout: siteConfig.appareils,
@@ -185,8 +186,8 @@ export function serviceJsonLd(service: Service) {
             'Saturday',
             'Sunday',
           ],
-          opens: '00:00',
-          closes: '23:59',
+          opens: '08:00',
+          closes: '19:00',
         },
       },
       serviceUrl: absUrl('/contact'),

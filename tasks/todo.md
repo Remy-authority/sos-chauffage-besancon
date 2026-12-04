@@ -1,5 +1,19 @@
 # TODO — SOS Chauffage Besançon
 
+## Nouveau partenaire BJR Plomberie Chauffage (kickoff Rémy 04/12/2026), branche `maj-bjr-gaz-04-12`
+BJR fait : dépannage gaz (chaudière, radiateurs), installation et rénovation, ballon, désembouage, sanitaire. Il ne fait PAS : PAC, électrique, fioul (ni clim). Seul, 8 h-19 h 7j/7.
+- [x] Étape 1 Rank OS : fiche en collaboration (cockpit 0967b492e), Lagoutte garé sans message (5dd73d87f), aucun autre prospect chaud, planning vide
+- [x] Étape 2 répondeur du 09 : menu dépannage / installation, propriétaire-locataire-agence (cockpit cfe937735), simulé en production ; vrai appel = Rémy
+- [x] config : atelier retiré, 19 h, appareils, symptômes, réalisations, FAQ en gaz
+- [x] 4 pages retirées (fioul, électrique, PAC, clim) + 301 dans next.config.js (fioul → gaz ; électrique, PAC → ballon ; clim → remplacement)
+- [x] Menus, accueil, tarifs, llms.txt, données structurées (horaires 8 h-19 h), cgu : plus aucune promesse PAC, électrique, fioul, clim
+- [x] Pages de communes : 12 fichiers réécrits (sous-agent n°2, relu), 3 photos hors sujet refaites (Châtillon, Mamirolle, Serre) + leurs blocs 1, tsc et build OK
+- [x] remplacement-chaudiere présenté comme installation et rénovation gaz
+- [x] Formulaire : 4 tuiles (gaz, ballon, installation-rénovation, désembouage), étape 2 « que faut-il poser » / « combien de radiateurs », champs et corps intouchables, 19 h
+- [x] Articles publiés hors périmètre : 30 corrigés par le sous-agent n°1 (Opus 5.5 vérifié), contrôlés au grep, aucun lien vers une page retirée
+- [x] 23 brouillons hors périmètre mis de côté (`content/drafts-hors-perimetre/`, + 140 et 176 radiateurs électriques), 151 et 189 corrigés ; 69 restants ≈ 10 semaines à 7/sem.
+- [ ] tsc + build, footprint --depuis origin/main, check-fin-de-site CODE 0, captures 3 formats, aperçu, GO Rémy
+
 ## Articles à 7 par semaine (Rémy 30/11/2026, « Eh ben écoute, vas-y » ; partenaire David 12 jours, exception hiver à #R82)
 Point de départ GSC 28 j : articles 49 clics, 2 866 vues, position 18,0 ; site 56 clics, 6 652 vues.
 - [x] Calendrier 91 jours `docs/CALENDRIER-EDITORIAL.md` (96 numéros 101 à 196), sujets tirés de la Search Console (fuites de chauffe-eau, purge PAC, pression, week-end)

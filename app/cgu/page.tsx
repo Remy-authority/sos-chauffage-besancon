@@ -43,7 +43,7 @@ export default function CGU() {
       <section>
         <h2>4. Contenus des conseils</h2>
         <p>
-          Nos conseils sur la chaudière, le ballon ou la pompe à chaleur donnent des repères
+          Nos conseils sur la chaudière, le ballon ou les radiateurs donnent des repères
           généraux. Ils ne valent pas un diagnostic sur place, et l&apos;éditeur n&apos;est pas
           responsable d&apos;un dommage causé par un geste appliqué sans vérifier votre installation.
         </p>

@@ -13,7 +13,7 @@ import { CtaBanner } from '@/components/ui/CtaBanner'
 export const metadata: Metadata = buildMetadata({
   title: 'Prestations de chauffage à Besançon, dépannage et entretien',
   description:
-    'Nos prestations à Besançon : dépannage de chaudière gaz et fioul, chauffe-eau, pompe à chaleur, désembouage, entretien annuel, remplacement, climatisation.',
+    'Nos prestations à Besançon : dépannage de chaudière gaz, chauffe-eau, désembouage, entretien annuel, chaudière neuve et rénovation du chauffage.',
   path: '/services',
 })
 
@@ -29,7 +29,7 @@ export default function ServicesHub() {
     },
     {
       q: 'Intervenez-vous sur toutes les marques de chaudières ?',
-      a: `Nous dépannons les chaudières gaz et fioul murales et au sol des grandes marques présentes à ${city}, ainsi que les pompes à chaleur air-eau et les chauffe-eau électriques. Au téléphone, donnez-nous la marque et le modèle lus sur l’appareil : nous confirmons tout de suite.`,
+      a: `Nous dépannons les chaudières gaz murales et au sol des grandes marques présentes à ${city}, ainsi que les ballons et chauffe-eau. Nous n’intervenons ni sur le fioul, ni sur les pompes à chaleur, ni sur le chauffage électrique. Au téléphone, donnez-nous la marque et le modèle lus sur l’appareil : nous confirmons tout de suite.`,
     },
     {
       q: 'Le dépannage et l’entretien sont-ils facturés au même prix ?',

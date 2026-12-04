@@ -6,7 +6,7 @@ import { Picto, type PictoNom } from '@/components/ui/Picto'
 import { SectionHeader } from '@/components/ui/SectionHeader'
 
 /**
- * Bloc 4 de l'accueil : les neuf prestations UNE PAR UNE, empilées (jamais un
+ * Bloc 4 de l'accueil : les prestations UNE PAR UNE (cinq depuis le 04/12/2026, gaz seulement), empilées (jamais un
  * carrousel, #R71), chacune avec la photo de la prestation (`public/services/<slug>.jpg`,
  * la même que sa page), picto dessiné animé, une phrase de 15 mots au plus (#R67).
  * Le paragraphe des tarifs, en bas, est le SEUL lien vers /tarifs dans le corps
@@ -14,26 +14,18 @@ import { SectionHeader } from '@/components/ui/SectionHeader'
  */
 const PICTOS: Record<string, PictoNom> = {
   'chaudiere-gaz': 'flamme',
-  'chaudiere-fioul': 'fioul',
   entretien: 'entretien',
-  electrique: 'eclair',
-  pac: 'ventilateur',
   ballon: 'ballon',
   desembouage: 'desembouage',
   remplacement: 'remplacement',
-  clim: 'climatisation',
 }
 
 const PHRASES: Record<string, string> = {
   'depannage-chaudiere-gaz': 'Code erreur, allumage, pression ou fuite, la chaudière gaz repart le plus souvent le jour même.',
-  'depannage-chaudiere-fioul': 'Brûleur, gicleur, pompe ou cellule, nous remettons la chaudière fioul en marche et la réglons.',
   'entretien-annuel-chaudiere': 'La visite annuelle obligatoire, avec attestation remise, pour une chaudière sûre et économe.',
-  'depannage-chauffage-electrique': 'Radiateur glacé, tableau qui disjoncte, thermostat éteint : nous remontons jusqu’à l’origine.',
-  'depannage-pompe-chaleur': 'Unité extérieure arrêtée, givre ou code défaut, nous dépannons les pompes à chaleur air-eau.',
   'depannage-ballon-eau-chaude': 'Plus d’eau chaude, eau tiède, fuite ou bruit, nous dépannons ou remplaçons le ballon.',
   'desembouage-chauffage': 'Radiateurs tièdes en bas ou bruits de circulation, le circuit est nettoyé et rééquilibré.',
-  'remplacement-chaudiere': 'Quand réparer ne vaut plus le coup, nous posons la chaudière adaptée à votre logement.',
-  'climatisation-reversible': 'Installation, entretien et dépannage de la climatisation réversible, été comme hiver.',
+  'remplacement-chaudiere': 'Chaudière gaz neuve, radiateurs, ballon ou salle de bains : nous installons et rénovons.',
 }
 
 /**

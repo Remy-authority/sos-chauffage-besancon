@@ -12,7 +12,7 @@ import { CtaBanner } from '@/components/ui/CtaBanner'
 
 export const metadata: Metadata = buildMetadata({
   title: `Conseils chauffage et chaudière, ${siteConfig.city} et le Doubs`,
-  description: `Guides pratiques sur le chauffage : entretien annuel obligatoire, pannes de chaudière, préparation de l'hiver, désembouage et pompe à chaleur à ${siteConfig.city}.`,
+  description: `Guides pratiques sur le chauffage : entretien annuel obligatoire, pannes de chaudière, préparation de l'hiver, désembouage et eau chaude à ${siteConfig.city}.`,
   path: '/conseils',
 })
 

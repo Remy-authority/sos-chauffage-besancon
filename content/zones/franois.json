@@ -4,27 +4,27 @@
   "postalCode": "25770",
   "orientation": "Ouest",
   "imageAlt": "Radiateur à colonnes neuf installé sous la fenêtre d’une ferme comtoise rénovée, murs épais en pierre, parquet",
-  "context": "Commune de l'ouest de l'agglomération, à l'habitat dispersé et au passé rural, où le fioul reste bien représenté.",
-  "metaTitle": "Dépanneur chauffage à Franois, urgence fioul et gaz",
-  "metaDescription": "À Franois (25770), nous réparons les chaudières fioul et gaz qui ne démarrent plus, purgeons les radiateurs froids et faisons l'entretien obligatoire. 7j/7.",
+  "context": "Commune de l'ouest de l'agglomération, à l'habitat dispersé et au passé rural, où anciennes fermes rénovées et pavillons se côtoient.",
+  "metaTitle": "Dépanneur chauffage à Franois, urgence chaudière gaz",
+  "metaDescription": "À Franois (25770), nous réparons les chaudières gaz qui ne démarrent plus, désembouons les radiateurs froids, changeons les ballons. Entretien, 7j/7.",
   "h1": "Chauffagiste dépannage urgence à Franois",
   "phraseBloc1": "À l’ouest de Besançon, 2 257 habitants : la panne cernée au téléphone d’abord.",
-  "intro": "Franois (25770) fait partie des communes où nous dépannons le chauffage et entretenons les chaudières chaque année.\n\nÀ l'ouest de Besançon, la commune conserve la trace de son passé rural dans son habitat dispersé et dans son parc d'équipements, où les chaudières fioul restent nettement plus présentes que dans le reste de l'agglomération.\n\nC'est une compétence spécifique, et nous la traitons comme telle.",
+  "intro": "Franois (25770) fait partie des communes où nous dépannons le chauffage et entretenons les chaudières chaque année.\n\nÀ l'ouest de Besançon, la commune conserve la trace de son passé rural dans son habitat dispersé : anciennes fermes aux murs épais, maisons agrandies au fil des générations, circuits de radiateurs rallongés à chaque extension.\n\nCe sont ces circuits que nous regardons en premier, avant même l'appareil.",
   "blocks": [
     {
-      "heading": "Le fioul demande un autre diagnostic",
-      "body": "Sur une chaudière fioul, la panne se situe rarement dans le corps de chauffe : elle vient de la chaîne d'alimentation, depuis la cuve jusqu'au brûleur.\n\nLa cause la plus banale reste la cuve descendue trop bas, dont la crépine aspire les dépôts accumulés au fond ; le filtre s'obstrue, la pompe perd sa pression et le brûleur se met en sécurité.\n\nViennent ensuite le gicleur usé, qui dégrade la pulvérisation, la cellule photorésistante encrassée, qui ne détecte plus la flamme et coupe par sécurité, et sur les installations anciennes une prise d'air sur la ligne d'aspiration, responsable d'arrêts intermittents difficiles à cerner sans mesure.\n\nUn dépannage fioul sérieux se termine toujours par un contrôle de combustion, pas par un simple redémarrage."
+      "heading": "Les circuits rallongés des anciennes fermes",
+      "body": "Dans une ferme rénovée ou une maison agrandie, le circuit de chauffage a souvent été prolongé à chaque étape : une aile ajoutée, une grange aménagée, des radiateurs raccordés sur une tuyauterie déjà ancienne.\n\nLa chaudière gaz pousse alors l'eau sur une longueur qu'elle n'avait pas à l'origine, et les radiateurs en bout de ligne sont les premiers à rester tièdes ; le circulateur force, l'eau se charge en boues et la pression devient capricieuse.\n\nViennent ensuite les jonctions entre vieil acier et cuivre neuf, où la rouille travaille en premier, et les radiateurs en fonte gardés pour leur cachet, lourds en eau, qui tardent à monter en température si l'équilibrage n'a jamais été repris.\n\nUn dépannage sérieux sur ce type de maison se termine toujours par un contrôle de la circulation pièce par pièce, pas par un simple redémarrage de la chaudière."
     },
     {
       "heading": "L'habitat dispersé et l'anticipation",
-      "body": "Sur une commune où les habitations sont éloignées les unes des autres et parfois situées à l'écart du bourg, la panne de chauffage a une conséquence particulière : il n'y a pas de solution de repli immédiate, et le logement reste froid le temps de l'intervention.\n\nC'est ce qui rend l'anticipation plus rentable ici qu'ailleurs. Deux gestes suffisent à supprimer l'essentiel du risque : faire réaliser l'entretien annuel entre septembre et novembre, et surveiller le niveau de la cuve pour ne jamais descendre dans la zone où les dépôts sont aspirés.\n\nLa panne de fin d'hiver sur cuve basse est la plus fréquente, et la plus évitable.",
+      "body": "Sur une commune où les habitations sont éloignées les unes des autres et parfois situées à l'écart du bourg, la panne de chauffage a une conséquence particulière : il n'y a pas de solution de repli immédiate, et le logement reste froid le temps de l'intervention.\n\nC'est ce qui rend l'anticipation plus rentable ici qu'ailleurs. Deux gestes suffisent à supprimer l'essentiel du risque : faire réaliser l'entretien annuel entre septembre et novembre, et relever la pression du circuit chaque mois pendant l'hiver, pour voir venir une baisse lente avant l'arrêt.\n\nUne chaudière qui se coupe en janvier faute d'eau dans le circuit, c'est la panne que ce simple relevé permet d'éviter.",
       "image": "/dessins/carte-franois.svg",
       "imageAlt": "Carte dessinée du Grand Besançon, Franois en jaune miel, Besançon au centre",
       "imageCaption": "Carte dessinée des communes couvertes : Franois, à l'ouest de Besançon, est en jaune miel."
     },
     {
-      "heading": "Changer d'énergie, ce que permet réellement le secteur",
-      "body": "La question du remplacement du fioul revient souvent, et la réponse dépend d'abord de la desserte : le réseau de gaz naturel n'atteint pas toutes les rues de la commune, et sans raccordement possible l'option ne se pose pas.\n\nRestent alors la pompe à chaleur, qui suppose une isolation correcte et des émetteurs acceptant une eau moins chaude, faute de quoi le confort se dégrade pendant les périodes de grand froid, et le remplacement par une chaudière fioul plus récente, nettement plus performante que les modèles anciens.\n\nDes aides publiques accompagnent ces travaux, MaPrimeRénov', les certificats d'économies d'énergie et l'éco-prêt à taux zéro : leurs conditions figurent sur les sites officiels de l'État et dépendent notamment de l'installateur retenu."
+      "heading": "Remplacer une vieille chaudière gaz à Franois",
+      "body": "La question du remplacement revient souvent sur les chaudières gaz posées il y a plusieurs décennies, et la réponse dépend d'abord de l'état du circuit : un appareil neuf raccordé à des radiateurs chargés de boues ne donnera jamais le confort attendu.\n\nAvant de parler de modèle, nous vérifions la circulation, le conduit de fumée et l'endroit où passera l'évacuation des condensats, ce qui se prévoit dans une maison ancienne aux murs épais. Si le gaz naturel n'arrive pas dans votre rue, nous vous le disons franchement : nous ne posons ni ne réparons de chaudière fioul ou de pompe à chaleur.\n\nEnfin, un remplacement se prépare hors saison de chauffe, au calme, avec un devis établi après visite : tant qu'une réparation tient encore quelques hivers, c'est elle que nous vous proposons d'abord."
     }
   ],
   "neighbours": [
@@ -34,16 +34,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous sur les chaudières fioul à Franois ?",
-      "a": "Oui, c'est même une part importante de notre activité sur ce secteur. Nous traitons l'ensemble de la chaîne : brûleur, gicleur, électrodes, cellule photorésistante, filtre, ligne d'aspiration et réglage de combustion.\n\nAvant d'appeler, vérifiez le niveau de votre cuve : une cuve trop basse est la première cause d'arrêt en fin d'hiver."
+      "q": "Mes radiateurs en fonte mettent des heures à chauffer, est-ce normal ?",
+      "a": "En partie. Un radiateur en fonte contient beaucoup d'eau et de métal : il monte lentement, puis rend sa chaleur longtemps après l'arrêt de la chaudière.\n\nEn revanche, si sa partie basse reste froide au toucher alors que le haut est brûlant, des dépôts se sont installés au fond, et c'est le circuit entier qu'il faut désembouer."
     },
     {
-      "q": "Puis-je passer du fioul au gaz à Franois ?",
-      "a": "Uniquement si le réseau de gaz naturel dessert votre rue, ce qui n'est pas le cas partout sur la commune. Le raccordement, la neutralisation ou le retrait de la cuve et l'adaptation du conduit d'évacuation sont à prévoir.\n\nC'est un projet qui se planifie hors saison de chauffe, pas une décision à prendre dans l'urgence d'une panne de janvier."
+      "q": "Pouvez-vous changer notre ballon d'eau chaude à Franois ?",
+      "a": "Oui, qu'il soit raccordé à la chaudière gaz ou indépendant, chauffe-eau électrique ou thermodynamique. Dans une maison éloignée du bourg, une panne d'eau chaude pèse vite au quotidien : nous contrôlons d'abord l'élément chauffant et sa sonde avant de conclure au remplacement.\n\nSi le ballon est percé ou trop entartré, nous le remplaçons avec un groupe de sécurité neuf."
     },
     {
-      "q": "À quelle période faire entretenir une chaudière fioul ?",
-      "a": "Entre septembre et novembre, avant la sollicitation continue. L'entretien annuel est obligatoire pour les chaudières de 4 à 400 kilowatts et donne lieu à une attestation.\n\nSur le fioul, la visite comprend notamment le remplacement du gicleur et du filtre ainsi que le réglage du brûleur, trois opérations qui suppriment la majorité des pannes de la saison suivante."
+      "q": "À quelle période faire entretenir une chaudière gaz à Franois ?",
+      "a": "Entre septembre et novembre, avant la sollicitation continue. L'entretien annuel est obligatoire pour les chaudières de 4 à 400 kilowatts et donne lieu à une attestation.\n\nSur le gaz, la visite comprend notamment le nettoyage du corps de chauffe, le contrôle de l'allumage et la vérification du conduit, des opérations qui écartent une bonne part des pannes de la saison suivante."
     },
     {
       "q": "Le délai est-il plus long à Franois qu'à Besançon ?",

@@ -24,7 +24,7 @@ export default function ZonesHub() {
   const { city, businessName, departmentName, department, serviceArea } = siteConfig
 
   // Réponse courte factuelle, pensée pour être citable telle quelle (levier GEO).
-  const citable = `${businessName} intervient à ${city} (${departmentName}, ${department}) et dans toutes les communes à ${CARTE.km} km ou moins, ${CARTE.servies} en tout, dont ${noms.join(', ')}. Dépannage de chaudière gaz et fioul, pompe à chaleur, ballon d'eau chaude, radiateurs, et entretien annuel obligatoire. Ligne ouverte ${siteConfig.availability}.`
+  const citable = `${businessName} intervient à ${city} (${departmentName}, ${department}) et dans toutes les communes à ${CARTE.km} km ou moins, ${CARTE.servies} en tout, dont ${noms.join(', ')}. Dépannage de chaudière gaz, ballon d'eau chaude et radiateurs, installation et rénovation, désembouage, sanitaire, et entretien annuel obligatoire. Ligne ouverte ${siteConfig.availability}.`
 
   const faqHub = [
     {

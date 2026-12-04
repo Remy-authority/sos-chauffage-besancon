@@ -48,7 +48,7 @@ export default function ZonePage({ params }: { params: { slug: string } }) {
   const prestations = getServices().filter((s) =>
     [
       'depannage-chaudiere-gaz',
-      'depannage-chaudiere-fioul',
+      'remplacement-chaudiere',
       'entretien-annuel-chaudiere',
       'depannage-ballon-eau-chaude',
     ].includes(s.slug),

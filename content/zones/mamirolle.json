@@ -3,10 +3,10 @@
   "name": "Mamirolle",
   "postalCode": "25620",
   "orientation": "Sud-est",
-  "imageAlt": "Chaudière fioul au sol neuve dans une chaufferie propre et éclairée, champ enneigé par la petite fenêtre",
+  "imageAlt": "Ballon d’eau chaude neuf posé dans la buanderie d’une ferme du plateau rénovée, champ enneigé par la petite fenêtre",
   "context": "Commune du sud-est, sur le premier plateau du Jura, où se mêlent habitat résidentiel et activité agricole.",
   "metaTitle": "Mamirolle, premier plateau, chauffagiste urgence chaudière",
-  "metaDescription": "Mamirolle (25620), sur le premier plateau, hivers rudes : chauffagiste pour chaudière gaz ou fioul en panne, radiateurs froids, visite annuelle. 7j/7.",
+  "metaDescription": "Mamirolle (25620), sur le premier plateau, hivers rudes : chauffagiste pour chaudière gaz en panne, radiateurs froids, ballon, visite annuelle. 7j/7.",
   "h1": "Dépannage urgence chauffage à Mamirolle",
   "phraseBloc1": "Sur le premier plateau, au sud-est : nous montons dépanner votre chaudière.",
   "intro": "Mamirolle (25620) est desservie toute l'année pour le dépannage de chauffage comme pour l'entretien annuel de chaudière.\n\nSituée au sud-est de Besançon sur le premier plateau du Jura, la commune associe habitat résidentiel et activité agricole, dans un environnement d'altitude où l'hiver est plus marqué que dans la vallée du Doubs. Le chauffage y est sollicité plus longtemps et plus fortement.",
@@ -16,15 +16,15 @@
       "body": "Sur le premier plateau, la saison de chauffe commence plus tôt, se termine plus tard et comporte davantage de journées froides que dans l'agglomération en fond de vallée.\n\nUne installation calculée un peu juste tient l'essentiel de l'année, puis décroche au moment précis où le besoin est maximal : la chaudière tourne en continu, les émetteurs sont chauds, et pourtant la consigne n'est jamais atteinte.\n\nCe n'est pas une panne, c'est un problème de dimensionnement ou de courbe de chauffe. Il se travaille par le réglage de la loi d'eau, l'équilibrage entre les pièces et, si nécessaire, le renfort des émetteurs dans les volumes les plus exposés. Un dépannage classique ne le corrigerait pas."
     },
     {
-      "heading": "Fioul, bois et gaz sur un même secteur",
-      "body": "Le réseau de gaz naturel ne dessert pas l'ensemble des communes du plateau, et cela se lit dans le parc d'appareils : les chaudières fioul y sont bien représentées, souvent en maison individuelle avec cuve, et le chauffage au bois est présent en appoint dans de nombreux logements.\n\nNous intervenons sur les chaudières gaz et fioul, les pompes à chaleur, le chauffage électrique et la production d'eau chaude.\n\nEn revanche, le ramonage des conduits et l'entretien des poêles et inserts à bois ne relèvent pas de notre périmètre : ce sont des prestations distinctes, avec leurs propres obligations réglementaires, et il faut vous adresser à un ramoneur.",
+      "heading": "Gaz, bois et eau chaude sur un même secteur",
+      "body": "Le réseau de gaz naturel ne dessert pas l'ensemble des communes du plateau, et cela se lit dans le parc d'appareils : à côté des chaudières gaz, de nombreux logements combinent plusieurs modes de chauffage, avec un poêle ou un insert à bois en complément.\n\nNotre travail ici porte sur la chaudière gaz, les radiateurs, le désembouage du circuit et le ballon d'eau chaude ; le fioul et les pompes à chaleur ne font pas partie de notre métier.\n\nEn revanche, le ramonage des conduits et l'entretien des poêles et inserts à bois ne relèvent pas de notre périmètre : ce sont des prestations distinctes, avec leurs propres obligations réglementaires, et il faut vous adresser à un ramoneur.",
       "image": "/dessins/carte-mamirolle.svg",
       "imageAlt": "Carte dessinée du Grand Besançon, Mamirolle en jaune miel, Besançon au centre",
       "imageCaption": "Mamirolle en jaune, au sud-est de Besançon, sur la carte dessinée des communes où nous intervenons."
     },
     {
       "heading": "Anticiper avant que le plateau ne se refroidisse",
-      "body": "1. Programmez l'entretien annuel en août ou septembre plutôt qu'en octobre : sur le plateau, le chauffage démarre avant le reste de l'agglomération. 2. Surveillez le niveau de cuve si vous êtes au fioul, et faites remplir avant que la saison ne s'installe, pour ne jamais descendre dans la zone où les dépôts sont aspirés. 3. Faites tourner l'installation une journée complète en fin d'été pour identifier les émetteurs qui ne montent plus en température. 4. Vérifiez que les évacuations extérieures, condensats de chaudière à condensation ou de pompe à chaleur, ne sont pas exposées au gel sur leur parcours. 5. Contrôlez votre détecteur de monoxyde de carbone : ce gaz est inodore et seul un détecteur alerte, en particulier dans un logement combinant plusieurs modes de chauffage."
+      "body": "1. Programmez l'entretien annuel en août ou septembre plutôt qu'en octobre : sur le plateau, le chauffage démarre avant le reste de l'agglomération. 2. Faites contrôler le vase d'expansion pendant l'entretien : sur une installation qui tourne de longs mois, il fatigue plus vite et fait chuter la pression. 3. Faites tourner l'installation une journée complète en fin d'été pour identifier les émetteurs qui ne montent plus en température. 4. Si votre chaudière à condensation rejette ses condensats dehors, faites isoler ce tuyau : sur le plateau, il est le premier exposé au gel. 5. Contrôlez votre détecteur de monoxyde de carbone : ce gaz est inodore et seul un détecteur alerte, en particulier dans un logement combinant plusieurs modes de chauffage."
     }
   ],
   "neighbours": [
@@ -38,12 +38,12 @@
       "a": "Oui, la commune se trouve sur le premier plateau du Jura, où la saison de chauffe démarre plus tôt et se prolonge davantage que dans la vallée du Doubs.\n\nUne installation y accumule donc plus d'heures de fonctionnement chaque année, ce qui accélère l'usure des pièces sollicitées et rend l'entretien annuel d'autant plus utile avant l'automne."
     },
     {
-      "q": "Intervenez-vous sur les chaudières fioul à Mamirolle ?",
-      "a": "Oui. Le réseau de gaz ne dessert pas tout le secteur, et les chaudières fioul y sont bien représentées.\n\nNous traitons la chaîne complète, du filtre et de la ligne d'aspiration au brûleur, au gicleur et au réglage de combustion, avec remise de l'attestation d'entretien lorsqu'il s'agit de la visite annuelle obligatoire."
+      "q": "Faut-il désembouer un circuit qui tourne de longs mois chaque année ?",
+      "a": "Un circuit très sollicité accumule plus vite les boues issues de la corrosion, surtout s'il compte des radiateurs en acier. Les signes à surveiller : radiateurs tièdes en partie basse, eau de purge noire, circulateur bruyant.\n\nNous désembouons le circuit puis posons, si besoin, un filtre qui retient les particules au fil des saisons, ce qui protège aussi l'échangeur de la chaudière."
     },
     {
       "q": "Vous occupez-vous des poêles et inserts à bois ?",
-      "a": "Non, cela ne relève pas de notre périmètre. Le ramonage des conduits et l'entretien des appareils à bois sont des prestations distinctes, soumises à leurs propres obligations, et il faut vous adresser à un ramoneur.\n\nNous intervenons sur la chaudière, la pompe à chaleur, le circuit de chauffage et la production d'eau chaude."
+      "a": "Non, cela ne relève pas de notre périmètre. Le ramonage des conduits et l'entretien des appareils à bois sont des prestations distinctes, soumises à leurs propres obligations, et il faut vous adresser à un ramoneur.\n\nNous intervenons sur la chaudière gaz, le circuit de radiateurs et le ballon d'eau chaude."
     },
     {
       "q": "Mon chauffage n'atteint jamais la température voulue, que faire ?",

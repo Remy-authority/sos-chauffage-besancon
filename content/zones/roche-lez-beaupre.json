@@ -6,7 +6,7 @@
   "imageAlt": "Deux radiateurs à panneaux neufs posés dans une chambre claire au parquet de chêne",
   "context": "Commune du nord-est de l'agglomération, installée dans la vallée du Doubs, à dominante de maisons individuelles.",
   "metaTitle": "Chauffagiste à Roche-lez-Beaupré, dépannage 7j/7",
-  "metaDescription": "Dépannage de chauffage à Roche-lez-Beaupré (25220), au bord du Doubs. Panne de chaudière, pompe à chaleur qui ne chauffe plus, radiateurs froids, entretien.",
+  "metaDescription": "Dépannage de chauffage à Roche-lez-Beaupré (25220), au bord du Doubs. Panne de chaudière gaz, ballon qui ne chauffe plus, radiateurs froids, entretien.",
   "h1": "Dépannage chauffage à Roche-lez-Beaupré, urgence",
   "phraseBloc1": "Au bord du Doubs, au nord-est : nous dépannons votre chaudière à domicile.",
   "intro": "Dépannage de chauffage et entretien annuel de chaudière, nous intervenons à Roche-lez-Beaupré (25220). Située au nord-est de Besançon dans la vallée du Doubs, la commune est composée principalement de maisons individuelles, avec des installations dont le dimensionnement doit tenir compte d'un environnement de fond de vallée, plus froid et plus humide que les plateaux voisins.",
@@ -16,15 +16,15 @@
       "body": "Une installation de chauffage se calcule pour une température extérieure de référence. Quand elle a été dimensionnée un peu juste, elle tient sans difficulté l'essentiel de la saison, puis décroche précisément pendant les épisodes de froid soutenu, au moment où l'on en a le plus besoin. Le symptôme est caractéristique : la chaudière tourne en continu sans jamais atteindre la consigne, les radiateurs sont chauds mais le logement ne monte pas. Ce n'est pas une panne, et un dépannage classique n'y changera rien. Ce qui se travaille, c'est la courbe de chauffe, l'équilibrage entre les pièces et, le cas échéant, le renfort des émetteurs dans les pièces les plus exposées."
     },
     {
-      "heading": "Humidité de vallée et pompes à chaleur",
-      "body": "L'air humide d'un fond de vallée givre plus facilement l'unité extérieure d'une pompe à chaleur. Les cycles de dégivrage sont donc plus fréquents ici qu'ailleurs dans l'agglomération, ce qui est normal et se traduit par des arrêts courts, un souffle d'air froid et un écoulement d'eau sous l'unité. Deux situations doivent en revanche alerter : une glace qui persiste d'un cycle à l'autre jusqu'à former un bloc, et une évacuation des condensats gelée, qui empêche l'eau de dégivrage de s'écouler et finit par mettre la machine en défaut. Le dégagement et la protection de cette évacuation font partie des points que nous vérifions systématiquement à l'automne.",
+      "heading": "Fond de vallée : quand l'évacuation des condensats gèle",
+      "body": "L'air froid et humide stagne volontiers en fond de vallée, et les nuits de gel y sont marquées. Sur une chaudière gaz à condensation, le point faible est alors l'évacuation des condensats lorsqu'elle sort du logement : l'eau s'y fige, le tuyau se bouche et la chaudière se met en défaut, souvent au petit matin. Le symptôme est trompeur, car l'appareil affiche un code alors que le circuit de chauffage est en parfait état. Deux situations doivent alerter : un défaut qui revient à chaque nuit de gel et disparaît dans la journée, et un gargouillement du siphon juste avant l'arrêt. Le dégagement et la protection de cette évacuation font partie des points que nous vérifions systématiquement à l'automne.",
       "image": "/dessins/carte-roche-lez-beaupre.svg",
       "imageAlt": "Carte dessinée du Grand Besançon, Roche-lez-Beaupré en jaune miel, Besançon au centre",
       "imageCaption": "Roche-lez-Beaupré en jaune, au nord-est de Besançon, sur la carte dessinée des communes où nous intervenons."
     },
     {
       "heading": "Ce qui protège une installation pendant un épisode de gel",
-      "body": "1. Ne coupez jamais complètement le chauffage en cas d'absence prolongée en hiver : utilisez la position hors gel, qui maintient une température minimale et protège le circuit. 2. Maintenez une circulation d'air minimale vers les pièces non chauffées plutôt que de fermer totalement leurs radiateurs. 3. Vérifiez que l'évacuation des condensats d'une chaudière à condensation ou d'une pompe à chaleur n'est pas exposée au gel sur son parcours extérieur. 4. Relevez la pression du circuit avant les premiers grands froids : une installation qui perd de la pression pendant une vague de froid s'arrête au pire moment. 5. Si le chauffage s'arrête et que le gel est annoncé, appelez sans attendre le lendemain matin : un logement se refroidit vite et le réseau d'eau devient vulnérable."
+      "body": "1. Ne coupez jamais complètement le chauffage en cas d'absence prolongée en hiver : utilisez la position hors gel, qui maintient une température minimale et protège le circuit. 2. Maintenez une circulation d'air minimale vers les pièces non chauffées plutôt que de fermer totalement leurs radiateurs. 3. Si une canalisation de chauffage passe dans un garage ou un vide sanitaire non chauffé, faites-la calorifuger : c'est là que le circuit gèle en premier. 4. Relevez la pression du circuit avant les premiers grands froids : une installation qui perd de la pression pendant une vague de froid s'arrête au pire moment. 5. Si le chauffage s'arrête et que le gel est annoncé, appelez sans attendre le lendemain matin : un logement se refroidit vite et le réseau d'eau devient vulnérable."
     }
   ],
   "neighbours": [
@@ -35,15 +35,15 @@
   "faq": [
     {
       "q": "Fait-il plus froid à Roche-lez-Beaupré qu'à Besançon ?",
-      "a": "La commune est en fond de vallée du Doubs, une configuration où l'air froid et l'humidité stagnent plus volontiers que sur les hauteurs. En pratique, cela se traduit surtout par un givrage plus fréquent des unités extérieures de pompes à chaleur et par des installations qui doivent être correctement dimensionnées pour les épisodes de froid soutenu."
+      "a": "La commune est en fond de vallée du Doubs, une configuration où l'air froid et l'humidité stagnent plus volontiers que sur les hauteurs. En pratique, cela se traduit surtout par des nuits de gel plus marquées, qui éprouvent les évacuations de condensats et les tuyaux exposés, et par des installations qui doivent être correctement dimensionnées pour les épisodes de froid soutenu."
     },
     {
       "q": "Mon chauffage n'arrive pas à monter en température, est-ce une panne ?",
       "a": "Pas forcément. Si la chaudière tourne en continu et que les radiateurs sont chauds sans que le logement atteigne la consigne, il s'agit plutôt d'un problème de dimensionnement, de courbe de chauffe ou d'équilibrage. Un dépannage classique ne le corrigera pas : c'est le réglage de l'installation, et parfois le renfort d'émetteurs dans les pièces les plus exposées, qui apportent la solution."
     },
     {
-      "q": "Chaudière gaz ou fioul à Roche-lez-Beaupré, sur quoi intervenez-vous ?",
-      "a": "Sur les deux, ainsi que sur les pompes à chaleur, le chauffage électrique et la production d'eau chaude sanitaire. Le réseau de gaz ne dessert pas toutes les rues de l'agglomération, et le fioul reste présent sur une partie des maisons individuelles du secteur. Précisez-nous simplement au téléphone ce que vous voyez chez vous, cela suffit à orienter le diagnostic."
+      "q": "Sur quels équipements intervenez-vous à Roche-lez-Beaupré ?",
+      "a": "Sur les chaudières gaz, les radiateurs du circuit d'eau, le désembouage, les ballons d'eau chaude et la robinetterie de la salle de bains. Le fioul et les pompes à chaleur restent hors de notre champ. Indiquez-nous au téléphone la marque de la chaudière et le code affiché, cela suffit à orienter le diagnostic."
     },
     {
       "q": "Que faire si le chauffage s'arrête pendant une vague de froid ?",

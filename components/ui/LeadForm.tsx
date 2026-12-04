@@ -30,14 +30,18 @@ import { Picto, type PictoNom } from './Picto'
  *   - `memoire` (bloc 1 de l'accueil) : l'état survit au passage du film à l'écran fixe, et
  *     le premier choix envoie `leadform:touche` pour que le film s'arrête pour de bon.
  *
- *  Chauffage David, signé le 18/11/2026 (Rémy) : chaudières gaz, fioul et électrique, dépannage
- *  et entretien, PAS de pompe à chaleur ; 30 km autour de Besançon ; 8 h-18 h, 7 jours sur 7.
- *   - Étape 1 : gaz, fioul, électrique, entretien (pompe à chaleur et radiateurs retirés).
+ *  BJR Plomberie Chauffage, signé le 04/12/2026 (Rémy, remplace Chauffage David) : gaz seulement
+ *  (chaudière, radiateurs), installation et rénovation, ballon d'eau chaude, désembouage et
+ *  séparation de fluides, sanitaire ; PAS de pompe à chaleur, ni d'électrique, ni de fioul ;
+ *  30 km autour de Besançon ; 8 h-19 h, 7 jours sur 7.
+ *   - Étape 1 : chaudière gaz en panne, ballon en panne, installation ou rénovation, désembouage.
+ *     Les anciennes valeurs (fioul, électrique, entretien) ne sont plus proposées mais restent
+ *     acceptées par l'envoi et par le tri de Rank OS (lib/natures-demande.ts).
  *   - Étape 2, panne : « propriétaire ou locataire ? » d'abord (modèle SOS Chauffage Reims) ;
  *     un locataire est arrêté, rien n'est envoyé ; puis ce que fait l'appareil.
- *     Étape 2, entretien : quelle chaudière (l'entretien est à la charge de l'occupant).
+ *     Étape 2, installation : ce qu'il faut poser ou rénover ; désembouage : combien de radiateurs.
  *   - Étape 3 : commune hors des 30 km (public/zone-30km.json, scripts/zone-30km.py) = arrêtée,
- *     rien n'est envoyé ; avant 8 h ou après 18 h, le rappel à 8 h est annoncé et écrit dans
+ *     rien n'est envoyé ; avant 8 h ou après 19 h, le rappel à 8 h est annoncé et écrit dans
  *     `message` pour le technicien.
  */
 
@@ -67,17 +71,29 @@ const VIDE: Champs = {
 /** `id` = valeur envoyée, jamais changée ; `label` = texte affiché. */
 const PANNES: readonly { id: string; label: string; picto: PictoNom }[] = [
   { id: 'Chaudière gaz en panne', label: 'Chaudière gaz', picto: 'chaudiere' },
-  { id: 'Chaudière fioul en panne', label: 'Chaudière fioul', picto: 'fioul' },
-  { id: 'Chaudière électrique en panne', label: 'Chaudière électrique', picto: 'eclair' },
-  { id: 'Entretien de chaudière', label: 'Entretien', picto: 'entretien' },
+  { id: "Ballon d'eau chaude en panne", label: 'Ballon d’eau chaude', picto: 'ballon' },
+  { id: 'Installation ou rénovation', label: 'Installation', picto: 'remplacement' },
+  { id: 'Désembouage des radiateurs', label: 'Désembouage', picto: 'desembouage' },
 ]
 
-/** L'entretien n'a pas de symptôme : on demande la chaudière (« Entretien… » en tête, lu par Rank OS). */
+/**
+ * Sans panne, pas de symptôme ni de « propriétaire ou locataire » : on demande ce qu'il faut
+ * poser, ou combien de radiateurs désembouer (« Installation… », « Désembouage… » en tête, lus
+ * par Rank OS). Une ancienne valeur « Entretien de chaudière » suit le même chemin.
+ */
+const INSTALLATION = 'Installation ou rénovation'
+const DESEMBOUAGE = 'Désembouage des radiateurs'
 const ENTRETIEN = 'Entretien de chaudière'
-const CHAUDIERES: readonly { id: string; picto: PictoNom | null }[] = [
-  { id: 'Gaz', picto: 'chaudiere' },
-  { id: 'Fioul', picto: 'fioul' },
-  { id: 'Électrique', picto: 'eclair' },
+const TRAVAUX: readonly { id: string; picto: PictoNom | null }[] = [
+  { id: 'Chaudière gaz', picto: 'chaudiere' },
+  { id: 'Radiateurs', picto: 'radiateur' },
+  { id: 'Ballon d’eau chaude', picto: 'ballon' },
+  { id: 'Salle de bains', picto: 'goutte' },
+]
+const RADIATEURS: readonly { id: string; picto: PictoNom | null }[] = [
+  { id: '1 à 5 radiateurs', picto: 'radiateur' },
+  { id: '6 à 10 radiateurs', picto: 'radiateur' },
+  { id: 'Plus de 10', picto: 'radiateur' },
   { id: 'Je ne sais pas', picto: null },
 ]
 
@@ -94,9 +110,9 @@ const OCCUPANTS: readonly { id: string; label: string; picto: PictoNom }[] = [
 /** Le propriétaire et l'agence passent ; le locataire est arrêté. */
 const peutCommander = (o: string) => o === 'Propriétaire' || o === 'Agence immobilière'
 
-/** Horaires du technicien, à l'heure de Paris : 8 h-18 h, 7 jours sur 7. */
+/** Horaires du technicien, à l'heure de Paris : 8 h-19 h, 7 jours sur 7. */
 const OUVERTURE_MINUTES = 8 * 60
-const FERMETURE_MINUTES = 18 * 60
+const FERMETURE_MINUTES = 19 * 60
 
 /** `null` pendant les horaires ; sinon le jour du rappel. */
 function rappelHorsHoraires(maintenant = new Date()): "aujourd'hui" | 'demain' | null {
@@ -142,7 +158,8 @@ const TITRES: Record<Etape, { titre: string; aide: string }> = {
 }
 
 const TITRE_OCCUPANT = { titre: 'Qui fait la demande ?', aide: 'Le propriétaire ou son agence commande le dépannage.' }
-const TITRE_CHAUDIERE = { titre: 'Quelle chaudière ?', aide: 'Le technicien saura quoi apporter.' }
+const TITRE_TRAVAUX = { titre: 'Que faut-il poser ?', aide: 'Installation neuve ou rénovation.' }
+const TITRE_RADIATEURS = { titre: 'Combien de radiateurs ?', aide: 'Le technicien prévoit la bonne durée.' }
 
 type Manque = 'nom' | 'telephone' | 'lieu'
 const NOM_DU_MANQUE: Record<Manque, string> = {
@@ -215,8 +232,11 @@ export function LeadForm({
   const [statut, setStatut] = useState<'repos' | 'envoi' | 'erreur'>('repos')
   const [horsHoraires, setHorsHoraires] = useState<"aujourd'hui" | 'demain' | null>(null)
   const [horsZone, setHorsZone] = useState(false)
-  const entretien = probleme === ENTRETIEN
-  const demandeOccupant = etape === 2 && !entretien && !peutCommander(occupant)
+  const installation = probleme === INSTALLATION || probleme === ENTRETIEN
+  const desembouage = probleme === DESEMBOUAGE
+  // Toute demande sans panne : ni symptôme, ni « propriétaire ou locataire ».
+  const sansPanne = installation || desembouage
+  const demandeOccupant = etape === 2 && !sansPanne && !peutCommander(occupant)
 
   // Bloc 1 : l'état est recopié à chaque changement, AVANT l'effet d'étape ci-dessous (ordre
   // des effets) ; le film peut donc remonter le formulaire juste après le premier choix.
@@ -336,7 +356,7 @@ export function LeadForm({
       return
     }
     if (!probleme) return allerA(1)
-    if (!entretien && !peutCommander(occupant)) return allerA(2)
+    if (!sansPanne && !peutCommander(occupant)) return allerA(2)
     if (!symptome) return allerA(2)
     if (horsZone) return
 
@@ -348,8 +368,8 @@ export function LeadForm({
       telephone: telephone.trim(),
       // Tout voyage dans `message` (le technicien lit cette ligne), comme à Reims.
       message: [
-        entretien ? `Chaudière : ${symptome}` : `Ce que fait l'appareil : ${symptome}`,
-        entretien ? '' : occupant,
+        installation ? `À poser : ${symptome}` : desembouage ? `Radiateurs : ${symptome}` : `Ce que fait l'appareil : ${symptome}`,
+        sansPanne ? '' : occupant,
         horsHoraires ? `envoyée hors horaires, rappel ${horsHoraires} à partir de 8 h` : '',
         precision.trim(),
       ]
@@ -397,7 +417,8 @@ export function LeadForm({
     }`
   const libelleClasse = 'font-semibold leading-tight text-[clamp(12.5px,3.7vw,14.5px)] [text-wrap:balance]'
   const pictoClasse = 'h-[26px] w-[26px] text-laiton-clair sm:h-7 sm:w-7'
-  const titres = etape !== 2 ? TITRES[etape] : entretien ? TITRE_CHAUDIERE : demandeOccupant ? TITRE_OCCUPANT : TITRES[2]
+  const titres =
+    etape !== 2 ? TITRES[etape] : installation ? TITRE_TRAVAUX : desembouage ? TITRE_RADIATEURS : demandeOccupant ? TITRE_OCCUPANT : TITRES[2]
   const avis = 'mt-4 rounded-plaque border border-laiton-franc/35 bg-laiton-franc/10 p-4 text-left text-[14px] leading-relaxed text-calcaire-neige'
 
   return (
@@ -420,8 +441,8 @@ export function LeadForm({
           <button
             type="button"
             onClick={() => {
-              if (etape === 2 && !entretien && peutCommander(occupant)) return choisirOccupant('')
-              if (etape === 3 && !entretien && !peutCommander(occupant)) setOccupant('Propriétaire')
+              if (etape === 2 && !sansPanne && peutCommander(occupant)) return choisirOccupant('')
+              if (etape === 3 && !sansPanne && !peutCommander(occupant)) setOccupant('Propriétaire')
               allerA((etape - 1) as Etape)
             }}
             className="-my-2 -ml-1 inline-flex shrink-0 items-center gap-1 rounded-plaque py-2 pl-1 pr-1.5 text-[13px] font-semibold text-calcaire-brume transition-colors hover:text-calcaire-neige"
@@ -509,8 +530,8 @@ export function LeadForm({
       )}
 
       {etape === 2 && !demandeOccupant && (
-        <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-5 sm:gap-2.5" role="group" aria-label={entretien ? 'Votre chaudière' : 'Ce que fait l’appareil'}>
-          {(entretien ? CHAUDIERES : SYMPTOMES).map((s) => {
+        <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-5 sm:gap-2.5" role="group" aria-label={installation ? 'Ce qu’il faut poser' : desembouage ? 'Nombre de radiateurs' : 'Ce que fait l’appareil'}>
+          {(installation ? TRAVAUX : desembouage ? RADIATEURS : SYMPTOMES).map((s) => {
             const choisi = symptome === s.id
             return (
               <button

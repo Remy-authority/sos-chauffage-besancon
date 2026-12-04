@@ -5,7 +5,7 @@
   "navTitle": "Entretien annuel chaudière",
   "h1": "Entretien annuel légal de chaudière à Besançon",
   "phraseBloc1": "Obligatoire chaque année : l’entretien fait, l’attestation d’entretien remise.",
-  "metaTitle": "Entretien chaudière gaz et fioul Besançon, révision légale",
+  "metaTitle": "Entretien chaudière gaz à Besançon, révision légale",
   "metaDescription": "Entretien annuel obligatoire de chaudière à Besançon. Révision légale, attestation remise, contrat annuel, garantie constructeur préservée.",
   "imageAlt": "Analyseur de combustion branché sur le conduit d’une chaudière murale, lors de l’entretien annuel",
   "intro": "L'entretien annuel d'une chaudière n'est pas une option de confort, c'est une obligation réglementaire française qui concerne les appareils de 4 à 400 kilowatts, soit la quasi-totalité des chaudières individuelles.\n\nIl est à la charge de l'occupant du logement, propriétaire ou locataire, et donne lieu à une attestation à conserver. À Besançon, la bonne fenêtre pour le programmer va d'août à octobre, avant que le chauffage ne tourne en continu.",
@@ -18,11 +18,11 @@
     {
       "heading": "Ce que dit la réglementation",
       "dessin": "chaudiere-entretien",
-      "body": "L'entretien annuel des chaudières dont la puissance nominale est comprise entre 4 et 400 kilowatts est encadré par l'arrêté du 15 septembre 2009. Il doit être réalisé chaque année par un professionnel qualifié, quel que soit le combustible, gaz, fioul ou bois.\n\nL'obligation pèse sur l'occupant du logement : en location, c'est donc au locataire de faire réaliser la visite, sauf clause contraire du bail ou contrat d'entretien souscrit par le propriétaire. À l'issue de la visite, une attestation d'entretien vous est remise.\n\nConservez-la : c'est elle qui fait foi auprès de votre assurance et, le cas échéant, du constructeur de l'appareil."
+      "body": "L'entretien annuel des chaudières dont la puissance nominale est comprise entre 4 et 400 kilowatts est encadré par l'arrêté du 15 septembre 2009. Il doit être réalisé chaque année par un professionnel qualifié, quel que soit le combustible. Nous entretenons les chaudières au gaz.\n\nL'obligation pèse sur l'occupant du logement : en location, c'est donc au locataire de faire réaliser la visite, sauf clause contraire du bail ou contrat d'entretien souscrit par le propriétaire. À l'issue de la visite, une attestation d'entretien vous est remise.\n\nConservez-la : c'est elle qui fait foi auprès de votre assurance et, le cas échéant, du constructeur de l'appareil."
     },
     {
       "heading": "Ce que comprend réellement la visite",
-      "body": "Un entretien annuel sérieux ne se résume pas à un coup de chiffon sur la façade de l'appareil.\n\nNous procédons au nettoyage du corps de chauffe et du brûleur, au contrôle de l'ensemble des organes de sécurité, à la vérification de la pression du circuit et du vase d'expansion, au contrôle du bon fonctionnement du circulateur et des vannes, à la mesure de la combustion et à la vérification de l'évacuation des fumées.\n\nSur une chaudière fioul, s'y ajoutent le remplacement du gicleur et du filtre ainsi que le réglage du brûleur. Nous terminons par un point d'usure : les pièces qui approchent de leur fin de vie vous sont signalées avant qu'elles ne lâchent.",
+      "body": "Un entretien annuel sérieux ne se résume pas à un coup de chiffon sur la façade de l'appareil.\n\nNous procédons au nettoyage du corps de chauffe et du brûleur, au contrôle de l'ensemble des organes de sécurité, à la vérification de la pression du circuit et du vase d'expansion, au contrôle du bon fonctionnement du circulateur et des vannes, à la mesure de la combustion et à la vérification de l'évacuation des fumées.\n\nNous terminons par un point d'usure : les pièces qui approchent de leur fin de vie vous sont signalées avant qu'elles ne lâchent.",
       "image": "/dessins/entretien-annuel-chaudiere.svg",
       "imageAlt": "Les points d'un entretiens, schéma dessiné avec les pièces numérotées",
       "imageCaption": "Les points d'un entretien, dessinés : 1 l'analyse des fumées au conduit, 2 l'échangeur, 3 le brûleur, 4 la pression au manomètre, 5 l'afficheur et les réglages."
@@ -38,7 +38,7 @@
   ],
   "relatedServices": [
     "depannage-chaudiere-gaz",
-    "depannage-chaudiere-fioul"
+    "remplacement-chaudiere"
   ],
   "faq": [
     {
@@ -51,11 +51,11 @@
     },
     {
       "q": "Que comprend l'entretien annuel d'une chaudière ?",
-      "a": "Le nettoyage du corps de chauffe et du brûleur, le contrôle des organes de sécurité, la vérification de la pression du circuit et du vase d'expansion, le contrôle du circulateur et des vannes, la mesure de la combustion et la vérification de l'évacuation des fumées.\n\nSur une chaudière fioul s'ajoutent le remplacement du gicleur et du filtre ainsi que le réglage du brûleur. Une attestation d'entretien vous est remise à l'issue de la visite."
+      "a": "Le nettoyage du corps de chauffe et du brûleur, le contrôle des organes de sécurité, la vérification de la pression du circuit et du vase d'expansion, le contrôle du circulateur et des vannes, la mesure de la combustion et la vérification de l'évacuation des fumées.\n\nUne attestation d'entretien vous est remise à l'issue de la visite."
     },
     {
       "q": "Combien coûte un entretien de chaudière à Besançon ?",
-      "a": "Le tarif dépend du combustible, du type d'appareil et de son accessibilité : une chaudière gaz murale et une chaudière fioul au sol ne demandent ni le même temps ni les mêmes pièces d'usure. Nous l'annonçons au téléphone avant de fixer le rendez-vous.\n\nUn contrat annuel permet de stabiliser ce tarif d'une année sur l'autre."
+      "a": "Le tarif dépend du type d'appareil et de son accessibilité : une chaudière gaz murale et une chaudière gaz au sol ne demandent ni le même temps ni les mêmes pièces d'usure. Nous l'annonçons au téléphone avant de fixer le rendez-vous.\n\nUn contrat annuel permet de stabiliser ce tarif d'une année sur l'autre."
     },
     {
       "q": "Puis-je faire l'entretien de ma chaudière moi-même ?",
