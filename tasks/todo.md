@@ -14,7 +14,7 @@ BJR fait : dépannage gaz (chaudière, radiateurs), installation et rénovation,
 - [x] 23 brouillons hors périmètre mis de côté (`content/drafts-hors-perimetre/`, + 140 et 176 radiateurs électriques), 151 et 189 corrigés ; 69 restants ≈ 10 semaines à 7/sem.
 - [x] tsc + build CODE 0, footprint --depuis origin/main CODE 0, audit-design, navigation, blocs-pages, texte OK, captures 3 formats regardées (05c7a92)
 - [ ] Vrai appel de test du 09 par Rémy
-- [ ] GO Rémy, puis fusion, série relancée, check-fin-de-site CODE 0, Rank OS autoblogEndsAt 2027-02-11
+- [x] GO Rémy (04/12), fusion, check-fin-de-site (seul défaut Resend connu), Rank OS autoblogEndsAt 2027-02-11, accueil en file d'indexation
 
 ## Articles à 7 par semaine (Rémy 30/11/2026, « Eh ben écoute, vas-y » ; partenaire David 12 jours, exception hiver à #R82)
 Point de départ GSC 28 j : articles 49 clics, 2 866 vues, position 18,0 ; site 56 clics, 6 652 vues.

@@ -9,7 +9,7 @@
   voir CLAUDE.md §2). Cluster T2 plein (Metz/Dijon/Reims), interdiction d'y ressembler.
 - Échéance : EN LIGNE avant fin septembre 2026 (saison de chauffe).
 
-## Dernier état : partenaire BJR, site recentré sur le gaz (04/12/2026, branche `maj-bjr-gaz-04-12`, ATTEND LE GO)
+## Dernier état : partenaire BJR, site recentré sur le gaz (04/12/2026, EN LIGNE sur main au GO de Rémy « Ok go »)
 - Partenaire : BJR Plomberie Chauffage (Chadi Hosni), 15 € la demande, essai du 04/12 au 17/12, paiement le 18/12.
   Il fait le gaz (chaudière, radiateurs), installation et rénovation, ballon, désembouage, sanitaire ; PAS de PAC,
   d'électrique, de fioul ni de clim ; seul, 7 j/7 de 8 h à 19 h. David arrêté le 03/12.
@@ -24,8 +24,14 @@
   audit-design CODE 0, navigation OK, blocs-pages OK (18 pages), texte OK (686 mots, 24 mots au plus).
   check-fin-de-site regarde la PRODUCTION : il se lance après la fusion, au GO (défaut Resend connu possible).
 - Avis Google de BJR (question de Rémy 04/12) : 4,0 sur 20 avis, sous son seuil (4,4 et 6 avis) : rien affiché.
-- Au GO : fusion dans main, série relancée sur le commit fusionné, check-fin-de-site, Rank OS autoblogEndsAt
-  2027-02-11 (releveLe 2026-12-04), vérifié sur origin/main.
+- EN LIGNE le 04/12 (GO Rémy) : fusion dans main (7f22010), puis 4fcb1330 (title Miserey-Salines : « urgence »
+  remis, défaut CIBLAGE de check-fin-de-site). Production vérifiée au curl : 200 sans noindex, title d'accueil,
+  308 fioul → gaz, clim → remplacement, PAC → ballon, horaires 8 h-19 h.
+- check-fin-de-site sur 4fcb1330 : CODE 1, UN défaut, Resend (aucun envoi tracé vers contact@ ; mail technique
+  refusé par Rémy le 30/11, ne pas le reproposer). Rank OS : autoblog 7/sem. releveLe 2026-12-04,
+  autoblogEndsAt 2027-02-11 (cockpit 10f7043bc, déployé). Indexation : accueil ajouté en `reindexer`
+  (cockpit 710a3cfb6), 3 zones désormais indexées retirées de la file ; aucune autre page à pousser.
+- Reste : vrai appel de test du 09 39 24 89 60 par Rémy depuis son 07 (touche 1, propriétaire : doit sonner chez BJR).
 
 ## Ancien état : articles à 7 par semaine EN LIGNE (30/11/2026, Rémy « Eh ben écoute, vas-y »)
 - Un article publié chaque jour (`31 5 * * *`), 95 brouillons en réserve, jusqu'au 05/03/2027. Exception
