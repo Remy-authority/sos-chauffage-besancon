@@ -35,7 +35,7 @@
         },
         {
           "id": "majoration",
-          "poste": "Soir, nuit, dimanche ou jour férié",
+          "poste": "Dimanche ou jour férié",
           "prix": "+25 à 50 %",
           "unite": "sur la main-d'œuvre",
           "note": "Annoncé au téléphone. Si la panne peut attendre le matin, nous vous le disons.",
@@ -225,7 +225,7 @@
     {
       "heading": "Ce qu'il y a sur la facture, et rien d'autre",
       "dessin": "facture",
-      "body": "Une ligne de déplacement, une ligne de diagnostic, puis la main-d'œuvre et les pièces, chacune avec sa référence. La majoration du soir ou du dimanche apparaît séparément quand elle s'applique.\n\nLe diagnostic reste dû si vous décidez de ne pas réparer. Il a demandé un déplacement et du temps, et il vous laisse une cause nommée, utile pour un devis de remplacement."
+      "body": "Une ligne de déplacement, une ligne de diagnostic, puis la main-d'œuvre et les pièces, chacune avec sa référence. La majoration du dimanche ou des jours fériés apparaît séparément quand elle s'applique.\n\nLe diagnostic reste dû si vous décidez de ne pas réparer. Il a demandé un déplacement et du temps, et il vous laisse une cause nommée, utile pour un devis de remplacement."
     },
     {
       "heading": "L'eau calcaire du Doubs pèse sur l'eau chaude",
@@ -238,8 +238,8 @@
   ],
   "cas": [
     {
-      "titre": "Chaudière gaz en défaut un mardi soir",
-      "situation": "Appel à 20 h, code erreur de pression, logement à 16 °C. Venue le soir même, remise en eau et purge du circuit.",
+      "titre": "Chaudière gaz en défaut un dimanche matin",
+      "situation": "Appel à 9 h, code erreur de pression, logement à 16 °C. Venue dans la matinée, remise en eau et purge du circuit.",
       "lignes": [
         [
           "Déplacement",
@@ -250,7 +250,7 @@
           "80 à 150 €"
         ],
         [
-          "Majoration soirée",
+          "Majoration du dimanche",
           "+25 à 50 %"
         ]
       ],
@@ -294,7 +294,7 @@
     },
     {
       "q": "Un dépannage le dimanche coûte-t-il plus cher à Besançon ?",
-      "a": "Oui, la main-d'œuvre est majorée de 25 à 50 % le soir, la nuit, le dimanche et les jours fériés. Si la panne peut attendre le lundi matin sans risque, nous vous le disons au téléphone."
+      "a": "Oui, la main-d'œuvre est majorée de 25 à 50 % le dimanche et les jours fériés. Nous intervenons sept jours sur sept, de 8 h à 19 h. Si la panne peut attendre le lundi matin sans risque, nous vous le disons au téléphone."
     },
     {
       "q": "Locataire ou propriétaire, qui paie la réparation du chauffe-eau ?",

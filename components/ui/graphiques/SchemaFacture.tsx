@@ -4,7 +4,7 @@ import { BORD, FER, MIEL } from './commun'
 /**
  * La facture type, dessinée (30/11/2026, #R52), d'après le volet « Ce qu'il y a sur la facture,
  * et rien d'autre » : déplacement, diagnostic, main-d'œuvre, pièces avec leur référence, puis la
- * majoration du soir ou du dimanche à part, quand elle s'applique. Fourchettes reprises du
+ * majoration du dimanche ou des jours fériés à part, quand elle s'applique. Fourchettes reprises du
  * tableau de /tarifs (content/tarifs.json), aucun chiffre neuf. Les lignes s'inscrivent une à une.
  */
 const POLICE = 'var(--police-texte), system-ui, sans-serif'
@@ -20,7 +20,7 @@ export default function SchemaFacture(props: SVGProps<SVGSVGElement>) {
     <svg
       viewBox="0 0 760 640"
       role="img"
-      aria-label="Dessin d’une facture : déplacement de 30 à 70 €, diagnostic de 80 à 150 € dû même sans réparation, main-d’œuvre et pièces avec leur référence, puis la majoration du soir ou du dimanche, de 25 à 50 %, sur une ligne à part"
+      aria-label="Dessin d’une facture : déplacement de 30 à 70 €, diagnostic de 80 à 150 € dû même sans réparation, main-d’œuvre et pièces avec leur référence, puis la majoration du dimanche ou des jours fériés, de 25 à 50 %, sur une ligne à part"
       {...props}
     >
       <rect x="90" y="40" width="580" height="570" rx="6" fill="#000" opacity=".08" transform="translate(10 10)" />
@@ -54,7 +54,7 @@ export default function SchemaFacture(props: SVGProps<SVGSVGElement>) {
       <g className="entree" style={{ ['--decal' as string]: '1.3s' }}>
         <rect x="120" y="484" width="520" height="92" rx="6" fill={MIEL} fillOpacity=".35" stroke={BORD} strokeWidth="2.5" strokeDasharray="10 6" />
         <text x="140" y="522" fill={BORD} fontSize="24" fontWeight="600" fontFamily={POLICE}>
-          Majoration soir ou dimanche
+          Majoration dimanche ou férié
         </text>
         <text x="620" y="522" fill={BORD} fontSize="24" fontWeight="700" textAnchor="end" fontFamily={POLICE}>
           +25 à 50 %

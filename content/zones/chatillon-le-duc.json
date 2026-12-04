@@ -35,7 +35,7 @@
   "faq": [
     {
       "q": "Mon chauffage est collectif, pouvez-vous intervenir chez moi ?",
-      "a": "Oui, sur tout ce qui relève de votre partie privative : radiateurs, robinets thermostatiques, purge et équilibrage de vos émetteurs. En revanche, la chaufferie, les colonnes et la régulation générale sont des parties communes : c'est au syndic ou au gestionnaire de faire intervenir.\n\nSi plusieurs logements ont froid simultanément, vous êtes dans ce second cas."
+      "a": "Oui, pour tout ce qui se trouve chez vous : vos radiateurs, leurs robinets thermostatiques, la purge et l'équilibrage. En revanche, la chaufferie, les colonnes et la régulation générale sont des parties communes : c'est au syndic ou au gestionnaire de faire intervenir.\n\nPlusieurs voisins sans chauffage au même moment : la panne est alors presque toujours du côté de la chaufferie."
     },
     {
       "q": "Un seul de mes radiateurs est froid, que faire d'abord ?",
@@ -43,7 +43,7 @@
     },
     {
       "q": "Intervenez-vous en urgence à Châtillon-le-Duc le week-end ?",
-      "a": "Oui, y compris le dimanche et les jours fériés, la ligne ne ferme pas. La commune est immédiatement au nord de Besançon, le déplacement n'est jamais le facteur limitant : c'est le planning en cours qui détermine le créneau, et nous vous l'annonçons au téléphone."
+      "a": "Oui, le dimanche et les jours fériés aussi, de 8 h à 19 h. Châtillon-le-Duc touche le nord de Besançon : la route compte peu, c'est l'ordre des appels déjà reçus qui fixe l'heure de passage, donnée dès votre appel."
     },
     {
       "q": "Qui doit payer l'entretien de la chaudière en location ?",
