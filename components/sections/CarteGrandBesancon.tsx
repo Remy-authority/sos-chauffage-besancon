@@ -111,7 +111,7 @@ export function CarteCommunes({ commune, className = '' }: { commune?: string; c
       <figcaption className="mt-3 flex flex-col items-center gap-1.5 text-center text-legende text-calcaire-basalte">
         <span className="inline-flex items-start gap-2 text-left font-medium text-fonte-abysse">
           <span className="mt-[0.3em] inline-block h-3 w-3 shrink-0 rounded-[2px] border border-jura-franc/40 bg-[#C3D9C9]" aria-hidden="true" />
-          En vert : les {CARTE.servies} communes de notre secteur, à {CARTE.km}&nbsp;km ou moins de Besançon
+          En vert : les {CARTE.servies} communes à {CARTE.km}&nbsp;km ou moins de Besançon
         </span>
         {atelier && (
           <span className="inline-flex items-start gap-2 text-left font-medium text-fonte-abysse">
@@ -119,7 +119,7 @@ export function CarteCommunes({ commune, className = '' }: { commune?: string; c
             {atelier.libelle} : {texteAdresse()}
           </span>
         )}
-        <span>En gras, les communes qui ont leur page. Contours officiels (IGN, via geo.api.gouv.fr).</span>
+        <span>En gras : celles qui ont leur page. Contours IGN (geo.api.gouv.fr).</span>
       </figcaption>
     </figure>
   )
